@@ -1,6 +1,6 @@
 # FPL Draft 13744 - snapshot
 
-Updated 2026-12-01T06:36:51Z | last finished GW12 | next GW13
+Updated 2026-12-01T06:47:30Z | last finished GW12 | next GW13
 
 - Waivers process: `2026-11-30T18:30:00+00:00`
 - Gameweek deadline: `2026-12-01T18:30:00+00:00`
