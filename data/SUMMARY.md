@@ -1,6 +1,6 @@
 # FPL Draft 13744 - snapshot
 
-Updated 2026-11-30T20:06:39Z | last finished GW12 | next GW13
+Updated 2026-12-01T06:36:51Z | last finished GW12 | next GW13
 
 - Waivers process: `2026-11-30T18:30:00+00:00`
 - Gameweek deadline: `2026-12-01T18:30:00+00:00`
@@ -28,8 +28,8 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - DEF Castagne          FUL    45p  765m st9  app10 dc 0.0   last5 [8, 7, 2, 7, 1]
 - DEF Dunk              BHA    42p  839m st9  app10 dc 0.1   last5 [6, 1, 6, 5, 1]  [D] Unspecified injury - 75% chance of playing
 - MID Barnes            NEW    60p 1066m st12 app12 dc 0.0   last5 [8, 2, 2, 7, 9]
+- MID Neto              CHE    51p  854m st10 app12 dc 0.08  last5 [3, 3, 1, 1, 9]
 - MID Ayari             BHA    51p  897m st11 app11 dc 0.0   last5 [2, 10, 3, 3, 2]
-- MID E.Le Fée          SUN    50p 1021m st12 app12 dc 0.08  last5 [3, 8, 11, 3, 1]  [I] Knee injury - Expected back 13 Dec
 - MID McGinn            AVL    46p  897m st10 app12 dc 0.0   last5 [6, 0, 10, 1, 1]
 - MID Bruno G.          ARS    33p  545m st6  app10 dc 0.1   last5 [1, 3, 3, 2, 3]
 - FWD Haaland           MCI    81p 1069m st12 app12 dc 0.0   last5 [8, 2, 2, 2, 9]
@@ -40,8 +40,8 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 
 - MID Lewis-Potter      BRE    58p  936m st12 app12 dc 0.0   last5 [2, 3, 1, 16, 3]
 - DEF Ajayi             HUL    51p 1031m st12 app12 dc 0.25  last5 [4, 2, 6, 6, 3]
-- MID Neto              CHE    51p  854m st10 app12 dc 0.08  last5 [3, 3, 1, 1, 9]
 - DEF Robertson         TOT    50p  765m st9  app11 dc 0.09  last5 [6, 8, 2, 1, 11]
+- MID E.Le Fée          SUN    50p 1021m st12 app12 dc 0.08  last5 [3, 8, 11, 3, 1]  [I] Knee injury - Expected back 13 Dec
 - MID King              FUL    47p  965m st12 app12 dc 0.0   last5 [6, 2, 3, 2, 6]
 - DEF Mykolenko         EVE    46p  973m st11 app11 dc 0.45  last5 [0, 6, 8, 1, 3]
 - MID Ampadu            LEE    44p 1080m st12 app12 dc 0.42  last5 [2, 3, 3, 7, 6]
@@ -65,9 +65,9 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - MID Schlager          NFO    37p  884m st10 app12 dc 0.42  last5 [4, 1, 7, 1, 5]
 - MID Tonali            TOT    37p  967m st11 app11 dc 0.27  last5 [4, 5, 3, 1, 3]
 - DEF Affengruber       FUL    37p  810m st9  app9  dc 0.56  last5 [6, 3, 2, 4, 1]
-- DEF Thomas            COV    36p  856m st10 app10 dc 0.6   last5 [4, 3, 1, 3, 1]
 - DEF Van de Ven        TOT    36p  826m st9  app10 dc 0.0   last5 [2, 5, 6, 1, 5]
 - MID M.Sangaré         BRE    36p  711m st8  app12 dc 0.33  last5 [4, 3, 1, 1, 3]
+- MID Mainoo            MUN    36p  742m st8  app10 dc 0.7   last5 [4, 0, 4, 4, 2]
 
 ## Free agents by position - top 12 each
 
@@ -97,14 +97,14 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - DEF Davis             IPS    38p 1072m st12 app12 dc 0.08  last5 [2, 1, -1, 1, 9]
 - DEF Elvedi            LEE    38p  861m st9  app10 dc 0.5   last5 [2, 2, 8, 4, 8]
 - DEF Affengruber       FUL    37p  810m st9  app9  dc 0.56  last5 [6, 3, 2, 4, 1]
-- DEF Thomas            COV    36p  856m st10 app10 dc 0.6   last5 [4, 3, 1, 3, 1]
 - DEF Van de Ven        TOT    36p  826m st9  app10 dc 0.0   last5 [2, 5, 6, 1, 5]
+- DEF Mitchell          CRY    35p 1049m st12 app12 dc 0.17  last5 [1, 3, 1, 1, 1]
 - DEF Robinson          FUL    34p  839m st9  app11 dc 0.18  last5 [7, 4, 2, 1, 1]
 
 ### MID
 
 - MID Lewis-Potter      BRE    58p  936m st12 app12 dc 0.0   last5 [2, 3, 1, 16, 3]
-- MID Neto              CHE    51p  854m st10 app12 dc 0.08  last5 [3, 3, 1, 1, 9]
+- MID E.Le Fée          SUN    50p 1021m st12 app12 dc 0.08  last5 [3, 8, 11, 3, 1]  [I] Knee injury - Expected back 13 Dec
 - MID King              FUL    47p  965m st12 app12 dc 0.0   last5 [6, 2, 3, 2, 6]
 - MID Ampadu            LEE    44p 1080m st12 app12 dc 0.42  last5 [2, 3, 3, 7, 6]
 - MID Iwobi             FUL    43p  964m st12 app12 dc 0.0   last5 [3, 6, 2, 1, 2]
@@ -118,11 +118,11 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 
 ### FWD
 
+- FWD Thomas-Asante     COV    28p  541m st5  app12 dc 0.08  last5 [2, 1, 1, 4, 1]
 - FWD Gonzalo           FUL    26p  891m st11 app12 dc 0.0   last5 [2, 2, 2, 1, 1]
 - FWD Wissa             NEW    23p  737m st8  app12 dc 0.0   last5 [1, 1, 2, 1, 0]
 - FWD Isidor            SUN    23p  414m st3  app10 dc 0.0   last5 [2, 1, 1, 2, 2]
 - FWD Awoniyi           COV    21p  487m st6  app9  dc 0.0   last5 [1, 1, 9, 2, 5]  [I] Ankle injury - Unknown return date
-- FWD Cherif            COV    21p  360m st4  app8  dc 0.0   last5 [2, 1, 1, 1, 2]
 - FWD Wilson            BRE    20p  199m st2  app9  dc 0.0   last5 [1, 1, 1, 2, 12]  [D] Ankle injury - 75% chance of playing
 - FWD Igor Jesus        NFO    19p  376m st3  app8  dc 0.0   last5 [7, 1, 0, 1, 6]
 - FWD Georginio         BHA    18p  310m st3  app9  dc 0.0   last5 [1, 1, 1, 2, 2]
@@ -159,15 +159,15 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - DEF Muharemović       LEE    66p 1080m st12 app12 dc 0.67  last5 [9, 3, 10, 2, 8]
 - DEF Virgil            LIV    53p 1080m st12 app12 dc 0.58  last5 [9, 1, 4, 6, 4]
 - DEF N.Williams        NFO    36p 1054m st12 app12 dc 0.17  last5 [8, 1, 2, 1, 1]
-- DEF Mitchell          CRY    35p 1049m st12 app12 dc 0.17  last5 [1, 3, 1, 1, 1]
+- DEF Thomas            COV    36p  856m st10 app10 dc 0.6   last5 [4, 3, 1, 3, 1]
 - MID Groß              BHA    76p 1060m st12 app12 dc 0.08  last5 [0, 2, 10, 4, 2]
 - MID Tavernier         BOU    76p 1020m st12 app12 dc 0.08  last5 [10, 3, 3, 8, 10]
 - MID Szoboszlai        LIV    48p  751m st9  app10 dc 0.1   last5 [1, 1, 7, 9, 10]
 - MID Ndiaye            MCI    40p  919m st11 app12 dc 0.17  last5 [5, 2, 2, 2, 1]
 - MID Semenyo           MCI    37p  553m st6  app7  dc 0.0   last5 [6, 3, 17, 3, 1]  [I] Knee injury - Expected back 2 Dec
 - FWD N.Jackson         AVL    58p  876m st11 app11 dc 0.0   last5 [13, 9, 11, 2, 2]
-- FWD Thomas-Asante     COV    28p  541m st5  app12 dc 0.08  last5 [2, 1, 1, 4, 1]
 - FWD Marmoush          TOT    27p  749m st9  app11 dc 0.0   last5 [2, 2, 2, 1, 2]
+- FWD Cherif            COV    21p  360m st4  app8  dc 0.0   last5 [2, 1, 1, 1, 2]
 
 ### xGoons
 
