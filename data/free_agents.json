@@ -1,27 +1,6 @@
 [
  {
   "appearances": 13,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 86,
-  "last5": [
-   3,
-   1,
-   16,
-   3,
-   2
-  ],
-  "minutes": 1014,
-  "name": "Lewis-Potter",
-  "news": "",
-  "points": 60,
-  "pos": "MID",
-  "starts": 13,
-  "status": "a",
-  "team": "BRE"
- },
- {
-  "appearances": 13,
   "defcon_hits": 4,
   "defcon_rate": 0.31,
   "id": 279,
@@ -32,14 +11,56 @@
    3,
    4
   ],
-  "minutes": 1121,
+  "minutes": 1211,
   "name": "Ajayi",
   "news": "",
-  "points": 55,
+  "points": 63,
   "pos": "DEF",
   "starts": 13,
   "status": "a",
   "team": "HUL"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 86,
+  "last5": [
+   3,
+   1,
+   16,
+   3,
+   2
+  ],
+  "minutes": 1080,
+  "name": "Lewis-Potter",
+  "news": "",
+  "points": 62,
+  "pos": "MID",
+  "starts": 13,
+  "status": "a",
+  "team": "BRE"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 211,
+  "last5": [
+   1,
+   1,
+   1,
+   12,
+   3
+  ],
+  "minutes": 906,
+  "name": "Yeremy",
+  "news": "",
+  "points": 55,
+  "pos": "MID",
+  "starts": 11,
+  "status": "a",
+  "team": "CRY"
  },
  {
   "appearances": 13,
@@ -53,14 +74,56 @@
    14,
    10
   ],
-  "minutes": 681,
+  "minutes": 771,
   "name": "O.Dango",
   "news": "",
-  "points": 53,
+  "points": 55,
   "pos": "MID",
   "starts": 9,
   "status": "a",
   "team": "BRE"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 9,
+  "defcon_rate": 0.69,
+  "id": 472,
+  "last5": [
+   3,
+   4,
+   0,
+   3,
+   4
+  ],
+  "minutes": 1259,
+  "name": "Murillo",
+  "news": "",
+  "points": 53,
+  "pos": "DEF",
+  "starts": 13,
+  "status": "a",
+  "team": "NFO"
+ },
+ {
+  "appearances": 10,
+  "defcon_hits": 6,
+  "defcon_rate": 0.6,
+  "id": 586,
+  "last5": [
+   3,
+   3,
+   5,
+   0,
+   6
+  ],
+  "minutes": 879,
+  "name": "Mendy",
+  "news": "",
+  "points": 53,
+  "pos": "DEF",
+  "starts": 10,
+  "status": "a",
+  "team": "HUL"
  },
  {
   "appearances": 12,
@@ -82,6 +145,27 @@
   "starts": 9,
   "status": "a",
   "team": "TOT"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 6,
+  "defcon_rate": 0.46,
+  "id": 338,
+  "last5": [
+   3,
+   3,
+   7,
+   6,
+   4
+  ],
+  "minutes": 1260,
+  "name": "Ampadu",
+  "news": "",
+  "points": 50,
+  "pos": "MID",
+  "starts": 13,
+  "status": "a",
+  "team": "LEE"
  },
  {
   "appearances": 12,
@@ -126,25 +210,67 @@
   "team": "FUL"
  },
  {
+  "appearances": 10,
+  "defcon_hits": 2,
+  "defcon_rate": 0.2,
+  "id": 113,
+  "last5": [
+   6,
+   1,
+   0,
+   2,
+   10
+  ],
+  "minutes": 750,
+  "name": "F.Kadıoğlu",
+  "news": "",
+  "points": 47,
+  "pos": "DEF",
+  "starts": 9,
+  "status": "a",
+  "team": "BHA"
+ },
+ {
   "appearances": 13,
   "defcon_hits": 6,
   "defcon_rate": 0.46,
-  "id": 338,
+  "id": 567,
   "last5": [
-   3,
-   3,
+   1,
    7,
-   6,
+   1,
+   5,
    4
   ],
-  "minutes": 1170,
-  "name": "Ampadu",
+  "minutes": 1064,
+  "name": "Schlager",
   "news": "",
-  "points": 48,
+  "points": 46,
+  "pos": "MID",
+  "starts": 11,
+  "status": "a",
+  "team": "NFO"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 2,
+  "defcon_rate": 0.15,
+  "id": 214,
+  "last5": [
+   2,
+   2,
+   2,
+   2,
+   4
+  ],
+  "minutes": 1218,
+  "name": "Kamada",
+  "news": "",
+  "points": 46,
   "pos": "MID",
   "starts": 13,
   "status": "a",
-  "team": "LEE"
+  "team": "CRY"
  },
  {
   "appearances": 13,
@@ -169,27 +295,6 @@
  },
  {
   "appearances": 10,
-  "defcon_hits": 6,
-  "defcon_rate": 0.6,
-  "id": 586,
-  "last5": [
-   3,
-   3,
-   5,
-   0,
-   6
-  ],
-  "minutes": 789,
-  "name": "Mendy",
-  "news": "",
-  "points": 45,
-  "pos": "DEF",
-  "starts": 10,
-  "status": "a",
-  "team": "HUL"
- },
- {
-  "appearances": 10,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
   "id": 258,
@@ -208,6 +313,90 @@
   "starts": 9,
   "status": "a",
   "team": "FUL"
+ },
+ {
+  "appearances": 10,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 70,
+  "last5": [
+   6,
+   6,
+   3,
+   9,
+   3
+  ],
+  "minutes": 706,
+  "name": "Kluivert",
+  "news": "",
+  "points": 45,
+  "pos": "MID",
+  "starts": 8,
+  "status": "a",
+  "team": "BOU"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 290,
+  "last5": [
+   2,
+   2,
+   3,
+   13,
+   2
+  ],
+  "minutes": 1210,
+  "name": "Slater",
+  "news": "",
+  "points": 45,
+  "pos": "MID",
+  "starts": 13,
+  "status": "a",
+  "team": "HUL"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 7,
+  "defcon_rate": 0.64,
+  "id": 173,
+  "last5": [
+   3,
+   1,
+   3,
+   1,
+   8
+  ],
+  "minutes": 1036,
+  "name": "Thomas",
+  "news": "",
+  "points": 45,
+  "pos": "DEF",
+  "starts": 11,
+  "status": "a",
+  "team": "COV"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 4,
+  "defcon_rate": 0.33,
+  "id": 43,
+  "last5": [
+   0,
+   7,
+   4,
+   2,
+   3
+  ],
+  "minutes": 963,
+  "name": "Tielemans",
+  "news": "",
+  "points": 44,
+  "pos": "MID",
+  "starts": 12,
+  "status": "a",
+  "team": "MUN"
  },
  {
   "appearances": 13,
@@ -231,132 +420,6 @@
   "team": "NEW"
  },
  {
-  "appearances": 13,
-  "defcon_hits": 2,
-  "defcon_rate": 0.15,
-  "id": 214,
-  "last5": [
-   2,
-   2,
-   2,
-   2,
-   4
-  ],
-  "minutes": 1128,
-  "name": "Kamada",
-  "news": "",
-  "points": 44,
-  "pos": "MID",
-  "starts": 13,
-  "status": "a",
-  "team": "CRY"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 7,
-  "defcon_rate": 0.64,
-  "id": 173,
-  "last5": [
-   3,
-   1,
-   3,
-   1,
-   8
-  ],
-  "minutes": 946,
-  "name": "Thomas",
-  "news": "",
-  "points": 44,
-  "pos": "DEF",
-  "starts": 11,
-  "status": "a",
-  "team": "COV"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 70,
-  "last5": [
-   6,
-   6,
-   3,
-   9,
-   3
-  ],
-  "minutes": 616,
-  "name": "Kluivert",
-  "news": "",
-  "points": 43,
-  "pos": "MID",
-  "starts": 8,
-  "status": "a",
-  "team": "BOU"
- },
- {
-  "appearances": 12,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 211,
-  "last5": [
-   1,
-   1,
-   1,
-   12,
-   3
-  ],
-  "minutes": 830,
-  "name": "Yeremy",
-  "news": "",
-  "points": 43,
-  "pos": "MID",
-  "starts": 11,
-  "status": "a",
-  "team": "CRY"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 7,
-  "defcon_rate": 0.64,
-  "id": 533,
-  "last5": [
-   1,
-   9,
-   8,
-   1,
-   4
-  ],
-  "minutes": 950,
-  "name": "Mukiele",
-  "news": "Leg injury - 75% chance of playing",
-  "points": 42,
-  "pos": "DEF",
-  "starts": 11,
-  "status": "d",
-  "team": "SUN"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 290,
-  "last5": [
-   2,
-   2,
-   3,
-   13,
-   2
-  ],
-  "minutes": 1120,
-  "name": "Slater",
-  "news": "",
-  "points": 42,
-  "pos": "MID",
-  "starts": 13,
-  "status": "a",
-  "team": "HUL"
- },
- {
   "appearances": 12,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -368,14 +431,56 @@
    3,
    2
   ],
-  "minutes": 717,
+  "minutes": 783,
   "name": "Anthony",
   "news": "",
-  "points": 42,
+  "points": 44,
   "pos": "MID",
   "starts": 8,
   "status": "a",
   "team": "BRE"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 1,
+  "defcon_rate": 0.08,
+  "id": 194,
+  "last5": [
+   1,
+   1,
+   4,
+   1,
+   13
+  ],
+  "minutes": 709,
+  "name": "Thomas-Asante",
+  "news": "",
+  "points": 43,
+  "pos": "FWD",
+  "starts": 6,
+  "status": "a",
+  "team": "COV"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 3,
+  "defcon_rate": 0.23,
+  "id": 210,
+  "last5": [
+   4,
+   2,
+   1,
+   10,
+   1
+  ],
+  "minutes": 1240,
+  "name": "Wharton",
+  "news": "",
+  "points": 43,
+  "pos": "MID",
+  "starts": 13,
+  "status": "a",
+  "team": "CRY"
  },
  {
   "appearances": 10,
@@ -399,25 +504,46 @@
   "team": "BHA"
  },
  {
-  "appearances": 13,
-  "defcon_hits": 9,
-  "defcon_rate": 0.69,
-  "id": 472,
+  "appearances": 11,
+  "defcon_hits": 7,
+  "defcon_rate": 0.64,
+  "id": 533,
   "last5": [
-   3,
-   4,
-   0,
-   3,
+   1,
+   9,
+   8,
+   1,
    4
   ],
-  "minutes": 1169,
-  "name": "Murillo",
+  "minutes": 950,
+  "name": "Mukiele",
+  "news": "Leg injury - 75% chance of playing",
+  "points": 42,
+  "pos": "DEF",
+  "starts": 11,
+  "status": "d",
+  "team": "SUN"
+ },
+ {
+  "appearances": 10,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 331,
+  "last5": [
+   6,
+   2,
+   1,
+   1,
+   11
+  ],
+  "minutes": 893,
+  "name": "Gudmundsson",
   "news": "",
   "points": 42,
   "pos": "DEF",
-  "starts": 13,
+  "starts": 10,
   "status": "a",
-  "team": "NFO"
+  "team": "LEE"
  },
  {
   "appearances": 12,
@@ -442,27 +568,6 @@
  },
  {
   "appearances": 13,
-  "defcon_hits": 6,
-  "defcon_rate": 0.46,
-  "id": 567,
-  "last5": [
-   1,
-   7,
-   1,
-   5,
-   4
-  ],
-  "minutes": 974,
-  "name": "Schlager",
-  "news": "",
-  "points": 41,
-  "pos": "MID",
-  "starts": 11,
-  "status": "a",
-  "team": "NFO"
- },
- {
-  "appearances": 13,
   "defcon_hits": 5,
   "defcon_rate": 0.38,
   "id": 47,
@@ -481,48 +586,6 @@
   "starts": 13,
   "status": "a",
   "team": "AVL"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 1,
-  "defcon_rate": 0.08,
-  "id": 194,
-  "last5": [
-   1,
-   1,
-   4,
-   1,
-   13
-  ],
-  "minutes": 631,
-  "name": "Thomas-Asante",
-  "news": "",
-  "points": 41,
-  "pos": "FWD",
-  "starts": 6,
-  "status": "a",
-  "team": "COV"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 2,
-  "defcon_rate": 0.2,
-  "id": 113,
-  "last5": [
-   6,
-   1,
-   0,
-   2,
-   10
-  ],
-  "minutes": 683,
-  "name": "F.Kadıoğlu",
-  "news": "",
-  "points": 41,
-  "pos": "DEF",
-  "starts": 9,
-  "status": "a",
-  "team": "BHA"
  },
  {
   "appearances": 12,
@@ -567,27 +630,6 @@
   "team": "FUL"
  },
  {
-  "appearances": 13,
-  "defcon_hits": 3,
-  "defcon_rate": 0.23,
-  "id": 210,
-  "last5": [
-   4,
-   2,
-   1,
-   10,
-   1
-  ],
-  "minutes": 1153,
-  "name": "Wharton",
-  "news": "",
-  "points": 41,
-  "pos": "MID",
-  "starts": 13,
-  "status": "a",
-  "team": "CRY"
- },
- {
   "appearances": 11,
   "defcon_hits": 8,
   "defcon_rate": 0.73,
@@ -609,88 +651,25 @@
   "team": "MUN"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 4,
-  "defcon_rate": 0.33,
-  "id": 43,
+  "appearances": 13,
+  "defcon_hits": 6,
+  "defcon_rate": 0.46,
+  "id": 304,
   "last5": [
-   0,
-   7,
-   4,
-   2,
+   1,
+   1,
+   3,
+   3,
    3
   ],
-  "minutes": 873,
-  "name": "Tielemans",
+  "minutes": 1260,
+  "name": "O'Shea",
   "news": "",
   "points": 40,
-  "pos": "MID",
-  "starts": 12,
-  "status": "a",
-  "team": "MUN"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 331,
-  "last5": [
-   6,
-   2,
-   1,
-   1,
-   11
-  ],
-  "minutes": 803,
-  "name": "Gudmundsson",
-  "news": "Back injury - 50% chance of playing",
-  "points": 40,
-  "pos": "DEF",
-  "starts": 10,
-  "status": "d",
-  "team": "LEE"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 1,
-  "defcon_rate": 0.08,
-  "id": 305,
-  "last5": [
-   1,
-   -1,
-   1,
-   9,
-   1
-  ],
-  "minutes": 1162,
-  "name": "Davis",
-  "news": "",
-  "points": 39,
   "pos": "DEF",
   "starts": 13,
   "status": "a",
   "team": "IPS"
- },
- {
-  "appearances": 12,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 377,
-  "last5": [
-   1,
-   0,
-   6,
-   1,
-   5
-  ],
-  "minutes": 566,
-  "name": "Munoz",
-  "news": "",
-  "points": 39,
-  "pos": "MID",
-  "starts": 6,
-  "status": "a",
-  "team": "LIV"
  },
  {
   "appearances": 12,
@@ -704,14 +683,161 @@
    1,
    6
   ],
-  "minutes": 1002,
+  "minutes": 1092,
   "name": "Pinnock",
   "news": "",
-  "points": 38,
+  "points": 40,
   "pos": "DEF",
   "starts": 11,
   "status": "a",
   "team": "COV"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 1,
+  "defcon_rate": 0.08,
+  "id": 305,
+  "last5": [
+   1,
+   -1,
+   1,
+   9,
+   1
+  ],
+  "minutes": 1252,
+  "name": "Davis",
+  "news": "",
+  "points": 40,
+  "pos": "DEF",
+  "starts": 13,
+  "status": "a",
+  "team": "IPS"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 4,
+  "defcon_rate": 0.31,
+  "id": 556,
+  "last5": [
+   3,
+   1,
+   1,
+   3,
+   2
+  ],
+  "minutes": 841,
+  "name": "M.Sangaré",
+  "news": "",
+  "points": 40,
+  "pos": "MID",
+  "starts": 9,
+  "status": "a",
+  "team": "BRE"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 377,
+  "last5": [
+   1,
+   0,
+   6,
+   1,
+   5
+  ],
+  "minutes": 656,
+  "name": "Munoz",
+  "news": "",
+  "points": 40,
+  "pos": "MID",
+  "starts": 6,
+  "status": "a",
+  "team": "LIV"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 282,
+  "last5": [
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "minutes": 867,
+  "name": "Giles",
+  "news": "",
+  "points": 39,
+  "pos": "DEF",
+  "starts": 8,
+  "status": "a",
+  "team": "HUL"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 110,
+  "last5": [
+   2,
+   2,
+   2,
+   2,
+   6
+  ],
+  "minutes": 1260,
+  "name": "Rushworth",
+  "news": "",
+  "points": 39,
+  "pos": "GKP",
+  "starts": 13,
+  "status": "a",
+  "team": "COV"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 1,
+  "defcon_rate": 0.09,
+  "id": 41,
+  "last5": [
+   3,
+   0,
+   1,
+   1,
+   3
+  ],
+  "minutes": 777,
+  "name": "Buendía",
+  "news": "",
+  "points": 38,
+  "pos": "MID",
+  "starts": 8,
+  "status": "a",
+  "team": "AVL"
+ },
+ {
+  "appearances": 9,
+  "defcon_hits": 3,
+  "defcon_rate": 0.33,
+  "id": 159,
+  "last5": [
+   3,
+   3,
+   1,
+   4,
+   3
+  ],
+  "minutes": 731,
+  "name": "Caicedo",
+  "news": "",
+  "points": 38,
+  "pos": "MID",
+  "starts": 8,
+  "status": "a",
+  "team": "CHE"
  },
  {
   "appearances": 11,
@@ -736,45 +862,24 @@
  },
  {
   "appearances": 13,
-  "defcon_hits": 4,
-  "defcon_rate": 0.31,
-  "id": 556,
+  "defcon_hits": 5,
+  "defcon_rate": 0.38,
+  "id": 73,
   "last5": [
+   2,
+   4,
    3,
    1,
-   1,
-   3,
-   2
+   5
   ],
-  "minutes": 775,
-  "name": "M.Sangaré",
-  "news": "",
-  "points": 38,
-  "pos": "MID",
-  "starts": 9,
-  "status": "a",
-  "team": "BRE"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 6,
-  "defcon_rate": 0.46,
-  "id": 304,
-  "last5": [
-   1,
-   1,
-   3,
-   3,
-   3
-  ],
-  "minutes": 1170,
-  "name": "O'Shea",
+  "minutes": 1037,
+  "name": "Adams",
   "news": "",
   "points": 37,
-  "pos": "DEF",
-  "starts": 13,
+  "pos": "MID",
+  "starts": 11,
   "status": "a",
-  "team": "IPS"
+  "team": "BOU"
  },
  {
   "appearances": 13,
@@ -788,14 +893,56 @@
    2,
    4
   ],
-  "minutes": 944,
+  "minutes": 1007,
   "name": "Mac Allister",
-  "news": "",
-  "points": 36,
+  "news": "Suspended until 19 Dec",
+  "points": 37,
   "pos": "MID",
   "starts": 10,
-  "status": "a",
+  "status": "s",
   "team": "LIV"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 3,
+  "defcon_rate": 0.25,
+  "id": 335,
+  "last5": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "minutes": 771,
+  "name": "Stach",
+  "news": "",
+  "points": 37,
+  "pos": "MID",
+  "starts": 7,
+  "status": "a",
+  "team": "LEE"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 2,
+  "defcon_rate": 0.18,
+  "id": 474,
+  "last5": [
+   1,
+   9,
+   1,
+   1,
+   4
+  ],
+  "minutes": 1074,
+  "name": "Jair Cunha",
+  "news": "",
+  "points": 37,
+  "pos": "DEF",
+  "starts": 11,
+  "status": "a",
+  "team": "NFO"
  },
  {
   "appearances": 13,
@@ -819,46 +966,25 @@
   "team": "CRY"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 3,
-  "defcon_rate": 0.25,
-  "id": 335,
-  "last5": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ],
-  "minutes": 745,
-  "name": "Stach",
-  "news": "",
-  "points": 36,
-  "pos": "MID",
-  "starts": 7,
-  "status": "a",
-  "team": "LEE"
- },
- {
   "appearances": 13,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 110,
+  "defcon_hits": 10,
+  "defcon_rate": 0.77,
+  "id": 202,
   "last5": [
-   2,
-   2,
-   2,
-   2,
-   6
+   3,
+   1,
+   3,
+   3,
+   2
   ],
-  "minutes": 1170,
-  "name": "Rushworth",
+  "minutes": 1260,
+  "name": "Richards",
   "news": "",
   "points": 36,
-  "pos": "GKP",
+  "pos": "DEF",
   "starts": 13,
   "status": "a",
-  "team": "COV"
+  "team": "CRY"
  },
  {
   "appearances": 12,
@@ -883,45 +1009,87 @@
  },
  {
   "appearances": 13,
-  "defcon_hits": 5,
-  "defcon_rate": 0.38,
-  "id": 73,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 358,
+  "last5": [
+   1,
+   2,
+   6,
+   3,
+   1
+  ],
+  "minutes": 1119,
+  "name": "Kerkez",
+  "news": "",
+  "points": 36,
+  "pos": "DEF",
+  "starts": 11,
+  "status": "a",
+  "team": "LIV"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 2,
+  "defcon_rate": 0.18,
+  "id": 151,
+  "last5": [
+   1,
+   9,
+   1,
+   1,
+   4
+  ],
+  "minutes": 855,
+  "name": "Acheampong",
+  "news": "",
+  "points": 36,
+  "pos": "DEF",
+  "starts": 8,
+  "status": "a",
+  "team": "CHE"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 467,
+  "last5": [
+   1,
+   2,
+   2,
+   1,
+   3
+  ],
+  "minutes": 1260,
+  "name": "Sels",
+  "news": "",
+  "points": 35,
+  "pos": "GKP",
+  "starts": 13,
+  "status": "a",
+  "team": "NFO"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 1,
+  "defcon_rate": 0.08,
+  "id": 345,
   "last5": [
    2,
-   4,
+   5,
+   2,
    3,
-   1,
-   5
+   1
   ],
-  "minutes": 975,
-  "name": "Adams",
+  "minutes": 907,
+  "name": "Tanaka",
   "news": "",
   "points": 35,
   "pos": "MID",
   "starts": 11,
   "status": "a",
-  "team": "BOU"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 10,
-  "defcon_rate": 0.77,
-  "id": 202,
-  "last5": [
-   3,
-   1,
-   3,
-   3,
-   2
-  ],
-  "minutes": 1170,
-  "name": "Richards",
-  "news": "",
-  "points": 35,
-  "pos": "DEF",
-  "starts": 13,
-  "status": "a",
-  "team": "CRY"
+  "team": "LEE"
  },
  {
   "appearances": 12,
@@ -958,33 +1126,96 @@
   ],
   "minutes": 910,
   "name": "Delap",
-  "news": "Suspended until 13 Dec",
+  "news": "",
   "points": 35,
   "pos": "FWD",
   "starts": 11,
-  "status": "s",
+  "status": "a",
   "team": "NFO"
  },
  {
   "appearances": 13,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 358,
+  "defcon_hits": 1,
+  "defcon_rate": 0.08,
+  "id": 592,
   "last5": [
+   4,
+   4,
+   0,
    1,
-   2,
-   6,
-   3,
-   1
+   4
   ],
-  "minutes": 1029,
-  "name": "Kerkez",
+  "minutes": 897,
+  "name": "Ouattara",
   "news": "",
   "points": 35,
   "pos": "DEF",
+  "starts": 9,
+  "status": "a",
+  "team": "IPS"
+ },
+ {
+  "appearances": 8,
+  "defcon_hits": 4,
+  "defcon_rate": 0.5,
+  "id": 656,
+  "last5": [
+   4,
+   1,
+   3,
+   3,
+   9
+  ],
+  "minutes": 667,
+  "name": "Mfuni",
+  "news": "",
+  "points": 35,
+  "pos": "DEF",
+  "starts": 6,
+  "status": "a",
+  "team": "COV"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 390,
+  "last5": [
+   1,
+   1,
+   2,
+   1,
+   2
+  ],
+  "minutes": 1080,
+  "name": "Rúben",
+  "news": "",
+  "points": 34,
+  "pos": "DEF",
   "starts": 11,
   "status": "a",
-  "team": "LIV"
+  "team": "MCI"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 280,
+  "last5": [
+   2,
+   1,
+   5,
+   6,
+   2
+  ],
+  "minutes": 905,
+  "name": "Coyle",
+  "news": "",
+  "points": 34,
+  "pos": "DEF",
+  "starts": 12,
+  "status": "a",
+  "team": "HUL"
  },
  {
   "appearances": 13,
@@ -1006,6 +1237,48 @@
   "starts": 12,
   "status": "a",
   "team": "EVE"
+ },
+ {
+  "appearances": 9,
+  "defcon_hits": 2,
+  "defcon_rate": 0.22,
+  "id": 54,
+  "last5": [
+   2,
+   1,
+   1,
+   11,
+   9
+  ],
+  "minutes": 611,
+  "name": "Gomes",
+  "news": "",
+  "points": 34,
+  "pos": "MID",
+  "starts": 7,
+  "status": "a",
+  "team": "AVL"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 1,
+  "defcon_rate": 0.08,
+  "id": 149,
+  "last5": [
+   6,
+   0,
+   0,
+   1,
+   8
+  ],
+  "minutes": 1050,
+  "name": "Colwill",
+  "news": "",
+  "points": 34,
+  "pos": "DEF",
+  "starts": 11,
+  "status": "a",
+  "team": "CHE"
  },
  {
   "appearances": 12,
@@ -1071,27 +1344,6 @@
   "team": "FUL"
  },
  {
-  "appearances": 13,
-  "defcon_hits": 1,
-  "defcon_rate": 0.08,
-  "id": 592,
-  "last5": [
-   4,
-   4,
-   0,
-   1,
-   4
-  ],
-  "minutes": 810,
-  "name": "Ouattara",
-  "news": "",
-  "points": 34,
-  "pos": "DEF",
-  "starts": 9,
-  "status": "a",
-  "team": "IPS"
- },
- {
   "appearances": 12,
   "defcon_hits": 7,
   "defcon_rate": 0.58,
@@ -1111,27 +1363,6 @@
   "starts": 10,
   "status": "i",
   "team": "IPS"
- },
- {
-  "appearances": 8,
-  "defcon_hits": 4,
-  "defcon_rate": 0.5,
-  "id": 656,
-  "last5": [
-   4,
-   1,
-   3,
-   3,
-   9
-  ],
-  "minutes": 577,
-  "name": "Mfuni",
-  "news": "",
-  "points": 34,
-  "pos": "DEF",
-  "starts": 6,
-  "status": "a",
-  "team": "COV"
  },
  {
   "appearances": 10,
@@ -1155,48 +1386,6 @@
   "team": "SUN"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 280,
-  "last5": [
-   2,
-   1,
-   5,
-   6,
-   2
-  ],
-  "minutes": 886,
-  "name": "Coyle",
-  "news": "",
-  "points": 33,
-  "pos": "DEF",
-  "starts": 12,
-  "status": "a",
-  "team": "HUL"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 1,
-  "defcon_rate": 0.09,
-  "id": 41,
-  "last5": [
-   3,
-   0,
-   1,
-   1,
-   3
-  ],
-  "minutes": 687,
-  "name": "Buendía",
-  "news": "",
-  "points": 33,
-  "pos": "MID",
-  "starts": 8,
-  "status": "a",
-  "team": "AVL"
- },
- {
   "appearances": 13,
   "defcon_hits": 2,
   "defcon_rate": 0.15,
@@ -1218,67 +1407,46 @@
   "team": "FUL"
  },
  {
-  "appearances": 13,
+  "appearances": 12,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 282,
+  "id": 313,
   "last5": [
    1,
+   8,
    1,
-   1,
-   0,
-   1
-  ],
-  "minutes": 779,
-  "name": "Giles",
-  "news": "Thigh injury - 75% chance of playing",
-  "points": 33,
-  "pos": "DEF",
-  "starts": 8,
-  "status": "d",
-  "team": "HUL"
- },
- {
-  "appearances": 12,
-  "defcon_hits": 1,
-  "defcon_rate": 0.08,
-  "id": 345,
-  "last5": [
    2,
-   5,
-   2,
-   3,
-   1
+   0
   ],
-  "minutes": 832,
-  "name": "Tanaka",
+  "minutes": 450,
+  "name": "Clarke",
   "news": "",
   "points": 33,
   "pos": "MID",
-  "starts": 11,
+  "starts": 3,
   "status": "a",
-  "team": "LEE"
+  "team": "IPS"
  },
  {
-  "appearances": 9,
+  "appearances": 11,
   "defcon_hits": 2,
-  "defcon_rate": 0.22,
-  "id": 54,
+  "defcon_rate": 0.18,
+  "id": 161,
   "last5": [
+   8,
    2,
    1,
-   1,
-   11,
-   9
+   4,
+   2
   ],
-  "minutes": 552,
-  "name": "Gomes",
+  "minutes": 802,
+  "name": "Lavia",
   "news": "",
   "points": 33,
   "pos": "MID",
-  "starts": 7,
+  "starts": 9,
   "status": "a",
-  "team": "AVL"
+  "team": "CHE"
  },
  {
   "appearances": 13,
@@ -1386,6 +1554,27 @@
   "team": "TOT"
  },
  {
+  "appearances": 10,
+  "defcon_hits": 1,
+  "defcon_rate": 0.1,
+  "id": 572,
+  "last5": [
+   8,
+   2,
+   1,
+   1,
+   1
+  ],
+  "minutes": 550,
+  "name": "Florentino",
+  "news": "",
+  "points": 32,
+  "pos": "MID",
+  "starts": 5,
+  "status": "a",
+  "team": "IPS"
+ },
+ {
   "appearances": 12,
   "defcon_hits": 1,
   "defcon_rate": 0.08,
@@ -1426,6 +1615,27 @@
   "starts": 6,
   "status": "a",
   "team": "NEW"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 483,
+  "last5": [
+   2,
+   2,
+   0,
+   1,
+   1
+  ],
+  "minutes": 735,
+  "name": "Ndoye",
+  "news": "",
+  "points": 32,
+  "pos": "MID",
+  "starts": 10,
+  "status": "a",
+  "team": "NFO"
  },
  {
   "appearances": 13,
@@ -1470,6 +1680,27 @@
   "team": "NEW"
  },
  {
+  "appearances": 9,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 339,
+  "last5": [
+   1,
+   2,
+   1,
+   19,
+   1
+  ],
+  "minutes": 402,
+  "name": "Longstaff",
+  "news": "",
+  "points": 31,
+  "pos": "MID",
+  "starts": 4,
+  "status": "a",
+  "team": "LEE"
+ },
+ {
   "appearances": 10,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -1489,6 +1720,27 @@
   "starts": 4,
   "status": "a",
   "team": "ARS"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 1,
+  "defcon_rate": 0.08,
+  "id": 201,
+  "last5": [
+   0,
+   2,
+   0,
+   4,
+   4
+  ],
+  "minutes": 987,
+  "name": "Muñoz",
+  "news": "",
+  "points": 31,
+  "pos": "DEF",
+  "starts": 10,
+  "status": "a",
+  "team": "NFO"
  },
  {
   "appearances": 11,
@@ -1512,25 +1764,46 @@
   "team": "SUN"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 483,
+  "appearances": 7,
+  "defcon_hits": 1,
+  "defcon_rate": 0.14,
+  "id": 85,
   "last5": [
-   2,
-   2,
-   0,
+   10,
    1,
-   1
+   6,
+   7,
+   2
   ],
-  "minutes": 679,
-  "name": "Ndoye",
+  "minutes": 678,
+  "name": "Van den Berg",
   "news": "",
   "points": 31,
-  "pos": "MID",
-  "starts": 10,
+  "pos": "DEF",
+  "starts": 7,
   "status": "a",
-  "team": "NFO"
+  "team": "BRE"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 4,
+  "defcon_rate": 0.33,
+  "id": 175,
+  "last5": [
+   4,
+   1,
+   1,
+   1,
+   8
+  ],
+  "minutes": 1142,
+  "name": "van Ewijk",
+  "news": "",
+  "points": 31,
+  "pos": "DEF",
+  "starts": 12,
+  "status": "a",
+  "team": "COV"
  },
  {
   "appearances": 13,
@@ -1554,193 +1827,88 @@
   "team": "TOT"
  },
  {
-  "appearances": 11,
-  "defcon_hits": 2,
-  "defcon_rate": 0.18,
-  "id": 474,
-  "last5": [
-   1,
-   9,
-   1,
-   1,
-   4
-  ],
-  "minutes": 984,
-  "name": "Jair Cunha",
-  "news": "",
-  "points": 31,
-  "pos": "DEF",
-  "starts": 11,
-  "status": "a",
-  "team": "NFO"
- },
- {
-  "appearances": 11,
+  "appearances": 7,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 390,
+  "id": 123,
   "last5": [
    1,
    1,
-   2,
    1,
-   2
-  ],
-  "minutes": 990,
-  "name": "Rúben",
-  "news": "",
-  "points": 30,
-  "pos": "DEF",
-  "starts": 11,
-  "status": "a",
-  "team": "MCI"
- },
- {
-  "appearances": 12,
-  "defcon_hits": 4,
-  "defcon_rate": 0.33,
-  "id": 175,
-  "last5": [
-   4,
-   1,
-   1,
-   1,
-   8
-  ],
-  "minutes": 1080,
-  "name": "van Ewijk",
-  "news": "",
-  "points": 30,
-  "pos": "DEF",
-  "starts": 12,
-  "status": "a",
-  "team": "COV"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 2,
-  "defcon_rate": 0.18,
-  "id": 161,
-  "last5": [
-   8,
-   2,
-   1,
-   4,
-   2
-  ],
-  "minutes": 712,
-  "name": "Lavia",
-  "news": "",
-  "points": 30,
-  "pos": "MID",
-  "starts": 9,
-  "status": "a",
-  "team": "CHE"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 2,
-  "defcon_rate": 0.18,
-  "id": 151,
-  "last5": [
-   1,
-   9,
-   1,
-   1,
-   4
-  ],
-  "minutes": 765,
-  "name": "Acheampong",
-  "news": "",
-  "points": 30,
-  "pos": "DEF",
-  "starts": 8,
-  "status": "a",
-  "team": "CHE"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 467,
-  "last5": [
-   1,
-   2,
-   2,
    1,
    3
   ],
-  "minutes": 1170,
-  "name": "Sels",
+  "minutes": 270,
+  "name": "Hinshelwood",
   "news": "",
-  "points": 29,
-  "pos": "GKP",
-  "starts": 13,
+  "points": 30,
+  "pos": "MID",
+  "starts": 2,
   "status": "a",
-  "team": "NFO"
+  "team": "BHA"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 313,
+  "appearances": 10,
+  "defcon_hits": 1,
+  "defcon_rate": 0.1,
+  "id": 632,
   "last5": [
-   1,
-   8,
+   2,
+   0,
    1,
    2,
-   0
+   5
   ],
-  "minutes": 424,
-  "name": "Clarke",
+  "minutes": 810,
+  "name": "Andrés",
+  "news": "Suspended until 20 Dec",
+  "points": 30,
+  "pos": "MID",
+  "starts": 9,
+  "status": "s",
+  "team": "BHA"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 96,
+  "last5": [
+   1,
+   1,
+   3,
+   3,
+   2
+  ],
+  "minutes": 685,
+  "name": "Damsgaard",
   "news": "",
   "points": 29,
   "pos": "MID",
-  "starts": 3,
-  "status": "a",
-  "team": "IPS"
- },
- {
-  "appearances": 7,
-  "defcon_hits": 1,
-  "defcon_rate": 0.14,
-  "id": 85,
-  "last5": [
-   10,
-   1,
-   6,
-   7,
-   2
-  ],
-  "minutes": 588,
-  "name": "Van den Berg",
-  "news": "",
-  "points": 29,
-  "pos": "DEF",
-  "starts": 7,
+  "starts": 6,
   "status": "a",
   "team": "BRE"
  },
  {
-  "appearances": 12,
+  "appearances": 11,
   "defcon_hits": 1,
-  "defcon_rate": 0.08,
-  "id": 149,
+  "defcon_rate": 0.09,
+  "id": 119,
   "last5": [
+   0,
+   8,
    6,
-   0,
-   0,
-   1,
-   8
+   -2,
+   6
   ],
-  "minutes": 960,
-  "name": "Colwill",
+  "minutes": 622,
+  "name": "Costinha",
   "news": "",
   "points": 29,
   "pos": "DEF",
-  "starts": 11,
+  "starts": 4,
   "status": "a",
-  "team": "CHE"
+  "team": "BHA"
  },
  {
   "appearances": 9,
@@ -1764,67 +1932,67 @@
   "team": "EVE"
  },
  {
-  "appearances": 7,
+  "appearances": 10,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 123,
+  "id": 157,
   "last5": [
    1,
+   3,
    1,
-   1,
-   1,
-   3
+   2,
+   9
   ],
-  "minutes": 259,
-  "name": "Hinshelwood",
+  "minutes": 276,
+  "name": "Estêvão",
   "news": "",
   "points": 29,
   "pos": "MID",
   "starts": 2,
   "status": "a",
-  "team": "BHA"
+  "team": "CHE"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 2,
+  "defcon_rate": 0.17,
+  "id": 75,
+  "last5": [
+   4,
+   7,
+   3,
+   1,
+   1
+  ],
+  "minutes": 588,
+  "name": "Christie",
+  "news": "",
+  "points": 28,
+  "pos": "MID",
+  "starts": 7,
+  "status": "a",
+  "team": "BOU"
  },
  {
   "appearances": 9,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 339,
+  "id": 185,
   "last5": [
-   1,
+   6,
    2,
-   1,
-   19,
-   1
+   7,
+   2,
+   3
   ],
-  "minutes": 339,
-  "name": "Longstaff",
+  "minutes": 731,
+  "name": "Sakamoto",
   "news": "",
   "points": 28,
   "pos": "MID",
-  "starts": 4,
+  "starts": 7,
   "status": "a",
-  "team": "LEE"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 1,
-  "defcon_rate": 0.1,
-  "id": 632,
-  "last5": [
-   2,
-   0,
-   1,
-   2,
-   5
-  ],
-  "minutes": 720,
-  "name": "Andrés",
-  "news": "",
-  "points": 28,
-  "pos": "MID",
-  "starts": 9,
-  "status": "a",
-  "team": "BHA"
+  "team": "COV"
  },
  {
   "appearances": 6,
@@ -1848,27 +2016,6 @@
   "team": "EVE"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 2,
-  "defcon_rate": 0.17,
-  "id": 75,
-  "last5": [
-   4,
-   7,
-   3,
-   1,
-   1
-  ],
-  "minutes": 561,
-  "name": "Christie",
-  "news": "",
-  "points": 27,
-  "pos": "MID",
-  "starts": 7,
-  "status": "a",
-  "team": "BOU"
- },
- {
   "appearances": 8,
   "defcon_hits": 5,
   "defcon_rate": 0.62,
@@ -1888,27 +2035,6 @@
   "starts": 7,
   "status": "a",
   "team": "NEW"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 96,
-  "last5": [
-   1,
-   1,
-   3,
-   3,
-   2
-  ],
-  "minutes": 601,
-  "name": "Damsgaard",
-  "news": "",
-  "points": 27,
-  "pos": "MID",
-  "starts": 6,
-  "status": "a",
-  "team": "BRE"
  },
  {
   "appearances": 13,
@@ -1932,25 +2058,46 @@
   "team": "FUL"
  },
  {
-  "appearances": 9,
+  "appearances": 13,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 185,
+  "id": 184,
   "last5": [
-   6,
-   2,
-   7,
-   2,
+   1,
+   1,
+   1,
+   1,
    3
   ],
-  "minutes": 641,
-  "name": "Sakamoto",
+  "minutes": 958,
+  "name": "Grimes",
   "news": "",
   "points": 26,
   "pos": "MID",
-  "starts": 7,
+  "starts": 10,
   "status": "a",
   "team": "COV"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 6,
+  "defcon_rate": 0.46,
+  "id": 259,
+  "last5": [
+   2,
+   1,
+   0,
+   1,
+   3
+  ],
+  "minutes": 1260,
+  "name": "Diop",
+  "news": "",
+  "points": 26,
+  "pos": "DEF",
+  "starts": 13,
+  "status": "a",
+  "team": "IPS"
  },
  {
   "appearances": 9,
@@ -1964,7 +2111,7 @@
    2,
    1
   ],
-  "minutes": 373,
+  "minutes": 394,
   "name": "Dorgu",
   "news": "",
   "points": 26,
@@ -1972,6 +2119,69 @@
   "starts": 5,
   "status": "a",
   "team": "MUN"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 369,
+  "last5": [
+   1,
+   1,
+   13,
+   1,
+   2
+  ],
+  "minutes": 406,
+  "name": "Ngumoha",
+  "news": "",
+  "points": 26,
+  "pos": "MID",
+  "starts": 4,
+  "status": "a",
+  "team": "LIV"
+ },
+ {
+  "appearances": 9,
+  "defcon_hits": 2,
+  "defcon_rate": 0.22,
+  "id": 635,
+  "last5": [
+   1,
+   1,
+   2,
+   4,
+   1
+  ],
+  "minutes": 598,
+  "name": "Timber",
+  "news": "",
+  "points": 26,
+  "pos": "MID",
+  "starts": 7,
+  "status": "a",
+  "team": "CRY"
+ },
+ {
+  "appearances": 8,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 644,
+  "last5": [
+   7,
+   2,
+   1,
+   7,
+   2
+  ],
+  "minutes": 552,
+  "name": "Thomas",
+  "news": "",
+  "points": 26,
+  "pos": "MID",
+  "starts": 5,
+  "status": "a",
+  "team": "HUL"
  },
  {
   "appearances": 8,
@@ -1995,46 +2205,46 @@
   "team": "NEW"
  },
  {
-  "appearances": 13,
-  "defcon_hits": 6,
-  "defcon_rate": 0.46,
-  "id": 259,
+  "appearances": 10,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 398,
   "last5": [
+   1,
+   1,
+   1,
    2,
-   1,
-   0,
-   1,
-   3
+   1
   ],
-  "minutes": 1170,
-  "name": "Diop",
+  "minutes": 488,
+  "name": "Foden",
   "news": "",
   "points": 25,
-  "pos": "DEF",
-  "starts": 13,
+  "pos": "MID",
+  "starts": 5,
   "status": "a",
-  "team": "IPS"
+  "team": "MCI"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 1,
-  "defcon_rate": 0.08,
-  "id": 201,
+  "appearances": 9,
+  "defcon_hits": 3,
+  "defcon_rate": 0.33,
+  "id": 267,
   "last5": [
-   0,
    2,
-   0,
    4,
-   4
+   4,
+   3,
+   2
   ],
-  "minutes": 897,
-  "name": "Muñoz",
+  "minutes": 829,
+  "name": "Lukić",
   "news": "",
   "points": 25,
-  "pos": "DEF",
-  "starts": 10,
+  "pos": "MID",
+  "starts": 9,
   "status": "a",
-  "team": "NFO"
+  "team": "IPS"
  },
  {
   "appearances": 10,
@@ -2100,48 +2310,6 @@
   "team": "CHE"
  },
  {
-  "appearances": 11,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 369,
-  "last5": [
-   1,
-   1,
-   13,
-   1,
-   2
-  ],
-  "minutes": 399,
-  "name": "Ngumoha",
-  "news": "",
-  "points": 25,
-  "pos": "MID",
-  "starts": 4,
-  "status": "a",
-  "team": "LIV"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 2,
-  "defcon_rate": 0.15,
-  "id": 588,
-  "last5": [
-   1,
-   1,
-   1,
-   0,
-   1
-  ],
-  "minutes": 863,
-  "name": "Khalaili",
-  "news": "",
-  "points": 25,
-  "pos": "DEF",
-  "starts": 9,
-  "status": "a",
-  "team": "CRY"
- },
- {
   "appearances": 10,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -2161,27 +2329,6 @@
   "starts": 3,
   "status": "i",
   "team": "BHA"
- },
- {
-  "appearances": 9,
-  "defcon_hits": 2,
-  "defcon_rate": 0.22,
-  "id": 635,
-  "last5": [
-   1,
-   1,
-   2,
-   4,
-   1
-  ],
-  "minutes": 585,
-  "name": "Timber",
-  "news": "",
-  "points": 25,
-  "pos": "MID",
-  "starts": 7,
-  "status": "a",
-  "team": "CRY"
  },
  {
   "appearances": 10,
@@ -2224,69 +2371,6 @@
   "starts": 6,
   "status": "a",
   "team": "NEW"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 184,
-  "last5": [
-   1,
-   1,
-   1,
-   1,
-   3
-  ],
-  "minutes": 897,
-  "name": "Grimes",
-  "news": "",
-  "points": 24,
-  "pos": "MID",
-  "starts": 10,
-  "status": "a",
-  "team": "COV"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 398,
-  "last5": [
-   1,
-   1,
-   1,
-   2,
-   1
-  ],
-  "minutes": 453,
-  "name": "Foden",
-  "news": "",
-  "points": 24,
-  "pos": "MID",
-  "starts": 5,
-  "status": "a",
-  "team": "MCI"
- },
- {
-  "appearances": 9,
-  "defcon_hits": 3,
-  "defcon_rate": 0.33,
-  "id": 267,
-  "last5": [
-   2,
-   4,
-   4,
-   3,
-   2
-  ],
-  "minutes": 755,
-  "name": "Lukić",
-  "news": "",
-  "points": 24,
-  "pos": "MID",
-  "starts": 9,
-  "status": "a",
-  "team": "IPS"
  },
  {
   "appearances": 13,
@@ -2436,6 +2520,27 @@
   "team": "HUL"
  },
  {
+  "appearances": 13,
+  "defcon_hits": 2,
+  "defcon_rate": 0.15,
+  "id": 588,
+  "last5": [
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "minutes": 876,
+  "name": "Khalaili",
+  "news": "",
+  "points": 24,
+  "pos": "DEF",
+  "starts": 9,
+  "status": "a",
+  "team": "CRY"
+ },
+ {
   "appearances": 10,
   "defcon_hits": 2,
   "defcon_rate": 0.2,
@@ -2447,7 +2552,7 @@
    0,
    5
   ],
-  "minutes": 768,
+  "minutes": 813,
   "name": "Cash",
   "news": "",
   "points": 23,
@@ -2455,69 +2560,6 @@
   "starts": 8,
   "status": "a",
   "team": "AVL"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 1,
-  "defcon_rate": 0.1,
-  "id": 572,
-  "last5": [
-   8,
-   2,
-   1,
-   1,
-   1
-  ],
-  "minutes": 460,
-  "name": "Florentino",
-  "news": "",
-  "points": 23,
-  "pos": "MID",
-  "starts": 5,
-  "status": "a",
-  "team": "IPS"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 1,
-  "defcon_rate": 0.09,
-  "id": 119,
-  "last5": [
-   0,
-   8,
-   6,
-   -2,
-   6
-  ],
-  "minutes": 532,
-  "name": "Costinha",
-  "news": "",
-  "points": 23,
-  "pos": "DEF",
-  "starts": 4,
-  "status": "a",
-  "team": "BHA"
- },
- {
-  "appearances": 8,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 644,
-  "last5": [
-   7,
-   2,
-   1,
-   7,
-   2
-  ],
-  "minutes": 482,
-  "name": "Thomas",
-  "news": "",
-  "points": 23,
-  "pos": "MID",
-  "starts": 5,
-  "status": "a",
-  "team": "HUL"
  },
  {
   "appearances": 10,
@@ -2531,10 +2573,10 @@
    4,
    1
   ],
-  "minutes": 740,
+  "minutes": 830,
   "name": "Pau",
   "news": "",
-  "points": 22,
+  "points": 23,
   "pos": "DEF",
   "starts": 9,
   "status": "a",
@@ -2552,35 +2594,203 @@
    2,
    1
   ],
-  "minutes": 565,
+  "minutes": 591,
   "name": "Maeda",
   "news": "",
-  "points": 22,
+  "points": 23,
   "pos": "MID",
   "starts": 7,
   "status": "a",
   "team": "IPS"
  },
  {
-  "appearances": 9,
-  "defcon_hits": 3,
-  "defcon_rate": 0.33,
-  "id": 159,
+  "appearances": 12,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 315,
   "last5": [
-   3,
-   3,
+   2,
    1,
-   4,
+   1,
+   2,
+   1
+  ],
+  "minutes": 814,
+  "name": "Fatawu",
+  "news": "",
+  "points": 23,
+  "pos": "MID",
+  "starts": 9,
+  "status": "a",
+  "team": "IPS"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 583,
+  "last5": [
+   1,
+   2,
+   1,
+   1,
+   2
+  ],
+  "minutes": 727,
+  "name": "Chavarria",
+  "news": "",
+  "points": 23,
+  "pos": "DEF",
+  "starts": 6,
+  "status": "a",
+  "team": "CHE"
+ },
+ {
+  "appearances": 9,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 598,
+  "last5": [
+   1,
+   1,
+   1,
+   2,
+   1
+  ],
+  "minutes": 372,
+  "name": "Cherif",
+  "news": "",
+  "points": 23,
+  "pos": "FWD",
+  "starts": 4,
+  "status": "a",
+  "team": "COV"
+ },
+ {
+  "appearances": 10,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 631,
+  "last5": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "minutes": 246,
+  "name": "Mbaye",
+  "news": "",
+  "points": 23,
+  "pos": "MID",
+  "starts": 0,
+  "status": "a",
+  "team": "AVL"
+ },
+ {
+  "appearances": 9,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 300,
+  "last5": [
+   1,
+   2,
+   3,
+   3,
    3
   ],
-  "minutes": 641,
-  "name": "Caicedo",
+  "minutes": 900,
+  "name": "Walton",
+  "news": "",
+  "points": 22,
+  "pos": "GKP",
+  "starts": 9,
+  "status": "a",
+  "team": "IPS"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 2,
+  "defcon_rate": 0.15,
+  "id": 417,
+  "last5": [
+   3,
+   0,
+   0,
+   0,
+   1
+  ],
+  "minutes": 997,
+  "name": "Dalot",
+  "news": "",
+  "points": 22,
+  "pos": "DEF",
+  "starts": 10,
+  "status": "a",
+  "team": "MUN"
+ },
+ {
+  "appearances": 9,
+  "defcon_hits": 1,
+  "defcon_rate": 0.11,
+  "id": 188,
+  "last5": [
+   4,
+   4,
+   2,
+   1,
+   3
+  ],
+  "minutes": 476,
+  "name": "Torp",
   "news": "",
   "points": 22,
   "pos": "MID",
-  "starts": 8,
+  "starts": 4,
   "status": "a",
-  "team": "CHE"
+  "team": "COV"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 337,
+  "last5": [
+   3,
+   1,
+   7,
+   1,
+   1
+  ],
+  "minutes": 379,
+  "name": "Aaronson",
+  "news": "",
+  "points": 22,
+  "pos": "MID",
+  "starts": 3,
+  "status": "a",
+  "team": "LEE"
+ },
+ {
+  "appearances": 5,
+  "defcon_hits": 2,
+  "defcon_rate": 0.4,
+  "id": 327,
+  "last5": [
+   10,
+   1,
+   1,
+   1,
+   8
+  ],
+  "minutes": 259,
+  "name": "Bijol",
+  "news": "",
+  "points": 22,
+  "pos": "DEF",
+  "starts": 3,
+  "status": "a",
+  "team": "LEE"
  },
  {
   "appearances": 4,
@@ -2625,45 +2835,66 @@
  },
  {
   "appearances": 9,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 598,
+  "defcon_hits": 3,
+  "defcon_rate": 0.33,
+  "id": 213,
   "last5": [
    1,
+   3,
    1,
    1,
-   2,
-   1
+   4
   ],
-  "minutes": 361,
-  "name": "Cherif",
+  "minutes": 405,
+  "name": "Lerma",
   "news": "",
-  "points": 22,
-  "pos": "FWD",
+  "points": 21,
+  "pos": "MID",
   "starts": 4,
   "status": "a",
-  "team": "COV"
+  "team": "CRY"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 71,
+  "last5": [
+   2,
+   6,
+   1,
+   1,
+   1
+  ],
+  "minutes": 425,
+  "name": "Cook",
+  "news": "",
+  "points": 21,
+  "pos": "MID",
+  "starts": 4,
+  "status": "a",
+  "team": "BOU"
  },
  {
   "appearances": 9,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 300,
+  "id": 97,
   "last5": [
+   3,
    1,
-   2,
-   3,
-   3,
-   3
+   4,
+   1,
+   1
   ],
-  "minutes": 810,
-  "name": "Walton",
+  "minutes": 373,
+  "name": "Jensen",
   "news": "",
   "points": 21,
-  "pos": "GKP",
-  "starts": 9,
+  "pos": "MID",
+  "starts": 4,
   "status": "a",
-  "team": "IPS"
+  "team": "BRE"
  },
  {
   "appearances": 9,
@@ -2708,48 +2939,6 @@
   "team": "EVE"
  },
  {
-  "appearances": 11,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 337,
-  "last5": [
-   3,
-   1,
-   7,
-   1,
-   1
-  ],
-  "minutes": 332,
-  "name": "Aaronson",
-  "news": "",
-  "points": 21,
-  "pos": "MID",
-  "starts": 3,
-  "status": "a",
-  "team": "LEE"
- },
- {
-  "appearances": 5,
-  "defcon_hits": 2,
-  "defcon_rate": 0.4,
-  "id": 327,
-  "last5": [
-   10,
-   1,
-   1,
-   1,
-   8
-  ],
-  "minutes": 258,
-  "name": "Bijol",
-  "news": "",
-  "points": 21,
-  "pos": "DEF",
-  "starts": 3,
-  "status": "a",
-  "team": "LEE"
- },
- {
   "appearances": 10,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -2761,7 +2950,7 @@
    1,
    2
   ],
-  "minutes": 875,
+  "minutes": 965,
   "name": "Maatsen",
   "news": "",
   "points": 21,
@@ -2792,46 +2981,67 @@
   "team": "CHE"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 315,
-  "last5": [
-   2,
-   1,
-   1,
-   2,
-   1
-  ],
-  "minutes": 751,
-  "name": "Fatawu",
-  "news": "",
-  "points": 21,
-  "pos": "MID",
-  "starts": 9,
-  "status": "a",
-  "team": "IPS"
- },
- {
   "appearances": 10,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 157,
+  "id": 125,
   "last5": [
    1,
-   3,
    1,
    2,
-   9
+   2,
+   1
   ],
-  "minutes": 269,
-  "name": "Estêvão",
+  "minutes": 415,
+  "name": "Georginio",
+  "news": "",
+  "points": 21,
+  "pos": "FWD",
+  "starts": 3,
+  "status": "a",
+  "team": "BHA"
+ },
+ {
+  "appearances": 6,
+  "defcon_hits": 2,
+  "defcon_rate": 0.33,
+  "id": 581,
+  "last5": [
+   4,
+   2,
+   1,
+   2,
+   4
+  ],
+  "minutes": 523,
+  "name": "Diomande",
+  "news": "",
+  "points": 21,
+  "pos": "DEF",
+  "starts": 5,
+  "status": "a",
+  "team": "NFO"
+ },
+ {
+  "appearances": 7,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 589,
+  "last5": [
+   1,
+   1,
+   3,
+   3,
+   1
+  ],
+  "minutes": 432,
+  "name": "Gourna-Douath",
   "news": "",
   "points": 21,
   "pos": "MID",
-  "starts": 2,
+  "starts": 3,
   "status": "a",
-  "team": "CHE"
+  "team": "HUL"
  },
  {
   "appearances": 7,
@@ -2876,67 +3086,46 @@
   "team": "BRE"
  },
  {
-  "appearances": 9,
+  "appearances": 12,
   "defcon_hits": 3,
-  "defcon_rate": 0.33,
-  "id": 213,
+  "defcon_rate": 0.25,
+  "id": 418,
   "last5": [
-   1,
+   0,
+   0,
+   0,
    3,
-   1,
-   1,
-   4
+   -1
   ],
-  "minutes": 403,
-  "name": "Lerma",
-  "news": "",
+  "minutes": 1089,
+  "name": "Maguire",
+  "news": "Unspecified injury - 50% chance of playing",
   "points": 20,
-  "pos": "MID",
-  "starts": 4,
-  "status": "a",
-  "team": "CRY"
+  "pos": "DEF",
+  "starts": 11,
+  "status": "d",
+  "team": "MUN"
  },
  {
-  "appearances": 11,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 71,
+  "appearances": 7,
+  "defcon_hits": 1,
+  "defcon_rate": 0.14,
+  "id": 423,
   "last5": [
-   2,
-   6,
-   1,
-   1,
-   1
-  ],
-  "minutes": 398,
-  "name": "Cook",
-  "news": "",
-  "points": 20,
-  "pos": "MID",
-  "starts": 4,
-  "status": "a",
-  "team": "BOU"
- },
- {
-  "appearances": 9,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 97,
-  "last5": [
-   3,
-   1,
    4,
-   1,
-   1
+   2,
+   3,
+   0,
+   7
   ],
-  "minutes": 363,
-  "name": "Jensen",
-  "news": "",
+  "minutes": 605,
+  "name": "Shaw",
+  "news": "Unspecified injury - 50% chance of playing",
   "points": 20,
-  "pos": "MID",
-  "starts": 4,
-  "status": "a",
-  "team": "BRE"
+  "pos": "DEF",
+  "starts": 6,
+  "status": "d",
+  "team": "MUN"
  },
  {
   "appearances": 11,
@@ -2971,7 +3160,7 @@
    3,
    1
   ],
-  "minutes": 477,
+  "minutes": 500,
   "name": "Yarmoliuk",
   "news": "",
   "points": 20,
@@ -3002,46 +3191,25 @@
   "team": "EVE"
  },
  {
-  "appearances": 7,
-  "defcon_hits": 1,
-  "defcon_rate": 0.14,
-  "id": 423,
-  "last5": [
-   4,
-   2,
-   3,
-   0,
-   7
-  ],
-  "minutes": 560,
-  "name": "Shaw",
-  "news": "",
-  "points": 19,
-  "pos": "DEF",
-  "starts": 6,
-  "status": "a",
-  "team": "MUN"
- },
- {
-  "appearances": 10,
+  "appearances": 11,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 125,
+  "id": 347,
   "last5": [
    1,
    1,
    2,
-   2,
+   1,
    1
   ],
-  "minutes": 337,
-  "name": "Georginio",
+  "minutes": 244,
+  "name": "Nmecha",
   "news": "",
   "points": 19,
   "pos": "FWD",
-  "starts": 3,
+  "starts": 1,
   "status": "a",
-  "team": "BHA"
+  "team": "LEE"
  },
  {
   "appearances": 8,
@@ -3066,6 +3234,27 @@
  },
  {
   "appearances": 10,
+  "defcon_hits": 3,
+  "defcon_rate": 0.3,
+  "id": 203,
+  "last5": [
+   -2,
+   0,
+   3,
+   1,
+   1
+  ],
+  "minutes": 917,
+  "name": "Canvot",
+  "news": "",
+  "points": 19,
+  "pos": "DEF",
+  "starts": 9,
+  "status": "a",
+  "team": "CRY"
+ },
+ {
+  "appearances": 10,
   "defcon_hits": 1,
   "defcon_rate": 0.1,
   "id": 574,
@@ -3086,25 +3275,46 @@
   "team": "COV"
  },
  {
-  "appearances": 12,
-  "defcon_hits": 3,
-  "defcon_rate": 0.25,
-  "id": 418,
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 646,
   "last5": [
+   1,
    0,
-   0,
-   0,
-   3,
-   -1
+   2,
+   1,
+   1
   ],
-  "minutes": 1013,
-  "name": "Maguire",
+  "minutes": 293,
+  "name": "Flemming",
+  "news": "",
+  "points": 19,
+  "pos": "FWD",
+  "starts": 1,
+  "status": "a",
+  "team": "IPS"
+ },
+ {
+  "appearances": 12,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 46,
+  "last5": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "minutes": 425,
+  "name": "Barkley",
   "news": "",
   "points": 18,
-  "pos": "DEF",
-  "starts": 11,
+  "pos": "MID",
+  "starts": 4,
   "status": "a",
-  "team": "MUN"
+  "team": "AVL"
  },
  {
   "appearances": 6,
@@ -3139,7 +3349,7 @@
    1,
    1
   ],
-  "minutes": 391,
+  "minutes": 405,
   "name": "Wilson",
   "news": "",
   "points": 18,
@@ -3147,6 +3357,27 @@
   "starts": 3,
   "status": "a",
   "team": "LEE"
+ },
+ {
+  "appearances": 8,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 198,
+  "last5": [
+   3,
+   2,
+   2,
+   1,
+   3
+  ],
+  "minutes": 810,
+  "name": "Henderson",
+  "news": "",
+  "points": 18,
+  "pos": "GKP",
+  "starts": 8,
+  "status": "a",
+  "team": "CRY"
  },
  {
   "appearances": 13,
@@ -3170,25 +3401,25 @@
   "team": "ARS"
  },
  {
-  "appearances": 9,
-  "defcon_hits": 1,
-  "defcon_rate": 0.11,
-  "id": 188,
+  "appearances": 8,
+  "defcon_hits": 4,
+  "defcon_rate": 0.5,
+  "id": 153,
   "last5": [
-   4,
-   4,
-   2,
+   3,
+   3,
+   3,
    1,
-   3
+   1
   ],
-  "minutes": 386,
-  "name": "Torp",
+  "minutes": 679,
+  "name": "Disasi",
   "news": "",
   "points": 18,
-  "pos": "MID",
-  "starts": 4,
+  "pos": "DEF",
+  "starts": 7,
   "status": "a",
-  "team": "COV"
+  "team": "CRY"
  },
  {
   "appearances": 5,
@@ -3212,67 +3443,46 @@
   "team": "TOT"
  },
  {
-  "appearances": 11,
+  "appearances": 10,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 646,
+  "id": 618,
   "last5": [
    1,
-   0,
-   2,
+   1,
+   1,
    1,
    1
   ],
-  "minutes": 278,
-  "name": "Flemming",
+  "minutes": 314,
+  "name": "Cho",
   "news": "",
   "points": 18,
-  "pos": "FWD",
-  "starts": 1,
+  "pos": "MID",
+  "starts": 2,
   "status": "a",
-  "team": "IPS"
+  "team": "HUL"
  },
  {
-  "appearances": 12,
+  "appearances": 6,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 46,
+  "id": 328,
   "last5": [
    1,
-   1,
-   1,
-   1,
-   1
+   5,
+   -2,
+   0,
+   6
   ],
-  "minutes": 413,
-  "name": "Barkley",
-  "news": "",
-  "points": 17,
-  "pos": "MID",
-  "starts": 4,
-  "status": "a",
-  "team": "AVL"
- },
- {
-  "appearances": 13,
-  "defcon_hits": 2,
-  "defcon_rate": 0.15,
-  "id": 417,
-  "last5": [
-   3,
-   0,
-   0,
-   0,
-   1
-  ],
-  "minutes": 907,
-  "name": "Dalot",
+  "minutes": 380,
+  "name": "Struijk",
   "news": "",
   "points": 17,
   "pos": "DEF",
-  "starts": 10,
+  "starts": 3,
   "status": "a",
-  "team": "MUN"
+  "team": "BHA"
  },
  {
   "appearances": 13,
@@ -3296,46 +3506,88 @@
   "team": "EVE"
  },
  {
-  "appearances": 10,
-  "defcon_hits": 3,
-  "defcon_rate": 0.3,
-  "id": 203,
+  "appearances": 6,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 152,
   "last5": [
-   -2,
-   0,
-   3,
    1,
+   0,
+   6,
+   2,
    1
   ],
-  "minutes": 827,
-  "name": "Canvot",
+  "minutes": 255,
+  "name": "Palestra",
   "news": "",
   "points": 17,
   "pos": "DEF",
-  "starts": 9,
+  "starts": 2,
+  "status": "a",
+  "team": "CHE"
+ },
+ {
+  "appearances": 8,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 616,
+  "last5": [
+   2,
+   1,
+   2,
+   6,
+   3
+  ],
+  "minutes": 475,
+  "name": "Bouaddi",
+  "news": "",
+  "points": 17,
+  "pos": "MID",
+  "starts": 5,
+  "status": "a",
+  "team": "MCI"
+ },
+ {
+  "appearances": 6,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 636,
+  "last5": [
+   1,
+   1,
+   4,
+   1,
+   4
+  ],
+  "minutes": 158,
+  "name": "Osorio",
+  "news": "",
+  "points": 17,
+  "pos": "MID",
+  "starts": 0,
   "status": "a",
   "team": "CRY"
  },
  {
-  "appearances": 11,
+  "appearances": 5,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 583,
+  "id": 655,
   "last5": [
-   1,
+   2,
+   8,
    2,
    1,
-   1,
-   2
+   3
   ],
-  "minutes": 637,
-  "name": "Chavarria",
+  "minutes": 360,
+  "name": "Gboho",
   "news": "",
   "points": 17,
-  "pos": "DEF",
-  "starts": 6,
+  "pos": "MID",
+  "starts": 4,
   "status": "a",
-  "team": "CHE"
+  "team": "COV"
  },
  {
   "appearances": 9,
@@ -3360,27 +3612,6 @@
  },
  {
   "appearances": 8,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 198,
-  "last5": [
-   3,
-   2,
-   2,
-   1,
-   3
-  ],
-  "minutes": 720,
-  "name": "Henderson",
-  "news": "",
-  "points": 16,
-  "pos": "GKP",
-  "starts": 8,
-  "status": "a",
-  "team": "CRY"
- },
- {
-  "appearances": 8,
   "defcon_hits": 2,
   "defcon_rate": 0.25,
   "id": 516,
@@ -3399,6 +3630,27 @@
   "starts": 5,
   "status": "a",
   "team": "TOT"
+ },
+ {
+  "appearances": 5,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 489,
+  "last5": [
+   1,
+   2,
+   1,
+   1,
+   10
+  ],
+  "minutes": 306,
+  "name": "Yates",
+  "news": "",
+  "points": 16,
+  "pos": "MID",
+  "starts": 3,
+  "status": "a",
+  "team": "NFO"
  },
  {
   "appearances": 8,
@@ -3422,6 +3674,26 @@
   "team": "NFO"
  },
  {
+  "appearances": 4,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 100,
+  "last5": [
+   6,
+   6,
+   0,
+   3
+  ],
+  "minutes": 22,
+  "name": "Carvalho",
+  "news": "",
+  "points": 16,
+  "pos": "MID",
+  "starts": 0,
+  "status": "a",
+  "team": "BRE"
+ },
+ {
   "appearances": 10,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -3441,6 +3713,48 @@
   "starts": 5,
   "status": "a",
   "team": "COV"
+ },
+ {
+  "appearances": 10,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 241,
+  "last5": [
+   2,
+   1,
+   0,
+   2,
+   3
+  ],
+  "minutes": 536,
+  "name": "McNeil",
+  "news": "",
+  "points": 16,
+  "pos": "MID",
+  "starts": 6,
+  "status": "a",
+  "team": "CRY"
+ },
+ {
+  "appearances": 9,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 440,
+  "last5": [
+   0,
+   5,
+   1,
+   2,
+   3
+  ],
+  "minutes": 300,
+  "name": "Zirkzee",
+  "news": "",
+  "points": 16,
+  "pos": "FWD",
+  "starts": 2,
+  "status": "a",
+  "team": "MUN"
  },
  {
   "appearances": 10,
@@ -3485,46 +3799,46 @@
   "team": "SUN"
  },
  {
-  "appearances": 8,
+  "appearances": 7,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 616,
+  "id": 617,
   "last5": [
    2,
-   1,
+   7,
    2,
-   6,
-   3
+   1,
+   1
   ],
-  "minutes": 440,
-  "name": "Bouaddi",
+  "minutes": 298,
+  "name": "Goretzka",
   "news": "",
   "points": 16,
   "pos": "MID",
-  "starts": 5,
+  "starts": 3,
   "status": "a",
-  "team": "MCI"
+  "team": "AVL"
  },
  {
-  "appearances": 5,
+  "appearances": 9,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 655,
+  "id": 289,
   "last5": [
    2,
-   8,
-   2,
+   0,
+   3,
    1,
-   3
+   1
   ],
-  "minutes": 315,
-  "name": "Gboho",
+  "minutes": 618,
+  "name": "Crooks",
   "news": "",
-  "points": 16,
+  "points": 15,
   "pos": "MID",
-  "starts": 4,
+  "starts": 7,
   "status": "a",
-  "team": "COV"
+  "team": "HUL"
  },
  {
   "appearances": 8,
@@ -3548,135 +3862,52 @@
   "team": "FUL"
  },
  {
-  "appearances": 11,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 347,
-  "last5": [
-   1,
-   1,
-   2,
-   1,
-   1
-  ],
-  "minutes": 230,
-  "name": "Nmecha",
-  "news": "",
-  "points": 15,
-  "pos": "FWD",
-  "starts": 1,
-  "status": "a",
-  "team": "LEE"
- },
- {
   "appearances": 5,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 489,
+  "id": 77,
   "last5": [
    1,
-   2,
    1,
+   8,
    1,
-   10
+   3
   ],
-  "minutes": 250,
-  "name": "Yates",
+  "minutes": 102,
+  "name": "Adli",
   "news": "",
   "points": 15,
   "pos": "MID",
-  "starts": 3,
+  "starts": 1,
   "status": "a",
-  "team": "NFO"
+  "team": "BOU"
  },
  {
-  "appearances": 4,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 100,
+  "appearances": 8,
+  "defcon_hits": 1,
+  "defcon_rate": 0.12,
+  "id": 162,
   "last5": [
-   6,
-   6,
-   0,
-   3
+   1,
+   3,
+   2,
+   1,
+   0
   ],
-  "minutes": 17,
-  "name": "Carvalho",
+  "minutes": 435,
+  "name": "Andrey Santos",
   "news": "",
   "points": 15,
   "pos": "MID",
-  "starts": 0,
-  "status": "a",
-  "team": "BRE"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 241,
-  "last5": [
-   2,
-   1,
-   0,
-   2,
-   3
-  ],
-  "minutes": 515,
-  "name": "McNeil",
-  "news": "",
-  "points": 15,
-  "pos": "MID",
-  "starts": 6,
-  "status": "a",
-  "team": "CRY"
- },
- {
-  "appearances": 9,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 440,
-  "last5": [
-   0,
-   5,
-   1,
-   2,
-   3
-  ],
-  "minutes": 286,
-  "name": "Zirkzee",
-  "news": "",
-  "points": 15,
-  "pos": "FWD",
-  "starts": 2,
+  "starts": 4,
   "status": "a",
   "team": "MUN"
  },
  {
-  "appearances": 7,
+  "appearances": 11,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 617,
-  "last5": [
-   2,
-   7,
-   2,
-   1,
-   1
-  ],
-  "minutes": 268,
-  "name": "Goretzka",
-  "news": "",
-  "points": 15,
-  "pos": "MID",
-  "starts": 3,
-  "status": "a",
-  "team": "AVL"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 618,
+  "id": 136,
   "last5": [
    1,
    1,
@@ -3684,14 +3915,14 @@
    1,
    1
   ],
-  "minutes": 251,
-  "name": "Cho",
+  "minutes": 271,
+  "name": "Welbeck",
   "news": "",
-  "points": 15,
-  "pos": "MID",
+  "points": 14,
+  "pos": "FWD",
   "starts": 2,
   "status": "a",
-  "team": "HUL"
+  "team": "CHE"
  },
  {
   "appearances": 4,
@@ -3735,27 +3966,6 @@
   "team": "SUN"
  },
  {
-  "appearances": 5,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 77,
-  "last5": [
-   1,
-   1,
-   8,
-   1,
-   3
-  ],
-  "minutes": 88,
-  "name": "Adli",
-  "news": "",
-  "points": 14,
-  "pos": "MID",
-  "starts": 1,
-  "status": "a",
-  "team": "BOU"
- },
- {
   "appearances": 6,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -3796,27 +4006,6 @@
   "starts": 4,
   "status": "d",
   "team": "NEW"
- },
- {
-  "appearances": 6,
-  "defcon_hits": 2,
-  "defcon_rate": 0.33,
-  "id": 581,
-  "last5": [
-   4,
-   2,
-   1,
-   2,
-   4
-  ],
-  "minutes": 433,
-  "name": "Diomande",
-  "news": "",
-  "points": 14,
-  "pos": "DEF",
-  "starts": 5,
-  "status": "a",
-  "team": "NFO"
  },
  {
   "appearances": 9,
@@ -3966,6 +4155,27 @@
   "team": "HUL"
  },
  {
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 381,
+  "last5": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "minutes": 174,
+  "name": "Koumas",
+  "news": "",
+  "points": 13,
+  "pos": "MID",
+  "starts": 1,
+  "status": "a",
+  "team": "LIV"
+ },
+ {
   "appearances": 7,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -4008,31 +4218,31 @@
   "team": "SUN"
  },
  {
-  "appearances": 10,
+  "appearances": 9,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 631,
+  "id": 643,
   "last5": [
    1,
+   0,
    1,
-   1,
-   1,
+   0,
    1
   ],
-  "minutes": 201,
-  "name": "Mbaye",
+  "minutes": 348,
+  "name": "Norton-Cuffy",
   "news": "",
   "points": 13,
-  "pos": "MID",
-  "starts": 0,
+  "pos": "DEF",
+  "starts": 2,
   "status": "a",
-  "team": "AVL"
+  "team": "HUL"
  },
  {
   "appearances": 11,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 136,
+  "id": 490,
   "last5": [
    1,
    1,
@@ -4040,14 +4250,14 @@
    1,
    1
   ],
-  "minutes": 211,
-  "name": "Welbeck",
+  "minutes": 198,
+  "name": "Wood",
   "news": "",
   "points": 12,
   "pos": "FWD",
-  "starts": 2,
+  "starts": 0,
   "status": "a",
-  "team": "CHE"
+  "team": "NFO"
  },
  {
   "appearances": 5,
@@ -4071,25 +4281,46 @@
   "team": "NEW"
  },
  {
-  "appearances": 8,
-  "defcon_hits": 4,
-  "defcon_rate": 0.5,
-  "id": 153,
+  "appearances": 7,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 430,
   "last5": [
-   3,
-   3,
-   3,
+   2,
+   1,
+   1,
    1,
    1
   ],
-  "minutes": 589,
-  "name": "Disasi",
+  "minutes": 286,
+  "name": "Mount",
   "news": "",
   "points": 12,
-  "pos": "DEF",
-  "starts": 7,
+  "pos": "MID",
+  "starts": 1,
   "status": "a",
-  "team": "CRY"
+  "team": "MUN"
+ },
+ {
+  "appearances": 8,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 186,
+  "last5": [
+   1,
+   3,
+   1,
+   1,
+   1
+  ],
+  "minutes": 367,
+  "name": "Mason-Clark",
+  "news": "",
+  "points": 12,
+  "pos": "MID",
+  "starts": 5,
+  "status": "a",
+  "team": "COV"
  },
  {
   "appearances": 7,
@@ -4131,109 +4362,44 @@
   "team": "ARS"
  },
  {
-  "appearances": 11,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 381,
+  "appearances": 10,
+  "defcon_hits": 4,
+  "defcon_rate": 0.4,
+  "id": 420,
   "last5": [
    1,
-   1,
-   1,
-   1,
-   1
+   2,
+   -4,
+   -1,
+   3
   ],
-  "minutes": 148,
-  "name": "Koumas",
-  "news": "",
+  "minutes": 630,
+  "name": "Yoro",
+  "news": "Hamstring injury - 50% chance of playing",
   "points": 12,
-  "pos": "MID",
-  "starts": 1,
-  "status": "a",
-  "team": "LIV"
+  "pos": "DEF",
+  "starts": 8,
+  "status": "d",
+  "team": "MUN"
  },
  {
-  "appearances": 7,
+  "appearances": 3,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 589,
+  "id": 634,
   "last5": [
+   7,
    1,
-   1,
-   3,
-   3,
-   1
+   -1
   ],
-  "minutes": 369,
-  "name": "Gourna-Douath",
+  "minutes": 145,
+  "name": "Chilwell",
   "news": "",
   "points": 12,
-  "pos": "MID",
-  "starts": 3,
-  "status": "a",
-  "team": "HUL"
- },
- {
-  "appearances": 6,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 636,
-  "last5": [
-   1,
-   1,
-   4,
-   1,
-   4
-  ],
-  "minutes": 90,
-  "name": "Osorio",
-  "news": "",
-  "points": 12,
-  "pos": "MID",
+  "pos": "DEF",
   "starts": 0,
   "status": "a",
   "team": "CRY"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 490,
-  "last5": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ],
-  "minutes": 165,
-  "name": "Wood",
-  "news": "",
-  "points": 11,
-  "pos": "FWD",
-  "starts": 0,
-  "status": "a",
-  "team": "NFO"
- },
- {
-  "appearances": 9,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 289,
-  "last5": [
-   2,
-   0,
-   3,
-   1,
-   1
-  ],
-  "minutes": 528,
-  "name": "Crooks",
-  "news": "",
-  "points": 11,
-  "pos": "MID",
-  "starts": 7,
-  "status": "a",
-  "team": "HUL"
  },
  {
   "appearances": 6,
@@ -4274,48 +4440,6 @@
   "points": 11,
   "pos": "FWD",
   "starts": 1,
-  "status": "a",
-  "team": "COV"
- },
- {
-  "appearances": 6,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 328,
-  "last5": [
-   1,
-   5,
-   -2,
-   0,
-   6
-  ],
-  "minutes": 290,
-  "name": "Struijk",
-  "news": "",
-  "points": 11,
-  "pos": "DEF",
-  "starts": 3,
-  "status": "a",
-  "team": "BHA"
- },
- {
-  "appearances": 8,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 186,
-  "last5": [
-   1,
-   3,
-   1,
-   1,
-   1
-  ],
-  "minutes": 339,
-  "name": "Mason-Clark",
-  "news": "",
-  "points": 11,
-  "pos": "MID",
-  "starts": 5,
   "status": "a",
   "team": "COV"
  },
@@ -4382,6 +4506,27 @@
   "team": "IPS"
  },
  {
+  "appearances": 9,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 144,
+  "last5": [
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "minutes": 400,
+  "name": "Gusto",
+  "news": "",
+  "points": 11,
+  "pos": "DEF",
+  "starts": 4,
+  "status": "a",
+  "team": "CHE"
+ },
+ {
   "appearances": 5,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -4403,46 +4548,25 @@
   "team": "TOT"
  },
  {
-  "appearances": 8,
-  "defcon_hits": 1,
-  "defcon_rate": 0.12,
-  "id": 162,
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 375,
   "last5": [
    1,
-   3,
-   2,
    1,
-   0
+   1,
+   0,
+   1
   ],
-  "minutes": 345,
-  "name": "Andrey Santos",
+  "minutes": 360,
+  "name": "Nyoni",
   "news": "",
   "points": 11,
   "pos": "MID",
-  "starts": 4,
+  "starts": 2,
   "status": "a",
-  "team": "MUN"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 4,
-  "defcon_rate": 0.4,
-  "id": 420,
-  "last5": [
-   1,
-   2,
-   -4,
-   -1,
-   3
-  ],
-  "minutes": 627,
-  "name": "Yoro",
-  "news": "",
-  "points": 11,
-  "pos": "DEF",
-  "starts": 8,
-  "status": "a",
-  "team": "MUN"
+  "team": "LIV"
  },
  {
   "appearances": 6,
@@ -4466,27 +4590,6 @@
   "team": "NEW"
  },
  {
-  "appearances": 6,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 152,
-  "last5": [
-   1,
-   0,
-   6,
-   2,
-   1
-  ],
-  "minutes": 183,
-  "name": "Palestra",
-  "news": "",
-  "points": 11,
-  "pos": "DEF",
-  "starts": 2,
-  "status": "a",
-  "team": "CHE"
- },
- {
   "appearances": 9,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -4506,6 +4609,27 @@
   "starts": 1,
   "status": "a",
   "team": "FUL"
+ },
+ {
+  "appearances": 5,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 406,
+  "last5": [
+   1,
+   1,
+   5,
+   1,
+   1
+  ],
+  "minutes": 173,
+  "name": "Kovačić",
+  "news": "Unspecified injury - 75% chance of playing",
+  "points": 10,
+  "pos": "MID",
+  "starts": 1,
+  "status": "d",
+  "team": "MCI"
  },
  {
   "appearances": 7,
@@ -4571,25 +4695,25 @@
   "team": "MUN"
  },
  {
-  "appearances": 9,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 144,
+  "appearances": 6,
+  "defcon_hits": 1,
+  "defcon_rate": 0.17,
+  "id": 422,
   "last5": [
    1,
    1,
-   1,
-   1,
-   2
+   3,
+   3,
+   0
   ],
-  "minutes": 383,
-  "name": "Gusto",
+  "minutes": 271,
+  "name": "Mazraoui",
   "news": "",
   "points": 10,
   "pos": "DEF",
-  "starts": 4,
+  "starts": 2,
   "status": "a",
-  "team": "CHE"
+  "team": "MUN"
  },
  {
   "appearances": 6,
@@ -4611,27 +4735,6 @@
   "starts": 4,
   "status": "a",
   "team": "AVL"
- },
- {
-  "appearances": 11,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 375,
-  "last5": [
-   1,
-   1,
-   1,
-   0,
-   1
-  ],
-  "minutes": 334,
-  "name": "Nyoni",
-  "news": "",
-  "points": 10,
-  "pos": "MID",
-  "starts": 2,
-  "status": "a",
-  "team": "LIV"
  },
  {
   "appearances": 8,
@@ -4666,7 +4769,7 @@
    2,
    1
   ],
-  "minutes": 152,
+  "minutes": 180,
   "name": "Hamer",
   "news": "",
   "points": 10,
@@ -4686,7 +4789,7 @@
    1,
    1
   ],
-  "minutes": 57,
+  "minutes": 79,
   "name": "Hadjam",
   "news": "",
   "points": 10,
@@ -4696,46 +4799,66 @@
   "team": "BHA"
  },
  {
-  "appearances": 5,
+  "appearances": 9,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 406,
+  "id": 620,
   "last5": [
    1,
    1,
-   5,
+   1,
    1,
    1
   ],
-  "minutes": 119,
-  "name": "Kovačić",
+  "minutes": 238,
+  "name": "Diouf",
+  "news": "",
+  "points": 10,
+  "pos": "DEF",
+  "starts": 1,
+  "status": "a",
+  "team": "BRE"
+ },
+ {
+  "appearances": 4,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 630,
+  "last5": [
+   0,
+   7,
+   1,
+   1
+  ],
+  "minutes": 382,
+  "name": "Harwood-Bellis",
+  "news": "",
+  "points": 10,
+  "pos": "DEF",
+  "starts": 3,
+  "status": "a",
+  "team": "AVL"
+ },
+ {
+  "appearances": 8,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 488,
+  "last5": [
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "minutes": 203,
+  "name": "I.Sangaré",
   "news": "",
   "points": 9,
   "pos": "MID",
   "starts": 1,
   "status": "a",
-  "team": "MCI"
- },
- {
-  "appearances": 6,
-  "defcon_hits": 1,
-  "defcon_rate": 0.17,
-  "id": 422,
-  "last5": [
-   1,
-   1,
-   3,
-   3,
-   0
-  ],
-  "minutes": 257,
-  "name": "Mazraoui",
-  "news": "Illness - 75% chance of playing",
-  "points": 9,
-  "pos": "DEF",
-  "starts": 2,
-  "status": "d",
-  "team": "MUN"
+  "team": "NFO"
  },
  {
   "appearances": 5,
@@ -4801,6 +4924,27 @@
   "team": "BOU"
  },
  {
+  "appearances": 5,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 568,
+  "last5": [
+   1,
+   0,
+   2,
+   1,
+   4
+  ],
+  "minutes": 131,
+  "name": "Barco",
+  "news": "",
+  "points": 9,
+  "pos": "MID",
+  "starts": 1,
+  "status": "a",
+  "team": "CHE"
+ },
+ {
   "appearances": 4,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -4821,47 +4965,6 @@
   "team": "CHE"
  },
  {
-  "appearances": 9,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 620,
-  "last5": [
-   1,
-   1,
-   1,
-   1,
-   1
-  ],
-  "minutes": 215,
-  "name": "Diouf",
-  "news": "",
-  "points": 9,
-  "pos": "DEF",
-  "starts": 1,
-  "status": "a",
-  "team": "BRE"
- },
- {
-  "appearances": 4,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 630,
-  "last5": [
-   0,
-   7,
-   1,
-   1
-  ],
-  "minutes": 292,
-  "name": "Harwood-Bellis",
-  "news": "",
-  "points": 9,
-  "pos": "DEF",
-  "starts": 3,
-  "status": "a",
-  "team": "AVL"
- },
- {
   "appearances": 2,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -4880,46 +4983,24 @@
   "team": "TOT"
  },
  {
-  "appearances": 7,
+  "appearances": 4,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 430,
-  "last5": [
-   2,
-   1,
-   1,
-   1,
-   1
-  ],
-  "minutes": 196,
-  "name": "Mount",
-  "news": "",
-  "points": 8,
-  "pos": "MID",
-  "starts": 1,
-  "status": "a",
-  "team": "MUN"
- },
- {
-  "appearances": 8,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 488,
+  "id": 310,
   "last5": [
    1,
    1,
-   1,
-   0,
+   4,
    1
   ],
-  "minutes": 170,
-  "name": "I.Sangaré",
+  "minutes": 63,
+  "name": "Matusiwa",
   "news": "",
   "points": 8,
   "pos": "MID",
-  "starts": 1,
+  "starts": 0,
   "status": "a",
-  "team": "NFO"
+  "team": "IPS"
  },
  {
   "appearances": 7,
@@ -4981,27 +5062,6 @@
   "starts": 3,
   "status": "i",
   "team": "MUN"
- },
- {
-  "appearances": 5,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 568,
-  "last5": [
-   1,
-   0,
-   2,
-   1,
-   4
-  ],
-  "minutes": 124,
-  "name": "Barco",
-  "news": "",
-  "points": 8,
-  "pos": "MID",
-  "starts": 1,
-  "status": "a",
-  "team": "CHE"
  },
  {
   "appearances": 8,
@@ -5067,6 +5127,45 @@
   "team": "EVE"
  },
  {
+  "appearances": 7,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 74,
+  "last5": [
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "minutes": 144,
+  "name": "Brooks",
+  "news": "",
+  "points": 7,
+  "pos": "MID",
+  "starts": 1,
+  "status": "a",
+  "team": "BOU"
+ },
+ {
+  "appearances": 2,
+  "defcon_hits": 2,
+  "defcon_rate": 1.0,
+  "id": 416,
+  "last5": [
+   2,
+   3
+  ],
+  "minutes": 256,
+  "name": "De Ligt",
+  "news": "",
+  "points": 7,
+  "pos": "DEF",
+  "starts": 2,
+  "status": "a",
+  "team": "MUN"
+ },
+ {
   "appearances": 4,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -5083,26 +5182,6 @@
   "points": 7,
   "pos": "GKP",
   "starts": 4,
-  "status": "a",
-  "team": "IPS"
- },
- {
-  "appearances": 4,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 310,
-  "last5": [
-   1,
-   1,
-   4,
-   1
-  ],
-  "minutes": 48,
-  "name": "Matusiwa",
-  "news": "",
-  "points": 7,
-  "pos": "MID",
-  "starts": 0,
   "status": "a",
   "team": "IPS"
  },
@@ -5140,11 +5219,11 @@
   ],
   "minutes": 146,
   "name": "Guessand",
-  "news": "Ineligible to face parent club - Expected back 13 Dec",
+  "news": "",
   "points": 7,
   "pos": "MID",
   "starts": 1,
-  "status": "n",
+  "status": "a",
   "team": "CRY"
  },
  {
@@ -5189,46 +5268,6 @@
   "team": "SUN"
  },
  {
-  "appearances": 3,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 634,
-  "last5": [
-   7,
-   1,
-   -1
-  ],
-  "minutes": 69,
-  "name": "Chilwell",
-  "news": "",
-  "points": 7,
-  "pos": "DEF",
-  "starts": 0,
-  "status": "a",
-  "team": "CRY"
- },
- {
-  "appearances": 9,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 643,
-  "last5": [
-   1,
-   0,
-   1,
-   0,
-   1
-  ],
-  "minutes": 278,
-  "name": "Norton-Cuffy",
-  "news": "Knee injury - 75% chance of playing",
-  "points": 7,
-  "pos": "DEF",
-  "starts": 2,
-  "status": "d",
-  "team": "HUL"
- },
- {
   "appearances": 5,
   "defcon_hits": 1,
   "defcon_rate": 0.2,
@@ -5250,27 +5289,6 @@
   "team": "LEE"
  },
  {
-  "appearances": 7,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 74,
-  "last5": [
-   0,
-   1,
-   1,
-   1,
-   1
-  ],
-  "minutes": 125,
-  "name": "Brooks",
-  "news": "",
-  "points": 6,
-  "pos": "MID",
-  "starts": 1,
-  "status": "a",
-  "team": "BOU"
- },
- {
   "appearances": 4,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -5283,11 +5301,11 @@
   ],
   "minutes": 278,
   "name": "Joelinton",
-  "news": "Unspecified injury - Unknown return date",
+  "news": "Unspecified injury - 50% chance of playing",
   "points": 6,
   "pos": "MID",
   "starts": 3,
-  "status": "i",
+  "status": "d",
   "team": "NEW"
  },
  {
@@ -5346,11 +5364,11 @@
   ],
   "minutes": 289,
   "name": "Frimpong",
-  "news": "",
+  "news": "Illness - 75% chance of playing",
   "points": 6,
   "pos": "DEF",
   "starts": 3,
-  "status": "a",
+  "status": "d",
   "team": "LIV"
  },
  {
@@ -5414,6 +5432,27 @@
   "team": "TOT"
  },
  {
+  "appearances": 6,
+  "defcon_hits": 1,
+  "defcon_rate": 0.17,
+  "id": 306,
+  "last5": [
+   -1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "minutes": 544,
+  "name": "Greaves",
+  "news": "",
+  "points": 6,
+  "pos": "DEF",
+  "starts": 5,
+  "status": "a",
+  "team": "IPS"
+ },
+ {
   "appearances": 5,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -5433,6 +5472,27 @@
   "starts": 2,
   "status": "a",
   "team": "COV"
+ },
+ {
+  "appearances": 6,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 478,
+  "last5": [
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "minutes": 97,
+  "name": "Netz",
+  "news": "",
+  "points": 6,
+  "pos": "DEF",
+  "starts": 0,
+  "status": "a",
+  "team": "NFO"
  },
  {
   "appearances": 2,
@@ -5557,22 +5617,65 @@
   "team": "CRY"
  },
  {
-  "appearances": 2,
-  "defcon_hits": 2,
-  "defcon_rate": 1.0,
-  "id": 416,
+  "appearances": 4,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 359,
   "last5": [
-   2,
-   3
+   1,
+   1,
+   1,
+   1
   ],
-  "minutes": 170,
-  "name": "De Ligt",
+  "minutes": 26,
+  "name": "Gomez",
   "news": "",
   "points": 5,
   "pos": "DEF",
-  "starts": 2,
+  "starts": 0,
   "status": "a",
-  "team": "MUN"
+  "team": "LIV"
+ },
+ {
+  "appearances": 4,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 482,
+  "last5": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "minutes": 56,
+  "name": "Hudson-Odoi",
+  "news": "",
+  "points": 5,
+  "pos": "MID",
+  "starts": 0,
+  "status": "a",
+  "team": "NFO"
+ },
+ {
+  "appearances": 5,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 207,
+  "last5": [
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "minutes": 321,
+  "name": "Mingueza",
+  "news": "",
+  "points": 5,
+  "pos": "DEF",
+  "starts": 3,
+  "status": "a",
+  "team": "CRY"
  },
  {
   "appearances": 5,
@@ -5596,27 +5699,6 @@
   "team": "HUL"
  },
  {
-  "appearances": 6,
-  "defcon_hits": 1,
-  "defcon_rate": 0.17,
-  "id": 306,
-  "last5": [
-   -1,
-   1,
-   1,
-   1,
-   1
-  ],
-  "minutes": 454,
-  "name": "Greaves",
-  "news": "",
-  "points": 5,
-  "pos": "DEF",
-  "starts": 5,
-  "status": "a",
-  "team": "IPS"
- },
- {
   "appearances": 5,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -5633,27 +5715,6 @@
   "news": "",
   "points": 5,
   "pos": "FWD",
-  "starts": 0,
-  "status": "a",
-  "team": "NFO"
- },
- {
-  "appearances": 6,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 478,
-  "last5": [
-   1,
-   1,
-   1,
-   0,
-   1
-  ],
-  "minutes": 76,
-  "name": "Netz",
-  "news": "",
-  "points": 5,
-  "pos": "DEF",
   "starts": 0,
   "status": "a",
   "team": "NFO"
@@ -5767,26 +5828,6 @@
   "appearances": 4,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 359,
-  "last5": [
-   1,
-   1,
-   1,
-   1
-  ],
-  "minutes": 19,
-  "name": "Gomez",
-  "news": "",
-  "points": 4,
-  "pos": "DEF",
-  "starts": 0,
-  "status": "a",
-  "team": "LIV"
- },
- {
-  "appearances": 4,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
   "id": 56,
   "last5": [
    1,
@@ -5802,47 +5843,6 @@
   "starts": 0,
   "status": "a",
   "team": "AVL"
- },
- {
-  "appearances": 4,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 482,
-  "last5": [
-   1,
-   1,
-   1,
-   1
-  ],
-  "minutes": 45,
-  "name": "Hudson-Odoi",
-  "news": "",
-  "points": 4,
-  "pos": "MID",
-  "starts": 0,
-  "status": "a",
-  "team": "NFO"
- },
- {
-  "appearances": 5,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 207,
-  "last5": [
-   1,
-   1,
-   0,
-   1,
-   1
-  ],
-  "minutes": 231,
-  "name": "Mingueza",
-  "news": "",
-  "points": 4,
-  "pos": "DEF",
-  "starts": 3,
-  "status": "a",
-  "team": "CRY"
  },
  {
   "appearances": 2,
@@ -5955,6 +5955,46 @@
   "points": 4,
   "pos": "MID",
   "starts": 0,
+  "status": "a",
+  "team": "MUN"
+ },
+ {
+  "appearances": 3,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 122,
+  "last5": [
+   1,
+   1,
+   1
+  ],
+  "minutes": 76,
+  "name": "Minteh",
+  "news": "",
+  "points": 4,
+  "pos": "MID",
+  "starts": 0,
+  "status": "a",
+  "team": "BHA"
+ },
+ {
+  "appearances": 6,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 421,
+  "last5": [
+   1,
+   0,
+   1,
+   -1,
+   1
+  ],
+  "minutes": 278,
+  "name": "Heaven",
+  "news": "",
+  "points": 4,
+  "pos": "DEF",
+  "starts": 2,
   "status": "a",
   "team": "MUN"
  },
@@ -6113,46 +6153,6 @@
   "appearances": 3,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 122,
-  "last5": [
-   1,
-   1,
-   1
-  ],
-  "minutes": 54,
-  "name": "Minteh",
-  "news": "",
-  "points": 3,
-  "pos": "MID",
-  "starts": 0,
-  "status": "a",
-  "team": "BHA"
- },
- {
-  "appearances": 6,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 421,
-  "last5": [
-   1,
-   0,
-   1,
-   -1,
-   1
-  ],
-  "minutes": 233,
-  "name": "Heaven",
-  "news": "",
-  "points": 3,
-  "pos": "DEF",
-  "starts": 2,
-  "status": "a",
-  "team": "MUN"
- },
- {
-  "appearances": 3,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
   "id": 20,
   "last5": [
    1,
@@ -6187,6 +6187,24 @@
   "starts": 2,
   "status": "d",
   "team": "CRY"
+ },
+ {
+  "appearances": 2,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 576,
+  "last5": [
+   1,
+   1
+  ],
+  "minutes": 56,
+  "name": "Hjertø-Dahl",
+  "news": "",
+  "points": 3,
+  "pos": "MID",
+  "starts": 0,
+  "status": "a",
+  "team": "HUL"
  },
  {
   "appearances": 3,
@@ -6263,6 +6281,23 @@
   "starts": 0,
   "status": "a",
   "team": "LEE"
+ },
+ {
+  "appearances": 1,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 285,
+  "last5": [
+   1
+  ],
+  "minutes": 27,
+  "name": "McNair",
+  "news": "",
+  "points": 2,
+  "pos": "DEF",
+  "starts": 0,
+  "status": "a",
+  "team": "HUL"
  },
  {
   "appearances": 2,
@@ -6461,24 +6496,6 @@
   "team": "SUN"
  },
  {
-  "appearances": 2,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 576,
-  "last5": [
-   1,
-   1
-  ],
-  "minutes": 30,
-  "name": "Hjertø-Dahl",
-  "news": "",
-  "points": 2,
-  "pos": "MID",
-  "starts": 0,
-  "status": "a",
-  "team": "HUL"
- },
- {
   "appearances": 3,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -6496,6 +6513,23 @@
   "starts": 0,
   "status": "a",
   "team": "MCI"
+ },
+ {
+  "appearances": 1,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 641,
+  "last5": [
+   1
+  ],
+  "minutes": 25,
+  "name": "Ansah",
+  "news": "",
+  "points": 2,
+  "pos": "FWD",
+  "starts": 0,
+  "status": "a",
+  "team": "HUL"
  },
  {
   "appearances": 2,
@@ -6589,23 +6623,6 @@
   "appearances": 1,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 285,
-  "last5": [
-   1
-  ],
-  "minutes": 26,
-  "name": "McNair",
-  "news": "",
-  "points": 1,
-  "pos": "DEF",
-  "starts": 0,
-  "status": "a",
-  "team": "HUL"
- },
- {
-  "appearances": 1,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
   "id": 560,
   "last5": [
    1
@@ -6618,6 +6635,21 @@
   "starts": 0,
   "status": "i",
   "team": "HUL"
+ },
+ {
+  "appearances": 0,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 303,
+  "last5": [],
+  "minutes": 2,
+  "name": "Kipré",
+  "news": "",
+  "points": 1,
+  "pos": "DEF",
+  "starts": 0,
+  "status": "a",
+  "team": "IPS"
  },
  {
   "appearances": 1,
@@ -6740,6 +6772,21 @@
   "starts": 0,
   "status": "a",
   "team": "LEE"
+ },
+ {
+  "appearances": 0,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 378,
+  "last5": [],
+  "minutes": 1,
+  "name": "McConnell",
+  "news": "",
+  "points": 1,
+  "pos": "MID",
+  "starts": 0,
+  "status": "a",
+  "team": "LIV"
  },
  {
   "appearances": 1,
@@ -6913,23 +6960,6 @@
   "starts": 0,
   "status": "a",
   "team": "MCI"
- },
- {
-  "appearances": 1,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 641,
-  "last5": [
-   1
-  ],
-  "minutes": 6,
-  "name": "Ansah",
-  "news": "",
-  "points": 1,
-  "pos": "FWD",
-  "starts": 0,
-  "status": "a",
-  "team": "HUL"
  },
  {
   "appearances": 1,
@@ -7431,21 +7461,6 @@
   "starts": 0,
   "status": "u",
   "team": "CHE"
- },
- {
-  "appearances": 0,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 303,
-  "last5": [],
-  "minutes": 0,
-  "name": "Kipré",
-  "news": "",
-  "points": 0,
-  "pos": "DEF",
-  "starts": 0,
-  "status": "a",
-  "team": "IPS"
  },
  {
   "appearances": 0,
@@ -8471,21 +8486,6 @@
   "appearances": 0,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 378,
-  "last5": [],
-  "minutes": 0,
-  "name": "McConnell",
-  "news": "",
-  "points": 0,
-  "pos": "MID",
-  "starts": 0,
-  "status": "a",
-  "team": "LIV"
- },
- {
-  "appearances": 0,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
   "id": 191,
   "last5": [],
   "minutes": 0,
@@ -8700,11 +8700,11 @@
   "last5": [],
   "minutes": 0,
   "name": "Hughes",
-  "news": "Groin injury - 50% chance of playing",
+  "news": "",
   "points": 0,
   "pos": "DEF",
   "starts": 0,
-  "status": "d",
+  "status": "a",
   "team": "HUL"
  },
  {
@@ -9480,7 +9480,7 @@
   "last5": [],
   "minutes": 0,
   "name": "Anselmino",
-  "news": "Unspecified injury - Unknown return date",
+  "news": "Thigh injury - Unknown return date",
   "points": 0,
   "pos": "DEF",
   "starts": 0,
@@ -10193,5 +10193,35 @@
   "starts": 0,
   "status": "a",
   "team": "SUN"
+ },
+ {
+  "appearances": 0,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 678,
+  "last5": [],
+  "minutes": 0,
+  "name": "Chambers",
+  "news": "",
+  "points": 0,
+  "pos": "DEF",
+  "starts": 0,
+  "status": "a",
+  "team": "LIV"
+ },
+ {
+  "appearances": 0,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 679,
+  "last5": [],
+  "minutes": 0,
+  "name": "McDonnell",
+  "news": "",
+  "points": 0,
+  "pos": "MID",
+  "starts": 0,
+  "status": "a",
+  "team": "NFO"
  }
 ]
