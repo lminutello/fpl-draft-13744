@@ -4794,11 +4794,11 @@
   ],
   "minutes": 441,
   "name": "Mings",
-  "news": "Hamstring injury - 75% chance of playing",
+  "news": "",
   "points": 18,
   "pos": "DEF",
   "starts": 4,
-  "status": "d",
+  "status": "a",
   "team": "AVL"
  },
  "330": {
@@ -5563,11 +5563,11 @@
   ],
   "minutes": 601,
   "name": "Gakpo",
-  "news": "Calf injury - Expected back 12 Dec",
+  "news": "Calf injury - 50% chance of playing",
   "points": 40,
   "pos": "MID",
   "starts": 7,
-  "status": "i",
+  "status": "d",
   "team": "LIV"
  },
  "368": {
@@ -6629,11 +6629,11 @@
   ],
   "minutes": 1089,
   "name": "Maguire",
-  "news": "Unspecified injury - 50% chance of playing",
+  "news": "",
   "points": 20,
   "pos": "DEF",
   "starts": 12,
-  "status": "d",
+  "status": "a",
   "team": "MUN"
  },
  "419": {
@@ -6754,11 +6754,11 @@
   ],
   "minutes": 605,
   "name": "Shaw",
-  "news": "Unspecified injury - 75% chance of playing",
+  "news": "",
   "points": 20,
   "pos": "DEF",
   "starts": 7,
-  "status": "d",
+  "status": "a",
   "team": "MUN"
  },
  "424": {

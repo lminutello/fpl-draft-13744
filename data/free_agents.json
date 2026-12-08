@@ -3162,11 +3162,11 @@
   ],
   "minutes": 1089,
   "name": "Maguire",
-  "news": "Unspecified injury - 50% chance of playing",
+  "news": "",
   "points": 20,
   "pos": "DEF",
   "starts": 12,
-  "status": "d",
+  "status": "a",
   "team": "MUN"
  },
  {
@@ -3183,11 +3183,11 @@
   ],
   "minutes": 605,
   "name": "Shaw",
-  "news": "Unspecified injury - 75% chance of playing",
+  "news": "",
   "points": 20,
   "pos": "DEF",
   "starts": 7,
-  "status": "d",
+  "status": "a",
   "team": "MUN"
  },
  {
@@ -3456,11 +3456,11 @@
   ],
   "minutes": 441,
   "name": "Mings",
-  "news": "Hamstring injury - 75% chance of playing",
+  "news": "",
   "points": 18,
   "pos": "DEF",
   "starts": 4,
-  "status": "d",
+  "status": "a",
   "team": "AVL"
  },
  {
