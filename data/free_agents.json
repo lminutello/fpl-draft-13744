@@ -1105,7 +1105,7 @@
   ],
   "minutes": 1098,
   "name": "Mitchell",
-  "news": "Unspecified injury - 75% chance of playing",
+  "news": "Knee injury - 75% chance of playing",
   "points": 36,
   "pos": "DEF",
   "starts": 13,
@@ -2491,11 +2491,11 @@
   ],
   "minutes": 477,
   "name": "Tel",
-  "news": "Ankle injury - Unknown return date",
+  "news": "",
   "points": 24,
   "pos": "MID",
   "starts": 6,
-  "status": "i",
+  "status": "a",
   "team": "TOT"
  },
  {
@@ -2512,11 +2512,11 @@
   ],
   "minutes": 700,
   "name": "Stroud",
-  "news": "Calf injury - 25% chance of playing",
+  "news": "Calf injury - Unknown return date",
   "points": 24,
   "pos": "MID",
   "starts": 10,
-  "status": "d",
+  "status": "i",
   "team": "HUL"
  },
  {
@@ -4106,11 +4106,11 @@
   ],
   "minutes": 183,
   "name": "Livramento",
-  "news": "Hamstring injury - 75% chance of playing",
+  "news": "Hamstring injury - Unknown return date",
   "points": 14,
   "pos": "DEF",
   "starts": 2,
-  "status": "d",
+  "status": "i",
   "team": "NEW"
  },
  {
@@ -4211,11 +4211,11 @@
   ],
   "minutes": 128,
   "name": "Gelhardt",
-  "news": "Thigh injury - Expected back 14 Dec",
+  "news": "Thigh injury - 50% chance of playing",
   "points": 13,
   "pos": "MID",
   "starts": 1,
-  "status": "i",
+  "status": "d",
   "team": "HUL"
  },
  {
@@ -4417,11 +4417,11 @@
   ],
   "minutes": 145,
   "name": "Chilwell",
-  "news": "",
+  "news": "Illness - 75% chance of playing",
   "points": 12,
   "pos": "DEF",
   "starts": 1,
-  "status": "a",
+  "status": "d",
   "team": "CRY"
  },
  {
@@ -5455,11 +5455,11 @@
   ],
   "minutes": 289,
   "name": "Frimpong",
-  "news": "Illness - 75% chance of playing",
+  "news": "",
   "points": 6,
   "pos": "DEF",
   "starts": 3,
-  "status": "d",
+  "status": "a",
   "team": "LIV"
  },
  {
@@ -6192,11 +6192,11 @@
   ],
   "minutes": 189,
   "name": "Tomiyasu",
-  "news": "Calf injury - 50% chance of playing",
+  "news": "",
   "points": 3,
   "pos": "DEF",
   "starts": 2,
-  "status": "d",
+  "status": "a",
   "team": "CRY"
  },
  {

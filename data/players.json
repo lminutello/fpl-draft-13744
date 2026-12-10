@@ -2229,7 +2229,7 @@
   ],
   "minutes": 1098,
   "name": "Mitchell",
-  "news": "Unspecified injury - 75% chance of playing",
+  "news": "Knee injury - 75% chance of playing",
   "points": 36,
   "pos": "DEF",
   "starts": 13,
@@ -5040,11 +5040,11 @@
   ],
   "minutes": 128,
   "name": "Gelhardt",
-  "news": "Thigh injury - Expected back 14 Dec",
+  "news": "Thigh injury - 50% chance of playing",
   "points": 13,
   "pos": "MID",
   "starts": 1,
-  "status": "i",
+  "status": "d",
   "team": "HUL"
  },
  "341": {
@@ -5335,11 +5335,11 @@
   ],
   "minutes": 1260,
   "name": "Virgil",
-  "news": "",
+  "news": "Knee injury - 75% chance of playing",
   "points": 56,
   "pos": "DEF",
   "starts": 14,
-  "status": "a",
+  "status": "d",
   "team": "LIV"
  },
  "357": {
@@ -5356,11 +5356,11 @@
   ],
   "minutes": 289,
   "name": "Frimpong",
-  "news": "Illness - 75% chance of playing",
+  "news": "",
   "points": 6,
   "pos": "DEF",
   "starts": 3,
-  "status": "d",
+  "status": "a",
   "team": "LIV"
  },
  "358": {
@@ -5563,11 +5563,11 @@
   ],
   "minutes": 601,
   "name": "Gakpo",
-  "news": "Calf injury - 50% chance of playing",
+  "news": "",
   "points": 40,
   "pos": "MID",
   "starts": 7,
-  "status": "d",
+  "status": "a",
   "team": "LIV"
  },
  "368": {
@@ -7310,11 +7310,11 @@
   ],
   "minutes": 183,
   "name": "Livramento",
-  "news": "Hamstring injury - 75% chance of playing",
+  "news": "Hamstring injury - Unknown return date",
   "points": 14,
   "pos": "DEF",
   "starts": 2,
-  "status": "d",
+  "status": "i",
   "team": "NEW"
  },
  "451": {
@@ -8652,11 +8652,11 @@
   ],
   "minutes": 477,
   "name": "Tel",
-  "news": "Ankle injury - Unknown return date",
+  "news": "",
   "points": 24,
   "pos": "MID",
   "starts": 6,
-  "status": "i",
+  "status": "a",
   "team": "TOT"
  },
  "515": {
@@ -9947,11 +9947,11 @@
   ],
   "minutes": 189,
   "name": "Tomiyasu",
-  "news": "Calf injury - 50% chance of playing",
+  "news": "",
   "points": 3,
   "pos": "DEF",
   "starts": 2,
-  "status": "d",
+  "status": "a",
   "team": "CRY"
  },
  "576": {
@@ -9987,11 +9987,11 @@
   ],
   "minutes": 700,
   "name": "Stroud",
-  "news": "Calf injury - 25% chance of playing",
+  "news": "Calf injury - Unknown return date",
   "points": 24,
   "pos": "MID",
   "starts": 10,
-  "status": "d",
+  "status": "i",
   "team": "HUL"
  },
  "578": {
@@ -11195,11 +11195,11 @@
   ],
   "minutes": 145,
   "name": "Chilwell",
-  "news": "",
+  "news": "Illness - 75% chance of playing",
   "points": 12,
   "pos": "DEF",
   "starts": 1,
-  "status": "a",
+  "status": "d",
   "team": "CRY"
  },
  "635": {

@@ -98,11 +98,11 @@
    ],
    "minutes": 1260,
    "name": "Virgil",
-   "news": "",
+   "news": "Knee injury - 75% chance of playing",
    "points": 56,
    "pos": "DEF",
    "starts": 14,
-   "status": "a",
+   "status": "d",
    "team": "LIV"
   },
   {
@@ -2147,11 +2147,11 @@
    ],
    "minutes": 601,
    "name": "Gakpo",
-   "news": "Calf injury - 50% chance of playing",
+   "news": "",
    "points": 40,
    "pos": "MID",
    "starts": 7,
-   "status": "d",
+   "status": "a",
    "team": "LIV"
   },
   {

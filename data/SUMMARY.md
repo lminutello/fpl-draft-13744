@@ -1,6 +1,6 @@
 # FPL Draft 13744 - snapshot
 
-Updated 2026-12-08T19:14:33Z | last finished GW14 | next GW15
+Updated 2026-12-10T19:56:16Z | last finished GW14 | next GW15
 
 - Waivers process: `2026-12-11T13:30:00+00:00`
 - Gameweek deadline: `2026-12-12T13:30:00+00:00`
@@ -157,7 +157,7 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - GKP Roefs             SUN    56p 1260m st14 app14 dc 0.0   last5 [9, 11, 1, 2, 9]
 - DEF Vuskovic          BHA    85p 1200m st14 app14 dc 0.29  last5 [12, 0, 1, 5, 9]
 - DEF Muharemović       LEE    71p 1260m st14 app14 dc 0.64  last5 [10, 2, 8, 1, 4]
-- DEF Virgil            LIV    56p 1260m st14 app14 dc 0.5   last5 [4, 6, 4, 2, 1]
+- DEF Virgil            LIV    56p 1260m st14 app14 dc 0.5   last5 [4, 6, 4, 2, 1]  [D] Knee injury - 75% chance of playing
 - DEF N.Williams        NFO    44p 1212m st14 app14 dc 0.14  last5 [2, 1, 1, 2, 6]
 - DEF Smith             BOU    38p 1169m st14 app14 dc 0.0   last5 [1, 6, 2, 6, 1]
 - MID Groß              BHA    82p 1240m st14 app14 dc 0.07  last5 [10, 4, 2, 3, 3]
@@ -218,7 +218,7 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - MID Ødegaard          ARS    60p 1121m st14 app14 dc 0.0   last5 [11, 5, 1, 2, 2]
 - MID Mbeumo            MUN    54p 1078m st12 app14 dc 0.0   last5 [2, 1, 1, 4, 2]
 - MID Anderson          MCI    45p 1130m st13 app14 dc 0.21  last5 [2, 10, 2, 3, 1]
-- MID Gakpo             LIV    40p  601m st7  app8  dc 0.12  last5 [1, 3, 3, 2, 3]  [D] Calf injury - 50% chance of playing
+- MID Gakpo             LIV    40p  601m st7  app8  dc 0.12  last5 [1, 3, 3, 2, 3]
 - FWD Isak              LIV    72p 1074m st13 app13 dc 0.0   last5 [8, 5, 2, 2, 2]
 - FWD Brobbey           SUN    32p  619m st8  app8  dc 0.0   last5 [1, 17, 2, 2, 4]  [D] Muscular injury - 50% chance of playing
 - FWD Gyökeres          ARS    15p  326m st2  app11 dc 0.0   last5 [1, 0, 1, 2, 1]
