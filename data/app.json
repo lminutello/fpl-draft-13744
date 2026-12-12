@@ -1,5 +1,5 @@
 {
- "current_gw": 14,
+ "current_gw": 15,
  "entries": {
   "175417": {
    "entry_id": 174590,
@@ -69,7 +69,7 @@
  ],
  "league": "FPL 2026-27 Alhamdulillah",
  "league_id": 13744,
- "matchday": false,
+ "matchday": true,
  "matches": [
   {
    "a": "72121",
@@ -582,7 +582,7 @@
    "bp": 0,
    "finished": false,
    "gw": 15,
-   "started": false
+   "started": true
   },
   {
    "a": "175417",
@@ -591,7 +591,7 @@
    "bp": 0,
    "finished": false,
    "gw": 15,
-   "started": false
+   "started": true
   },
   {
    "a": "218178",
@@ -600,7 +600,7 @@
    "bp": 0,
    "finished": false,
    "gw": 15,
-   "started": false
+   "started": true
   },
   {
    "a": "69109",
@@ -609,7 +609,7 @@
    "bp": 0,
    "finished": false,
    "gw": 15,
-   "started": false
+   "started": true
   },
   {
    "a": "68987",
@@ -1441,8 +1441,8 @@
   }
  ],
  "me": "175417",
- "next_deadline": "2026-12-12T13:30:00+00:00",
- "next_waivers": "2026-12-11T13:30:00+00:00",
+ "next_deadline": "2026-12-19T11:00:00+00:00",
+ "next_waivers": "2026-12-18T11:00:00+00:00",
  "open_gw": 15,
  "standings": [
   {
@@ -1526,5 +1526,5 @@
    "w": 3
   }
  ],
- "updated_utc": "2026-12-12T00:48:37Z"
+ "updated_utc": "2026-12-12T20:31:31Z"
 }
