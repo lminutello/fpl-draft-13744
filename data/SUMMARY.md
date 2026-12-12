@@ -1,6 +1,6 @@
 # FPL Draft 13744 - snapshot
 
-Updated 2026-12-10T19:56:16Z | last finished GW14 | next GW15
+Updated 2026-12-12T00:48:37Z | last finished GW14 | next GW15
 
 - Waivers process: `2026-12-11T13:30:00+00:00`
 - Gameweek deadline: `2026-12-12T13:30:00+00:00`
@@ -25,8 +25,8 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - DEF Justin            LEE    62p 1181m st14 app14 dc 0.29  last5 [9, 4, 6, 0, 1]
 - DEF Calafiori         ARS    60p  962m st12 app13 dc 0.0   last5 [6, 6, 1, 0, 2]
 - DEF Gvardiol          MCI    58p  916m st10 app14 dc 0.07  last5 [0, 1, 4, 8, 1]
-- DEF Mykolenko         EVE    48p 1153m st13 app13 dc 0.38  last5 [8, 1, 3, 1, 1]
-- DEF Affengruber       FUL    39p  990m st11 app11 dc 0.45  last5 [2, 4, 1, 1, 1]
+- DEF Mukiele           SUN    50p 1040m st12 app12 dc 0.67  last5 [9, 8, 1, 4, 8]
+- DEF O'Nien            SUN    40p  727m st8  app9  dc 0.44  last5 [5, 6, 3, 3, 8]
 - MID Barnes            NEW    77p 1246m st14 app14 dc 0.0   last5 [2, 7, 9, 15, 2]
 - MID Neto              CHE    62p 1026m st12 app14 dc 0.07  last5 [1, 1, 9, 4, 7]
 - MID Ayari             BHA    55p  997m st12 app13 dc 0.0   last5 [3, 3, 2, 1, 3]
@@ -41,15 +41,12 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - DEF Ajayi             HUL    63p 1211m st14 app14 dc 0.36  last5 [6, 6, 3, 4, 8]
 - MID Lewis-Potter      BRE    62p 1080m st14 app14 dc 0.0   last5 [1, 16, 3, 2, 2]
 - DEF Robertson         TOT    56p  872m st10 app13 dc 0.08  last5 [2, 1, 11, 1, 5]
-- MID Yeremy            CRY    55p  906m st12 app13 dc 0.0   last5 [1, 1, 12, 3, 12]
-- MID O.Dango           BRE    55p  771m st10 app14 dc 0.0   last5 [1, 3, 14, 10, 2]
-- DEF Murillo           NFO    53p 1259m st14 app14 dc 0.71  last5 [4, 0, 3, 4, 11]
 - DEF Mendy             HUL    53p  879m st11 app11 dc 0.64  last5 [3, 5, 0, 6, 8]
 - MID Ampadu            LEE    50p 1260m st14 app14 dc 0.43  last5 [3, 7, 6, 4, 2]
-- DEF Mukiele           SUN    50p 1040m st12 app12 dc 0.67  last5 [9, 8, 1, 4, 8]
-- MID E.Le Fée          SUN    50p 1021m st12 app12 dc 0.08  last5 [3, 8, 11, 3, 1]  [I] Knee injury - Expected back 13 Dec
-- DEF Hume              SUN    50p 1000m st11 app13 dc 0.08  last5 [6, 5, 0, 4, 14]
-- MID King              FUL    50p 1063m st13 app14 dc 0.0   last5 [3, 2, 6, 2, 1]  [D] Ankle injury - 75% chance of playing
+- MID E.Le Fée          SUN    50p 1021m st12 app12 dc 0.08  last5 [3, 8, 11, 3, 1]  [I] Knee injury - Unknown return date
+- MID King              FUL    50p 1063m st13 app14 dc 0.0   last5 [3, 2, 6, 2, 1]  [I] Ankle injury - Expected back 16 Jan
+- MID Okafor            LEE    49p  735m st10 app13 dc 0.0   last5 [5, 15, 3, 2, 1]  [I] Thigh injury - Expected back 1 Jan
+- DEF Mykolenko         EVE    48p 1153m st13 app13 dc 0.38  last5 [8, 1, 3, 1, 1]
 - DEF F.Kadıoğlu        BHA    47p  750m st10 app11 dc 0.18  last5 [1, 0, 2, 10, 6]
 - MID Iwobi             FUL    46p 1058m st13 app14 dc 0.0   last5 [2, 1, 2, 2, 1]
 - DEF Castagne          FUL    46p  823m st10 app11 dc 0.0   last5 [7, 2, 7, 1, 1]
@@ -59,15 +56,18 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - MID Kluivert          BOU    45p  706m st9  app11 dc 0.0   last5 [6, 3, 9, 3, 2]
 - MID Slater            HUL    45p 1210m st14 app14 dc 0.0   last5 [2, 3, 13, 2, 3]
 - DEF Thomas            COV    45p 1036m st12 app12 dc 0.58  last5 [1, 3, 1, 8, 1]
+- MID Alysson           AVL    45p  576m st7  app13 dc 0.0   last5 [16, 3, 7, 1, 6]
 - MID Tielemans         MUN    44p  963m st13 app13 dc 0.38  last5 [7, 4, 2, 3, 4]
 - MID Anthony           BRE    44p  783m st9  app13 dc 0.0   last5 [4, 10, 3, 2, 2]
 - MID Kudus             TOT    44p  832m st8  app13 dc 0.0   last5 [2, 2, 3, 1, 10]
+- DEF N.Williams        NFO    44p 1212m st14 app14 dc 0.14  last5 [2, 1, 1, 2, 6]
 - FWD Thomas-Asante     COV    43p  709m st7  app14 dc 0.07  last5 [1, 4, 1, 13, 2]
 - MID Wharton           CRY    43p 1240m st14 app14 dc 0.21  last5 [2, 1, 10, 1, 2]
-- DEF Dunk              BHA    42p  839m st9  app10 dc 0.1   last5 [6, 1, 6, 5, 1]  [I] Unspecified injury - Unknown return date
+- DEF Dunk              BHA    42p  839m st9  app10 dc 0.1   last5 [6, 1, 6, 5, 1]  [I] Hip injury - Unknown return date
 - DEF Robinson          FUL    42p 1019m st11 app13 dc 0.15  last5 [2, 1, 1, 7, 1]
 - DEF Gudmundsson       LEE    42p  893m st11 app11 dc 0.0   last5 [2, 1, 1, 11, 2]
 - MID Tonali            TOT    42p 1147m st13 app13 dc 0.31  last5 [3, 1, 3, 4, 1]
+- MID Kamara            AVL    41p 1106m st13 app13 dc 0.38  last5 [2, 4, 3, 3, 1]
 
 ## Free agents by position - top 12 each
 
@@ -90,31 +90,31 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 
 - DEF Ajayi             HUL    63p 1211m st14 app14 dc 0.36  last5 [6, 6, 3, 4, 8]
 - DEF Robertson         TOT    56p  872m st10 app13 dc 0.08  last5 [2, 1, 11, 1, 5]
-- DEF Murillo           NFO    53p 1259m st14 app14 dc 0.71  last5 [4, 0, 3, 4, 11]
 - DEF Mendy             HUL    53p  879m st11 app11 dc 0.64  last5 [3, 5, 0, 6, 8]
-- DEF Mukiele           SUN    50p 1040m st12 app12 dc 0.67  last5 [9, 8, 1, 4, 8]
-- DEF Hume              SUN    50p 1000m st11 app13 dc 0.08  last5 [6, 5, 0, 4, 14]
+- DEF Mykolenko         EVE    48p 1153m st13 app13 dc 0.38  last5 [8, 1, 3, 1, 1]
 - DEF F.Kadıoğlu        BHA    47p  750m st10 app11 dc 0.18  last5 [1, 0, 2, 10, 6]
 - DEF Castagne          FUL    46p  823m st10 app11 dc 0.0   last5 [7, 2, 7, 1, 1]
 - DEF Thomas            COV    45p 1036m st12 app12 dc 0.58  last5 [1, 3, 1, 8, 1]
-- DEF Dunk              BHA    42p  839m st9  app10 dc 0.1   last5 [6, 1, 6, 5, 1]  [I] Unspecified injury - Unknown return date
+- DEF N.Williams        NFO    44p 1212m st14 app14 dc 0.14  last5 [2, 1, 1, 2, 6]
+- DEF Dunk              BHA    42p  839m st9  app10 dc 0.1   last5 [6, 1, 6, 5, 1]  [I] Hip injury - Unknown return date
 - DEF Robinson          FUL    42p 1019m st11 app13 dc 0.15  last5 [2, 1, 1, 7, 1]
 - DEF Gudmundsson       LEE    42p  893m st11 app11 dc 0.0   last5 [2, 1, 1, 11, 2]
+- DEF O'Shea            IPS    40p 1260m st14 app14 dc 0.5   last5 [1, 3, 3, 3, 3]
 
 ### MID
 
 - MID Lewis-Potter      BRE    62p 1080m st14 app14 dc 0.0   last5 [1, 16, 3, 2, 2]
-- MID Yeremy            CRY    55p  906m st12 app13 dc 0.0   last5 [1, 1, 12, 3, 12]
-- MID O.Dango           BRE    55p  771m st10 app14 dc 0.0   last5 [1, 3, 14, 10, 2]
 - MID Ampadu            LEE    50p 1260m st14 app14 dc 0.43  last5 [3, 7, 6, 4, 2]
-- MID E.Le Fée          SUN    50p 1021m st12 app12 dc 0.08  last5 [3, 8, 11, 3, 1]  [I] Knee injury - Expected back 13 Dec
-- MID King              FUL    50p 1063m st13 app14 dc 0.0   last5 [3, 2, 6, 2, 1]  [D] Ankle injury - 75% chance of playing
+- MID E.Le Fée          SUN    50p 1021m st12 app12 dc 0.08  last5 [3, 8, 11, 3, 1]  [I] Knee injury - Unknown return date
+- MID King              FUL    50p 1063m st13 app14 dc 0.0   last5 [3, 2, 6, 2, 1]  [I] Ankle injury - Expected back 16 Jan
+- MID Okafor            LEE    49p  735m st10 app13 dc 0.0   last5 [5, 15, 3, 2, 1]  [I] Thigh injury - Expected back 1 Jan
 - MID Iwobi             FUL    46p 1058m st13 app14 dc 0.0   last5 [2, 1, 2, 2, 1]
 - MID Willock           NEW    46p  844m st11 app14 dc 0.0   last5 [1, 5, 6, 3, 2]
 - MID Schlager          NFO    46p 1064m st12 app14 dc 0.5   last5 [7, 1, 5, 4, 5]
 - MID Kamada            CRY    46p 1218m st14 app14 dc 0.14  last5 [2, 2, 2, 4, 2]
 - MID Kluivert          BOU    45p  706m st9  app11 dc 0.0   last5 [6, 3, 9, 3, 2]
 - MID Slater            HUL    45p 1210m st14 app14 dc 0.0   last5 [2, 3, 13, 2, 3]
+- MID Alysson           AVL    45p  576m st7  app13 dc 0.0   last5 [16, 3, 7, 1, 6]
 
 ### FWD
 
@@ -126,8 +126,8 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - FWD Cherif            COV    23p  372m st4  app10 dc 0.0   last5 [1, 1, 2, 1, 1]
 - FWD Awoniyi           COV    21p  487m st6  app9  dc 0.0   last5 [1, 1, 9, 2, 5]  [I] Ankle injury - Unknown return date
 - FWD Georginio         BHA    21p  415m st4  app11 dc 0.0   last5 [1, 2, 2, 1, 2]
-- FWD Wilson            BRE    20p  199m st2  app9  dc 0.0   last5 [1, 1, 1, 2, 12]  [I] Ankle injury - Expected back 12 Dec
-- FWD Nmecha            LEE    19p  244m st1  app12 dc 0.0   last5 [1, 2, 1, 1, 4]
+- FWD Wilson            BRE    20p  199m st2  app9  dc 0.0   last5 [1, 1, 1, 2, 12]  [I] Ankle injury - Expected back 19 Dec
+- FWD Nmecha            LEE    19p  244m st1  app12 dc 0.0   last5 [1, 2, 1, 1, 4]  [D] Illness - 75% chance of playing
 - FWD Flemming          IPS    19p  293m st1  app12 dc 0.0   last5 [0, 2, 1, 1, 1]
 - FWD Zirkzee           MUN    16p  300m st2  app10 dc 0.0   last5 [5, 1, 2, 3, 1]
 
@@ -157,8 +157,8 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - GKP Roefs             SUN    56p 1260m st14 app14 dc 0.0   last5 [9, 11, 1, 2, 9]
 - DEF Vuskovic          BHA    85p 1200m st14 app14 dc 0.29  last5 [12, 0, 1, 5, 9]
 - DEF Muharemović       LEE    71p 1260m st14 app14 dc 0.64  last5 [10, 2, 8, 1, 4]
-- DEF Virgil            LIV    56p 1260m st14 app14 dc 0.5   last5 [4, 6, 4, 2, 1]  [D] Knee injury - 75% chance of playing
-- DEF N.Williams        NFO    44p 1212m st14 app14 dc 0.14  last5 [2, 1, 1, 2, 6]
+- DEF Virgil            LIV    56p 1260m st14 app14 dc 0.5   last5 [4, 6, 4, 2, 1]  [D] Knee injury - 50% chance of playing
+- DEF Hume              SUN    50p 1000m st11 app13 dc 0.08  last5 [6, 5, 0, 4, 14]
 - DEF Smith             BOU    38p 1169m st14 app14 dc 0.0   last5 [1, 6, 2, 6, 1]
 - MID Groß              BHA    82p 1240m st14 app14 dc 0.07  last5 [10, 4, 2, 3, 3]
 - MID Tavernier         BOU    79p 1123m st13 app14 dc 0.07  last5 [3, 8, 10, 1, 2]
@@ -167,7 +167,7 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - MID Semenyo           MCI    41p  646m st7  app9  dc 0.0   last5 [17, 3, 1, 1, 3]
 - FWD N.Jackson         AVL    61p 1008m st13 app13 dc 0.0   last5 [11, 2, 2, 2, 1]
 - FWD Marmoush          TOT    33p  833m st10 app13 dc 0.0   last5 [2, 1, 2, 5, 1]
-- FWD Igor Jesus        NFO    23p  526m st5  app10 dc 0.0   last5 [0, 1, 6, 2, 2]
+- FWD Igor Jesus        NFO    23p  526m st5  app10 dc 0.0   last5 [0, 1, 6, 2, 2]  [D] Illness - 75% chance of playing
 
 ### xGoons
 
@@ -199,7 +199,7 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - MID Wirtz             LIV    79p 1141m st14 app14 dc 0.0   last5 [13, 14, 7, 10, 2]
 - MID Belloumi          HUL    67p  959m st11 app13 dc 0.15  last5 [5, 7, 3, 2, 7]
 - MID Cunha             MUN    62p  872m st10 app14 dc 0.07  last5 [5, 1, 1, 1, 14]
-- MID Alysson           AVL    45p  576m st7  app13 dc 0.0   last5 [16, 3, 7, 1, 6]
+- MID O.Dango           BRE    55p  771m st10 app14 dc 0.0   last5 [1, 3, 14, 10, 2]
 - MID Scott             BOU    38p  626m st7  app9  dc 0.22  last5 [2, 0, 4, 3, 1]
 - FWD Calvert-Lewin     LEE    70p 1209m st14 app14 dc 0.0   last5 [2, 9, 7, 2, 13]
 - FWD João Pedro        CHE    47p  521m st6  app6  dc 0.0   last5 [9, 1, 12, 12, 2]  [I] Thigh injury - Unknown return date
@@ -220,7 +220,7 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - MID Anderson          MCI    45p 1130m st13 app14 dc 0.21  last5 [2, 10, 2, 3, 1]
 - MID Gakpo             LIV    40p  601m st7  app8  dc 0.12  last5 [1, 3, 3, 2, 3]
 - FWD Isak              LIV    72p 1074m st13 app13 dc 0.0   last5 [8, 5, 2, 2, 2]
-- FWD Brobbey           SUN    32p  619m st8  app8  dc 0.0   last5 [1, 17, 2, 2, 4]  [D] Muscular injury - 50% chance of playing
+- FWD Brobbey           SUN    32p  619m st8  app8  dc 0.0   last5 [1, 17, 2, 2, 4]  [D] Muscular injury - 75% chance of playing
 - FWD Gyökeres          ARS    15p  326m st2  app11 dc 0.0   last5 [1, 0, 1, 2, 1]
 
 ### Mossad & Hove Albion
@@ -228,14 +228,14 @@ Columns: `pts` season points, `st` starts, `app` appearances, `dc` DEFCON hit ra
 - GKP Kinsky            TOT    59p 1260m st14 app14 dc 0.0   last5 [2, 7, 6, 3, 3]
 - GKP Suzuki            AVL    42p 1170m st13 app13 dc 0.0   last5 [0, 6, 2, 2, 1]
 - DEF Hall              NEW    62p 1259m st14 app14 dc 0.5   last5 [4, 1, 10, 3, 2]
+- DEF Murillo           NFO    53p 1259m st14 app14 dc 0.71  last5 [4, 0, 3, 4, 11]
 - DEF White             ARS    50p  592m st8  app8  dc 0.0   last5 [1, 5, 6, 10, 8]
 - DEF Elvedi            LEE    47p 1028m st11 app12 dc 0.5   last5 [8, 4, 8, 1, 8]
-- DEF Khusanov          MCI    31p  822m st9  app10 dc 0.4   last5 [4, 1, 2, 3, 8]
 - DEF Pedro Porro       TOT    30p  557m st7  app9  dc 0.0   last5 [1, 5, 11, 1, 2]
 - MID Dewsbury-Hall     EVE    69p 1231m st14 app14 dc 0.0   last5 [9, 2, 6, 1, 10]
+- MID Yeremy            CRY    55p  906m st12 app13 dc 0.0   last5 [1, 1, 12, 3, 12]
 - MID Manzambi          AVL    53p  739m st10 app11 dc 0.09  last5 [2, 1, 9, 2, 1]
-- MID Okafor            LEE    49p  735m st10 app13 dc 0.0   last5 [5, 15, 3, 2, 1]  [D] Knock - 75% chance of playing
-- MID Saka              ARS    37p  596m st7  app7  dc 0.0   last5 [2, 8, 2, 2, 3]  [I] Thigh injury - Expected back 20 Dec
+- MID Saka              ARS    37p  596m st7  app7  dc 0.0   last5 [2, 8, 2, 2, 3]  [I] Thigh injury - Expected back 27 Dec
 - MID Barcola           LIV    37p  809m st10 app12 dc 0.0   last5 [5, 5, 2, 7, -2]  [S] Suspended until 19 Dec
 - FWD Thiago            BRE    39p  914m st11 app11 dc 0.0   last5 [4, 5, 9, -2, 9]
 - FWD Mateta            CRY    23p  309m st5  app6  dc 0.0   last5 [1, 2, -2, 7, 13]
