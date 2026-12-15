@@ -22,7 +22,7 @@
   "69109": {
    "entry_id": 68977,
    "manager": "Ronald Fridlyand",
-   "name": "Mossad & Hove Albion",
+   "name": "Matetanyahu FC",
    "short": "RF"
   },
   "69214": {
@@ -65,11 +65,12 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
  "league": "FPL 2026-27 Alhamdulillah",
  "league_id": 13744,
- "matchday": true,
+ "matchday": false,
  "matches": [
   {
    "a": "72121",
@@ -577,37 +578,37 @@
   },
   {
    "a": "72121",
-   "ap": 36,
+   "ap": 42,
    "b": "68987",
-   "bp": 41,
-   "finished": false,
+   "bp": 43,
+   "finished": true,
    "gw": 15,
    "started": true
   },
   {
    "a": "175417",
-   "ap": 46,
+   "ap": 50,
    "b": "72084",
-   "bp": 61,
-   "finished": false,
+   "bp": 69,
+   "finished": true,
    "gw": 15,
    "started": true
   },
   {
    "a": "218178",
-   "ap": 46,
+   "ap": 48,
    "b": "70998",
-   "bp": 34,
-   "finished": false,
+   "bp": 43,
+   "finished": true,
    "gw": 15,
    "started": true
   },
   {
    "a": "69109",
-   "ap": 46,
+   "ap": 48,
    "b": "69214",
-   "bp": 24,
-   "finished": false,
+   "bp": 39,
+   "finished": true,
    "gw": 15,
    "started": true
   },
@@ -1443,24 +1444,24 @@
  "me": "175417",
  "next_deadline": "2026-12-19T11:00:00+00:00",
  "next_waivers": "2026-12-18T11:00:00+00:00",
- "open_gw": 15,
+ "open_gw": 16,
  "standings": [
   {
    "d": 0,
    "l": 3,
    "lid": "68987",
-   "pa": 542,
-   "pf": 640,
-   "pts": 33,
+   "pa": 584,
+   "pf": 683,
+   "pts": 36,
    "rank": 1,
-   "w": 11
+   "w": 12
   },
   {
    "d": 0,
-   "l": 5,
+   "l": 6,
    "lid": "72121",
-   "pa": 607,
-   "pf": 597,
+   "pa": 650,
+   "pf": 639,
    "pts": 27,
    "rank": 2,
    "w": 9
@@ -1469,18 +1470,18 @@
    "d": 1,
    "l": 6,
    "lid": "72084",
-   "pa": 593,
-   "pf": 660,
-   "pts": 22,
+   "pa": 643,
+   "pf": 729,
+   "pts": 25,
    "rank": 3,
-   "w": 7
+   "w": 8
   },
   {
    "d": 1,
-   "l": 6,
+   "l": 7,
    "lid": "69214",
-   "pa": 574,
-   "pf": 582,
+   "pa": 622,
+   "pf": 621,
    "pts": 22,
    "rank": 4,
    "w": 7
@@ -1489,28 +1490,28 @@
    "d": 0,
    "l": 8,
    "lid": "218178",
-   "pa": 614,
-   "pf": 564,
-   "pts": 18,
+   "pa": 657,
+   "pf": 612,
+   "pts": 21,
    "rank": 5,
-   "w": 6
+   "w": 7
   },
   {
    "d": 2,
-   "l": 7,
+   "l": 8,
    "lid": "175417",
-   "pa": 616,
-   "pf": 593,
+   "pa": 685,
+   "pf": 643,
    "pts": 17,
    "rank": 6,
    "w": 5
   },
   {
    "d": 0,
-   "l": 9,
+   "l": 10,
    "lid": "70998",
-   "pa": 654,
-   "pf": 646,
+   "pa": 702,
+   "pf": 689,
    "pts": 15,
    "rank": 7,
    "w": 5
@@ -1519,12 +1520,12 @@
    "d": 2,
    "l": 9,
    "lid": "69109",
-   "pa": 623,
-   "pf": 541,
-   "pts": 11,
+   "pa": 662,
+   "pf": 589,
+   "pts": 14,
    "rank": 8,
-   "w": 3
+   "w": 4
   }
  ],
- "updated_utc": "2026-12-13T23:14:25Z"
+ "updated_utc": "2026-12-15T17:11:31Z"
 }
