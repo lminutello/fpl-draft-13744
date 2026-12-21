@@ -614,36 +614,36 @@
   },
   {
    "a": "68987",
-   "ap": 20,
+   "ap": 32,
    "b": "69109",
-   "bp": 18,
+   "bp": 37,
    "finished": false,
    "gw": 16,
    "started": true
   },
   {
    "a": "69214",
-   "ap": 16,
+   "ap": 29,
    "b": "218178",
-   "bp": 18,
+   "bp": 38,
    "finished": false,
    "gw": 16,
    "started": true
   },
   {
    "a": "70998",
-   "ap": 37,
+   "ap": 55,
    "b": "175417",
-   "bp": 36,
+   "bp": 55,
    "finished": false,
    "gw": 16,
    "started": true
   },
   {
    "a": "72084",
-   "ap": 17,
+   "ap": 31,
    "b": "72121",
-   "bp": 14,
+   "bp": 37,
    "finished": false,
    "gw": 16,
    "started": true
@@ -1527,5 +1527,5 @@
    "w": 4
   }
  ],
- "updated_utc": "2026-12-20T17:31:50Z"
+ "updated_utc": "2026-12-21T21:11:24Z"
 }
