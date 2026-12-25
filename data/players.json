@@ -3453,11 +3453,11 @@
   ],
   "minutes": 41,
   "name": "Smith Rowe",
-  "news": "Hip injury - 75% chance of playing",
+  "news": "",
   "points": 3,
   "pos": "MID",
   "starts": 0,
-  "status": "d",
+  "status": "a",
   "team": "FUL"
  },
  "263": {
@@ -4308,11 +4308,11 @@
   ],
   "minutes": 1361,
   "name": "Davis",
-  "news": "Illness - 75% chance of playing",
+  "news": "",
   "points": 42,
   "pos": "DEF",
   "starts": 16,
-  "status": "d",
+  "status": "a",
   "team": "IPS"
  },
  "306": {
@@ -4568,11 +4568,11 @@
   ],
   "minutes": 368,
   "name": "Philogene",
-  "news": "Illness - 75% chance of playing",
+  "news": "",
   "points": 11,
   "pos": "MID",
   "starts": 5,
-  "status": "d",
+  "status": "a",
   "team": "IPS"
  },
  "319": {
@@ -7244,11 +7244,11 @@
   ],
   "minutes": 664,
   "name": "Botman",
-  "news": "Back injury - 75% chance of playing",
+  "news": "",
   "points": 29,
   "pos": "DEF",
   "starts": 7,
-  "status": "d",
+  "status": "a",
   "team": "NEW"
  },
  "448": {
@@ -11306,11 +11306,11 @@
   ],
   "minutes": 203,
   "name": "Larsson",
-  "news": "Muscular injury - 75% chance of playing",
+  "news": "",
   "points": 17,
   "pos": "MID",
   "starts": 2,
-  "status": "d",
+  "status": "a",
   "team": "FUL"
  },
  "639": {

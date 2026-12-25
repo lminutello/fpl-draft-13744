@@ -1,27 +1,6 @@
 [
  {
   "appearances": 15,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 52,
-  "last5": [
-   7,
-   1,
-   6,
-   13,
-   15
-  ],
-  "minutes": 663,
-  "name": "Alysson",
-  "news": "",
-  "points": 73,
-  "pos": "MID",
-  "starts": 8,
-  "status": "a",
-  "team": "AVL"
- },
- {
-  "appearances": 15,
   "defcon_hits": 2,
   "defcon_rate": 0.13,
   "id": 286,
@@ -66,22 +45,22 @@
   "appearances": 15,
   "defcon_hits": 1,
   "defcon_rate": 0.07,
-  "id": 534,
+  "id": 211,
   "last5": [
-   0,
-   4,
-   14,
-   4,
-   8
+   12,
+   3,
+   12,
+   3,
+   5
   ],
-  "minutes": 1180,
-  "name": "Hume",
+  "minutes": 1070,
+  "name": "Yeremy",
   "news": "",
-  "points": 62,
-  "pos": "DEF",
-  "starts": 13,
+  "points": 63,
+  "pos": "MID",
+  "starts": 14,
   "status": "a",
-  "team": "SUN"
+  "team": "CRY"
  },
  {
   "appearances": 15,
@@ -124,27 +103,6 @@
   "starts": 15,
   "status": "a",
   "team": "BRE"
- },
- {
-  "appearances": 10,
-  "defcon_hits": 1,
-  "defcon_rate": 0.1,
-  "id": 367,
-  "last5": [
-   3,
-   2,
-   3,
-   3,
-   15
-  ],
-  "minutes": 778,
-  "name": "Gakpo",
-  "news": "",
-  "points": 58,
-  "pos": "MID",
-  "starts": 9,
-  "status": "a",
-  "team": "LIV"
  },
  {
   "appearances": 16,
@@ -210,46 +168,25 @@
   "team": "LEE"
  },
  {
-  "appearances": 15,
-  "defcon_hits": 2,
-  "defcon_rate": 0.13,
-  "id": 388,
-  "last5": [
-   2,
-   9,
-   2,
-   1,
-   2
-  ],
-  "minutes": 1260,
-  "name": "Guéhi",
-  "news": "",
-  "points": 55,
-  "pos": "DEF",
-  "starts": 15,
-  "status": "a",
-  "team": "MCI"
- },
- {
-  "appearances": 15,
+  "appearances": 16,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
-  "id": 597,
+  "id": 566,
   "last5": [
+   11,
    2,
    2,
-   1,
    6,
-   7
+   2
   ],
-  "minutes": 1350,
-  "name": "Suzuki",
+  "minutes": 1440,
+  "name": "Horníček",
   "news": "",
-  "points": 55,
+  "points": 54,
   "pos": "GKP",
-  "starts": 15,
+  "starts": 16,
   "status": "a",
-  "team": "AVL"
+  "team": "NEW"
  },
  {
   "appearances": 15,
@@ -1063,11 +1000,11 @@
   ],
   "minutes": 1361,
   "name": "Davis",
-  "news": "Illness - 75% chance of playing",
+  "news": "",
   "points": 42,
   "pos": "DEF",
   "starts": 16,
-  "status": "d",
+  "status": "a",
   "team": "IPS"
  },
  {
@@ -1260,6 +1197,48 @@
   "team": "CRY"
  },
  {
+  "appearances": 13,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 16,
+  "last5": [
+   2,
+   3,
+   2,
+   2,
+   2
+  ],
+  "minutes": 889,
+  "name": "Madueke",
+  "news": "",
+  "points": 41,
+  "pos": "MID",
+  "starts": 10,
+  "status": "a",
+  "team": "ARS"
+ },
+ {
+  "appearances": 11,
+  "defcon_hits": 2,
+  "defcon_rate": 0.18,
+  "id": 69,
+  "last5": [
+   4,
+   3,
+   1,
+   2,
+   1
+  ],
+  "minutes": 772,
+  "name": "Scott",
+  "news": "",
+  "points": 41,
+  "pos": "MID",
+  "starts": 9,
+  "status": "a",
+  "team": "BOU"
+ },
+ {
   "appearances": 15,
   "defcon_hits": 2,
   "defcon_rate": 0.13,
@@ -1300,27 +1279,6 @@
   "starts": 8,
   "status": "d",
   "team": "CRY"
- },
- {
-  "appearances": 12,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 554,
-  "last5": [
-   1,
-   1,
-   1,
-   9,
-   6
-  ],
-  "minutes": 772,
-  "name": "Tzolis",
-  "news": "",
-  "points": 40,
-  "pos": "MID",
-  "starts": 10,
-  "status": "a",
-  "team": "ARS"
  },
  {
   "appearances": 14,
@@ -1594,6 +1552,27 @@
   "starts": 9,
   "status": "a",
   "team": "COV"
+ },
+ {
+  "appearances": 16,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 467,
+  "last5": [
+   1,
+   3,
+   6,
+   1,
+   2
+  ],
+  "minutes": 1440,
+  "name": "Sels",
+  "news": "",
+  "points": 38,
+  "pos": "GKP",
+  "starts": 16,
+  "status": "a",
+  "team": "NFO"
  },
  {
   "appearances": 13,
@@ -2163,6 +2142,48 @@
   "team": "BHA"
  },
  {
+  "appearances": 11,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 499,
+  "last5": [
+   11,
+   1,
+   2,
+   0,
+   1
+  ],
+  "minutes": 735,
+  "name": "Pedro Porro",
+  "news": "",
+  "points": 31,
+  "pos": "DEF",
+  "starts": 9,
+  "status": "a",
+  "team": "TOT"
+ },
+ {
+  "appearances": 13,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 387,
+  "last5": [
+   2,
+   1,
+   1,
+   11,
+   1
+  ],
+  "minutes": 555,
+  "name": "O'Reilly",
+  "news": "",
+  "points": 31,
+  "pos": "DEF",
+  "starts": 6,
+  "status": "a",
+  "team": "MCI"
+ },
+ {
   "appearances": 13,
   "defcon_hits": 2,
   "defcon_rate": 0.15,
@@ -2239,11 +2260,11 @@
   ],
   "minutes": 664,
   "name": "Botman",
-  "news": "Back injury - 75% chance of playing",
+  "news": "",
   "points": 29,
   "pos": "DEF",
   "starts": 7,
-  "status": "d",
+  "status": "a",
   "team": "NEW"
  },
  {
@@ -2434,6 +2455,27 @@
   "starts": 5,
   "status": "a",
   "team": "EVE"
+ },
+ {
+  "appearances": 6,
+  "defcon_hits": 0,
+  "defcon_rate": 0.0,
+  "id": 170,
+  "last5": [
+   8,
+   12,
+   2,
+   4,
+   1
+  ],
+  "minutes": 255,
+  "name": "Emegha",
+  "news": "Hamstring injury - Unknown return date",
+  "points": 28,
+  "pos": "FWD",
+  "starts": 3,
+  "status": "i",
+  "team": "CHE"
  },
  {
   "appearances": 14,
@@ -4212,11 +4254,11 @@
   ],
   "minutes": 203,
   "name": "Larsson",
-  "news": "Muscular injury - 75% chance of playing",
+  "news": "",
   "points": 17,
   "pos": "MID",
   "starts": 2,
-  "status": "d",
+  "status": "a",
   "team": "FUL"
  },
  {
@@ -4880,11 +4922,11 @@
   ],
   "minutes": 368,
   "name": "Philogene",
-  "news": "Illness - 75% chance of playing",
+  "news": "",
   "points": 11,
   "pos": "MID",
   "starts": 5,
-  "status": "d",
+  "status": "a",
   "team": "IPS"
  },
  {
@@ -6211,11 +6253,11 @@
   ],
   "minutes": 41,
   "name": "Smith Rowe",
-  "news": "Hip injury - 75% chance of playing",
+  "news": "",
   "points": 3,
   "pos": "MID",
   "starts": 0,
-  "status": "d",
+  "status": "a",
   "team": "FUL"
  },
  {
@@ -8822,23 +8864,6 @@
   "team": "FUL"
  },
  {
-  "appearances": 1,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 83,
-  "last5": [
-   0
-  ],
-  "minutes": 57,
-  "name": "Valdimarsson",
-  "news": "",
-  "points": 0,
-  "pos": "GKP",
-  "starts": 0,
-  "status": "a",
-  "team": "BRE"
- },
- {
   "appearances": 0,
   "defcon_hits": 0,
   "defcon_rate": 0.0,
@@ -8852,21 +8877,6 @@
   "starts": 0,
   "status": "u",
   "team": "CHE"
- },
- {
-  "appearances": 0,
-  "defcon_hits": 0,
-  "defcon_rate": 0.0,
-  "id": 380,
-  "last5": [],
-  "minutes": 0,
-  "name": "Ekitiké",
-  "news": "Achilles injury - Unknown return date",
-  "points": 0,
-  "pos": "FWD",
-  "starts": 0,
-  "status": "i",
-  "team": "LIV"
  },
  {
   "appearances": 0,
