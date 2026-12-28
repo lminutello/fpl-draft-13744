@@ -79,6 +79,14 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 4,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 7,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 21,
    "clean_sheets": 1,
@@ -213,6 +221,18 @@
    "recoveries": 4,
    "starts": 1,
    "total_points": 8
+  },
+  "17": {
+   "bps": 11,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 5,
+   "expected_assists": 0.02,
+   "expected_goals": 0.02,
+   "minutes": 55,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 3,
+   "yellow_cards": 1
   },
   "2": {
    "bonus": 1,
@@ -388,6 +408,18 @@
    "recoveries": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 19,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 8,
+   "expected_assists": 0.15,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 2
+  },
   "5": {
    "bps": 16,
    "clearances_blocks_interceptions": 2,
@@ -506,6 +538,16 @@
    "minutes": 27,
    "recoveries": 4,
    "tackles": 2,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 9,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 8,
+   "expected_assists": 0.01,
+   "minutes": 58,
+   "recoveries": 4,
+   "starts": 1,
    "total_points": 1
   },
   "2": {
@@ -783,6 +825,19 @@
    "tackles": 2,
    "total_points": 2
   },
+  "17": {
+   "bps": 12,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 7,
+   "expected_assists": 0.09,
+   "expected_goals": 0.06,
+   "minutes": 88,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
+  },
   "2": {
    "bps": 4,
    "clean_sheets": 1,
@@ -939,6 +994,19 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 5
+  },
+  "17": {
+   "bps": 5,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 9,
+   "expected_assists": 0.03,
+   "expected_goals": 0.33,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 2,
@@ -1204,6 +1272,15 @@
    "starts": 1,
    "total_points": 8
   },
+  "17": {
+   "bps": 30,
+   "clean_sheets": 1,
+   "minutes": 90,
+   "recoveries": 9,
+   "saves": 3,
+   "starts": 1,
+   "total_points": 7
+  },
   "2": {
    "bps": -1,
    "goals_conceded": 4,
@@ -1386,6 +1463,15 @@
    "starts": 1,
    "total_points": 4
   },
+  "17": {
+   "bps": -1,
+   "goals_conceded": 3,
+   "minutes": 90,
+   "recoveries": 7,
+   "saves": 1,
+   "starts": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 10,
    "clearances_blocks_interceptions": 1,
@@ -1553,6 +1639,19 @@
    "starts": 1,
    "tackles": 3,
    "total_points": 3
+  },
+  "17": {
+   "bonus": 1,
+   "bps": 33,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 11,
+   "defensive_contribution": 14,
+   "expected_assists": 0.01,
+   "minutes": 90,
+   "recoveries": 7,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 9
   },
   "2": {
    "bps": 9,
@@ -1730,6 +1829,19 @@
    "tackles": 1,
    "total_points": 6
   },
+  "17": {
+   "bps": 31,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 5,
+   "expected_assists": 0.13,
+   "expected_goals": 0.03,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 6
+  },
   "2": {
    "bps": -4,
    "expected_assists": 0.01,
@@ -1878,6 +1990,20 @@
    "expected_goals": 0.01,
    "minutes": 90,
    "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 9
+  },
+  "17": {
+   "assists": 1,
+   "bps": 29,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 4,
+   "expected_assists": 0.06,
+   "expected_goals": 0.31,
+   "minutes": 62,
+   "recoveries": 2,
    "starts": 1,
    "tackles": 1,
    "total_points": 9
@@ -2089,6 +2215,17 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 14
+  },
+  "17": {
+   "assists": 1,
+   "bonus": 1,
+   "bps": 36,
+   "clean_sheets": 1,
+   "expected_assists": 0.62,
+   "minutes": 80,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 10
   },
   "2": {
    "bps": -2,
@@ -2395,6 +2532,14 @@
    "tackles": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 3,
+   "minutes": 19,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": -1,
    "minutes": 10,
@@ -2627,6 +2772,15 @@
    "minutes": 10,
    "recoveries": 1,
    "total_points": 6
+  },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.04,
+   "minutes": 9,
+   "recoveries": 2,
+   "total_points": 1
   }
  },
  "123": {
@@ -2706,6 +2860,19 @@
    "starts": 1,
    "total_points": 2,
    "yellow_cards": 1
+  },
+  "17": {
+   "bonus": 3,
+   "bps": 50,
+   "clean_sheets": 1,
+   "defensive_contribution": 6,
+   "expected_assists": 0.04,
+   "expected_goals": 0.71,
+   "goals_scored": 2,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "total_points": 16
   },
   "7": {
    "bps": 22,
@@ -2840,6 +3007,17 @@
    "recoveries": 1,
    "starts": 1,
    "total_points": 8
+  },
+  "17": {
+   "bps": 12,
+   "clean_sheets": 1,
+   "defensive_contribution": 8,
+   "expected_assists": 0.09,
+   "expected_goals": 0.61,
+   "minutes": 90,
+   "recoveries": 8,
+   "starts": 1,
+   "total_points": 3
   },
   "2": {
    "assists": 1,
@@ -3212,6 +3390,18 @@
    "tackles": 1,
    "total_points": 16
   },
+  "17": {
+   "bps": 9,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 10,
+   "expected_assists": 0.21,
+   "minutes": 70,
+   "recoveries": 7,
+   "starts": 1,
+   "total_points": 2,
+   "yellow_cards": 1
+  },
   "2": {
    "assists": 1,
    "bps": 15,
@@ -3398,6 +3588,17 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 20,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.04,
+   "expected_goals": 0.65,
+   "goals_scored": 1,
+   "minutes": 19,
+   "recoveries": 2,
+   "total_points": 6
+  },
   "3": {
    "bps": 18,
    "clearances_blocks_interceptions": 1,
@@ -3577,6 +3778,17 @@
    "tackles": 2,
    "total_points": 4
   },
+  "17": {
+   "bps": 21,
+   "defensive_contribution": 3,
+   "expected_assists": 0.03,
+   "expected_goals": 0.02,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 19,
    "clean_sheets": 1,
@@ -3733,6 +3945,14 @@
    "total_points": 3,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": -2,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 2,
+   "minutes": 9,
+   "tackles": 1,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 6,
    "clearances_blocks_interceptions": 7,
@@ -3871,6 +4091,16 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 4,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 2,
+   "expected_assists": 0.01,
+   "expected_goals": 0.05,
+   "goals_conceded": 1,
+   "minutes": 24,
+   "total_points": 1
+  },
   "3": {
    "bps": 3,
    "minutes": 3,
@@ -4006,6 +4236,22 @@
    "recoveries": 6,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "assists": 1,
+   "bonus": 2,
+   "bps": 49,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 11,
+   "expected_assists": 0.25,
+   "expected_goals": 0.53,
+   "goals_scored": 1,
+   "minutes": 70,
+   "recoveries": 9,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 11
   },
   "2": {
    "assists": 1,
@@ -4202,6 +4448,13 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "expected_assists": 0.03,
+   "goals_conceded": 1,
+   "minutes": 20,
+   "total_points": 1
+  },
   "2": {
    "bps": 6,
    "defensive_contribution": 3,
@@ -4377,6 +4630,20 @@
    "tackles": 3,
    "total_points": 1
   },
+  "17": {
+   "assists": 1,
+   "bonus": 2,
+   "bps": 35,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "expected_assists": 0.23,
+   "minutes": 74,
+   "recoveries": 4,
+   "starts": 1,
+   "total_points": 10,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": -1,
    "clearances_blocks_interceptions": 4,
@@ -4461,6 +4728,14 @@
    "tackles": 1,
    "total_points": -1,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": -1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 2,
+   "goals_conceded": 1,
+   "minutes": 15,
+   "total_points": 1
   },
   "2": {
    "bps": -2,
@@ -4911,6 +5186,18 @@
    "tackles": 1,
    "total_points": 2
   },
+  "17": {
+   "assists": 1,
+   "bonus": 1,
+   "bps": 28,
+   "defensive_contribution": 4,
+   "expected_assists": 0.39,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "total_points": 6
+  },
   "2": {
    "bps": 13,
    "clean_sheets": 1,
@@ -5092,6 +5379,18 @@
    "starts": 1,
    "tackles": 3,
    "total_points": 1
+  },
+  "17": {
+   "bps": 14,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 5,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 2
   },
   "2": {
    "bps": -1,
@@ -5322,6 +5621,17 @@
    "tackles": 1,
    "total_points": 3
   },
+  "17": {
+   "bps": 16,
+   "clearances_blocks_interceptions": 8,
+   "defensive_contribution": 8,
+   "expected_goals": 0.12,
+   "goals_conceded": 1,
+   "goals_scored": 1,
+   "minutes": 90,
+   "starts": 1,
+   "total_points": 8
+  },
   "2": {
    "bps": -2,
    "defensive_contribution": 1,
@@ -5478,6 +5788,20 @@
    "minutes": 28,
    "recoveries": 6,
    "total_points": 1
+  },
+  "17": {
+   "assists": 1,
+   "bonus": 1,
+   "bps": 31,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 2,
+   "expected_assists": 0.27,
+   "expected_goals": 0.09,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 6
   },
   "2": {
    "bps": 28,
@@ -5676,6 +6000,16 @@
    "starts": 1,
    "total_points": 6
   },
+  "17": {
+   "bps": 10,
+   "defensive_contribution": 3,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 63,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 2
+  },
   "3": {
    "bps": 17,
    "clean_sheets": 1,
@@ -5864,6 +6198,18 @@
    "minutes": 90,
    "recoveries": 3,
    "starts": 1,
+   "total_points": 2
+  },
+  "17": {
+   "bps": 13,
+   "defensive_contribution": 7,
+   "expected_assists": 0.06,
+   "expected_goals": 0.31,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 1,
    "total_points": 2
   },
   "2": {
@@ -6187,6 +6533,18 @@
    "tackles": 4,
    "total_points": 4
   },
+  "17": {
+   "bps": 16,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 8,
+   "expected_assists": 0.01,
+   "minutes": 74,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
+  },
   "2": {
    "bps": 3,
    "minutes": 13,
@@ -6338,6 +6696,18 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "expected_assists": 0.01,
+   "expected_goals": 0.15,
+   "goals_conceded": 1,
+   "minutes": 33,
+   "recoveries": 1,
+   "tackles": 1,
+   "total_points": 1
   },
   "3": {
    "bps": 3,
@@ -6523,6 +6893,12 @@
    "tackles": 2,
    "total_points": 2
   },
+  "17": {
+   "bps": -1,
+   "goals_conceded": 1,
+   "minutes": 15,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 32,
    "clearances_blocks_interceptions": 3,
@@ -6653,6 +7029,15 @@
    "total_points": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "minutes": 11,
+   "recoveries": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 2,
    "defensive_contribution": 5,
@@ -6745,6 +7130,11 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 4,
+   "minutes": 1,
+   "total_points": 1
+  },
   "5": {
    "bps": 3,
    "expected_assists": 0.01,
@@ -6796,6 +7186,20 @@
    "expected_goals": 0.03,
    "minutes": 28,
    "total_points": 1
+  },
+  "17": {
+   "bonus": 3,
+   "bps": 92,
+   "clean_sheets": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.03,
+   "expected_goals": 1.48,
+   "goals_scored": 3,
+   "minutes": 65,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 17
   },
   "2": {
    "assists": 1,
@@ -6949,6 +7353,21 @@
    "starts": 1,
    "tackles": 3,
    "total_points": 2
+  },
+  "17": {
+   "bonus": 3,
+   "bps": 38,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 6,
+   "expected_assists": 0.02,
+   "expected_goals": 0.63,
+   "goals_scored": 1,
+   "minutes": 76,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 9
   },
   "2": {
    "bps": 11,
@@ -7124,6 +7543,18 @@
    "starts": 1,
    "total_points": 9
   },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "expected_goals": 0.2,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 1,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 9,
    "expected_goals": 0.07,
@@ -7284,6 +7715,18 @@
    "minutes": 7,
    "recoveries": 2,
    "total_points": 1
+  },
+  "17": {
+   "bps": 16,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 9,
+   "expected_assists": 0.21,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 7,
@@ -7480,6 +7923,18 @@
    "tackles": 1,
    "total_points": 4
   },
+  "17": {
+   "bps": -2,
+   "clearances_blocks_interceptions": 8,
+   "defensive_contribution": 9,
+   "expected_goals": 0.03,
+   "goals_conceded": 3,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bonus": 2,
    "bps": 28,
@@ -7665,6 +8120,18 @@
    "tackles": 2,
    "total_points": 2
   },
+  "17": {
+   "bps": -1,
+   "clearances_blocks_interceptions": 9,
+   "defensive_contribution": 14,
+   "expected_assists": 0.02,
+   "goals_conceded": 3,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 3
+  },
   "2": {
    "bps": 15,
    "clearances_blocks_interceptions": 1,
@@ -7807,6 +8274,12 @@
    "tackles": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 5,
+   "expected_assists": 0.03,
+   "minutes": 16,
+   "total_points": 1
+  },
   "2": {
    "bps": 15,
    "clearances_blocks_interceptions": 1,
@@ -7944,6 +8417,19 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": -10,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "expected_assists": 0.01,
+   "expected_goals": 0.2,
+   "goals_conceded": 3,
+   "minutes": 73,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 1
   },
   "2": {
    "bps": 4,
@@ -8433,6 +8919,16 @@
    "minutes": 26,
    "total_points": 8
   },
+  "17": {
+   "bps": 10,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 5,
+   "goals_conceded": 3,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 8,
    "defensive_contribution": 4,
@@ -8517,6 +9013,13 @@
    "goals_conceded": 3,
    "minutes": 25,
    "total_points": 1
+  },
+  "17": {
+   "bps": 23,
+   "expected_goals": 0.57,
+   "goals_scored": 1,
+   "minutes": 15,
+   "total_points": 6
   },
   "2": {
    "bps": 4,
@@ -8675,6 +9178,19 @@
    "starts": 1,
    "tackles": 4,
    "total_points": 7
+  },
+  "17": {
+   "bps": 8,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "expected_assists": 0.04,
+   "expected_goals": 0.09,
+   "goals_conceded": 3,
+   "minutes": 73,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 2,
@@ -8905,6 +9421,14 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "assists": 1,
+   "bps": 13,
+   "expected_assists": 0.12,
+   "goals_conceded": 1,
+   "minutes": 33,
+   "total_points": 4
+  },
   "2": {
    "bps": 5,
    "defensive_contribution": 2,
@@ -9109,6 +9633,16 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 23,
+   "clearances_blocks_interceptions": 2,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 7,
+   "saves": 6,
+   "starts": 1,
+   "total_points": 4
+  },
   "2": {
    "bps": 4,
    "clearances_blocks_interceptions": 2,
@@ -9226,6 +9760,17 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 4,
+   "expected_assists": 0.01,
+   "expected_goals": 0.54,
+   "minutes": 56,
+   "starts": 1,
+   "tackles": 3,
+   "yellow_cards": 1
+  },
   "5": {
    "bps": 4,
    "expected_assists": 0.08,
@@ -9252,6 +9797,19 @@
    "starts": 1,
    "tackles": 5,
    "total_points": 6
+  },
+  "17": {
+   "bps": 8,
+   "clearances_blocks_interceptions": 9,
+   "defensive_contribution": 10,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3,
+   "yellow_cards": 1
   },
   "2": {
    "bps": -3,
@@ -9431,6 +9989,17 @@
    "starts": 1,
    "tackles": 4,
    "total_points": 4
+  },
+  "17": {
+   "bps": 7,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 9,
+   "expected_assists": 0.06,
+   "minutes": 45,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 1
   },
   "3": {
    "bps": 5,
@@ -9612,6 +10181,18 @@
    "tackles": 2,
    "total_points": 3
   },
+  "17": {
+   "bps": 1,
+   "clearances_blocks_interceptions": 11,
+   "defensive_contribution": 11,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "total_points": 3,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": -4,
    "clearances_blocks_interceptions": 4,
@@ -9763,6 +10344,17 @@
    "tackles": 5,
    "total_points": 4
   },
+  "17": {
+   "bps": 14,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 7,
+   "goals_conceded": 1,
+   "minutes": 86,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 2
+  },
   "2": {
    "bps": -1,
    "clearances_blocks_interceptions": 6,
@@ -9901,6 +10493,17 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 18,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 6,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 4,
+   "total_points": 2
   },
   "2": {
    "bps": -8,
@@ -10358,6 +10961,17 @@
    "tackles": 1,
    "total_points": 4
   },
+  "17": {
+   "bps": 10,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 7,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 2
+  },
   "2": {
    "bps": 21,
    "defensive_contribution": 7,
@@ -10553,6 +11167,19 @@
    "recoveries": 3,
    "starts": 1,
    "total_points": 5
+  },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 15,
+   "expected_assists": 0.01,
+   "expected_goals": 0.11,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 11,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
   },
   "2": {
    "assists": 1,
@@ -10770,6 +11397,13 @@
    "tackles": 2,
    "total_points": 9
   },
+  "17": {
+   "bps": 3,
+   "defensive_contribution": 1,
+   "minutes": 3,
+   "recoveries": 1,
+   "total_points": 1
+  },
   "4": {
    "bps": 3,
    "clearances_blocks_interceptions": 1,
@@ -10919,6 +11553,21 @@
    "tackles": 2,
    "total_points": 3,
    "yellow_cards": 1
+  },
+  "17": {
+   "assists": 1,
+   "bonus": 2,
+   "bps": 31,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 10,
+   "expected_assists": 0.13,
+   "expected_goals": 0.08,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 7
   },
   "2": {
    "bps": 21,
@@ -11080,6 +11729,14 @@
    "defensive_contribution": 1,
    "goals_conceded": 3,
    "minutes": 12,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "goals_conceded": 1,
+   "minutes": 23,
    "total_points": 1
   },
   "2": {
@@ -11290,6 +11947,17 @@
    "minutes": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "clean_sheets": 1,
+   "defensive_contribution": 1,
+   "expected_assists": 0.01,
+   "expected_goals": 0.18,
+   "minutes": 66,
+   "recoveries": 1,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 8,
    "clearances_blocks_interceptions": 1,
@@ -11437,6 +12105,16 @@
    "total_points": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 1,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 11,
+   "saves": 3,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 22,
    "clearances_blocks_interceptions": 4,
@@ -11575,6 +12253,18 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 3
+  },
+  "17": {
+   "bps": -2,
+   "clearances_blocks_interceptions": 8,
+   "defensive_contribution": 8,
+   "expected_assists": 0.01,
+   "expected_goals": 0.05,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "yellow_cards": 1
   },
   "2": {
    "bonus": 2,
@@ -11776,6 +12466,18 @@
    "recoveries": 2,
    "starts": 1,
    "tackles": 1,
+   "total_points": 3
+  },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 12,
+   "defensive_contribution": 12,
+   "expected_assists": 0.03,
+   "expected_goals": 0.21,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
    "total_points": 3
   },
   "2": {
@@ -11988,6 +12690,18 @@
    "recoveries": 3,
    "total_points": 1
   },
+  "17": {
+   "bps": -2,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 3,
+   "expected_assists": 0.01,
+   "expected_goals": 0.07,
+   "goals_conceded": 1,
+   "minutes": 45,
+   "recoveries": 1,
+   "tackles": 1,
+   "yellow_cards": 1
+  },
   "4": {
    "bps": 2,
    "clearances_blocks_interceptions": 1,
@@ -12133,6 +12847,19 @@
    "minutes": 83,
    "starts": 1,
    "tackles": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 9,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 5,
+   "expected_assists": 0.2,
+   "expected_goals": 0.08,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 2,
    "total_points": 1
   },
   "2": {
@@ -12332,6 +13059,18 @@
    "tackles": 2,
    "total_points": 2
   },
+  "17": {
+   "bps": 22,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 5,
+   "expected_assists": 0.89,
+   "expected_goals": 0.04,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 24,
    "defensive_contribution": 10,
@@ -12527,6 +13266,16 @@
    "starts": 1,
    "total_points": 3
   },
+  "17": {
+   "bps": 9,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 5,
+   "expected_assists": 0.06,
+   "minutes": 27,
+   "recoveries": 3,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 16,
    "clearances_blocks_interceptions": 5,
@@ -12699,6 +13448,20 @@
    "minutes": 45,
    "recoveries": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 10,
+   "expected_assists": 0.07,
+   "expected_goals": 0.13,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 8,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1,
+   "yellow_cards": 1
   },
   "3": {
    "bps": 8,
@@ -13257,6 +14020,16 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 12,
+   "defensive_contribution": 2,
+   "expected_assists": 0.28,
+   "expected_goals": 0.05,
+   "goals_conceded": 1,
+   "minutes": 45,
+   "recoveries": 2,
+   "total_points": 1
+  },
   "2": {
    "bps": 12,
    "defensive_contribution": 2,
@@ -13386,6 +14159,17 @@
    "recoveries": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "expected_assists": 0.01,
+   "expected_goals": 0.05,
+   "minutes": 14,
+   "recoveries": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": -2,
    "expected_assists": 0.02,
@@ -13495,6 +14279,18 @@
    "recoveries": 4,
    "total_points": 6,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 5,
+   "expected_assists": 0.03,
+   "expected_goals": 0.06,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 12,
@@ -13665,6 +14461,18 @@
    "starts": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 8,
+   "defensive_contribution": 3,
+   "expected_assists": 0.12,
+   "expected_goals": 0.02,
+   "goals_conceded": 1,
+   "minutes": 45,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "5": {
    "bps": 10,
    "expected_assists": 0.16,
@@ -13776,6 +14584,18 @@
    "recoveries": 2,
    "starts": 1,
    "tackles": 3,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 2,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 5,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 45,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 2,
    "total_points": 1
   },
   "2": {
@@ -13928,6 +14748,18 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 10,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 7,
+   "expected_assists": 0.04,
+   "goals_conceded": 2,
+   "minutes": 75,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 3,
@@ -14090,6 +14922,17 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": -2,
+   "defensive_contribution": 1,
+   "expected_assists": 0.01,
+   "expected_goals": 0.65,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 6,
    "clearances_blocks_interceptions": 2,
@@ -14238,6 +15081,11 @@
    "minutes": 8,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "minutes": 4,
+   "total_points": 1
+  },
   "3": {
    "bps": 2,
    "defensive_contribution": 1,
@@ -14366,6 +15214,16 @@
    "saves": 4,
    "starts": 1,
    "total_points": 7
+  },
+  "17": {
+   "bps": 7,
+   "clearances_blocks_interceptions": 3,
+   "goals_conceded": 4,
+   "minutes": 90,
+   "recoveries": 9,
+   "saves": 4,
+   "starts": 1,
+   "total_points": 1
   },
   "2": {
    "bps": 11,
@@ -14789,6 +15647,17 @@
    "tackles": 2,
    "total_points": 1
   },
+  "17": {
+   "bps": 1,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 8,
+   "expected_assists": 0.05,
+   "goals_conceded": 4,
+   "minutes": 90,
+   "recoveries": 7,
+   "starts": 1,
+   "tackles": 1
+  },
   "4": {
    "bps": -1,
    "clearances_blocks_interceptions": 3,
@@ -14907,6 +15776,18 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 3
+  },
+  "17": {
+   "bps": -4,
+   "clearances_blocks_interceptions": 9,
+   "defensive_contribution": 9,
+   "expected_assists": 0.01,
+   "goals_conceded": 4,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": -1,
+   "yellow_cards": 1
   },
   "2": {
    "bps": 13,
@@ -15073,6 +15954,18 @@
    "minutes": 81,
    "recoveries": 7,
    "starts": 1,
+   "total_points": 2
+  },
+  "17": {
+   "bps": 4,
+   "clearances_blocks_interceptions": 9,
+   "defensive_contribution": 11,
+   "expected_assists": 0.09,
+   "goals_conceded": 4,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 2,
    "total_points": 2
   },
   "2": {
@@ -15252,6 +16145,18 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 23,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 13,
+   "defensive_contribution": 14,
+   "expected_goals": 0.13,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 8
   },
   "2": {
    "bps": 7,
@@ -15438,6 +16343,19 @@
    "tackles": 1,
    "total_points": 8
   },
+  "17": {
+   "bonus": 3,
+   "bps": 34,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "expected_assists": 0.03,
+   "expected_goals": 0.55,
+   "goals_conceded": 1,
+   "goals_scored": 1,
+   "minutes": 85,
+   "starts": 1,
+   "total_points": 9
+  },
   "2": {
    "bps": 5,
    "clean_sheets": 1,
@@ -15609,6 +16527,18 @@
    "tackles": 2,
    "total_points": 6
   },
+  "17": {
+   "bps": 13,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 6,
+   "expected_goals": 0.17,
+   "goals_conceded": 2,
+   "minutes": 73,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 7,
    "clearances_blocks_interceptions": 2,
@@ -15758,6 +16688,18 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 3
+  },
+  "17": {
+   "bps": 13,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.02,
+   "expected_goals": 0.02,
+   "goals_conceded": 3,
+   "minutes": 76,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 20,
@@ -16211,6 +17153,19 @@
    "tackles": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 24,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 14,
+   "expected_assists": 0.02,
+   "expected_goals": 0.03,
+   "goals_conceded": 4,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
+  },
   "2": {
    "bps": 14,
    "defensive_contribution": 2,
@@ -16352,6 +17307,17 @@
    "tackles": 2,
    "total_points": 1
   },
+  "17": {
+   "bps": 16,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 2,
+   "expected_assists": 0.04,
+   "expected_goals": 0.03,
+   "goals_conceded": 3,
+   "minutes": 45,
+   "recoveries": 1,
+   "total_points": 1
+  },
   "7": {
    "bps": 6,
    "defensive_contribution": 3,
@@ -16449,6 +17415,18 @@
    "recoveries": 5,
    "starts": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 9,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 9,
+   "expected_assists": 0.01,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
   },
   "2": {
    "bps": 11,
@@ -16799,6 +17777,19 @@
    "total_points": -2
   }
  },
+ "270": {
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "expected_assists": 0.02,
+   "goals_conceded": 1,
+   "minutes": 45,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 1
+  }
+ },
  "271": {
   "1": {
    "bps": 6,
@@ -16891,6 +17882,17 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 6,
+   "defensive_contribution": 1,
+   "expected_assists": 0.01,
+   "goals_conceded": 4,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "total_points": 1,
+   "yellow_cards": 1
   },
   "3": {
    "bps": 5,
@@ -17000,6 +18002,19 @@
    "recoveries": 5,
    "starts": 1,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 17,
+   "clearances_blocks_interceptions": 5,
+   "defensive_contribution": 7,
+   "expected_goals": 1.21,
+   "goals_conceded": 1,
+   "goals_scored": 1,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 8
   },
   "2": {
    "bonus": 1,
@@ -17189,6 +18204,18 @@
    "starts": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 11,
+   "defensive_contribution": 12,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
+  },
   "2": {
    "bps": 24,
    "clean_sheets": 1,
@@ -17346,6 +18373,15 @@
    "saves": 1,
    "starts": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 17,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 10,
+   "saves": 4,
+   "starts": 1,
+   "total_points": 3
   },
   "2": {
    "bps": 18,
@@ -17781,6 +18817,14 @@
    "recoveries": 1,
    "tackles": 2,
    "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 4,
+   "minutes": 36,
+   "recoveries": 2,
+   "total_points": 1
   }
  },
  "286": {
@@ -17871,6 +18915,19 @@
    "minutes": 90,
    "recoveries": 4,
    "starts": 1,
+   "total_points": 2
+  },
+  "17": {
+   "bps": 22,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 8,
+   "expected_assists": 0.23,
+   "expected_goals": 0.07,
+   "goals_conceded": 1,
+   "minutes": 86,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
    "total_points": 2
   },
   "2": {
@@ -18084,6 +19141,17 @@
    "tackles": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 5,
+   "expected_assists": 0.07,
+   "goals_conceded": 1,
+   "minutes": 71,
+   "recoveries": 1,
+   "starts": 1,
+   "total_points": 2
+  },
   "4": {
    "bps": 2,
    "clearances_blocks_interceptions": 5,
@@ -18252,6 +19320,18 @@
    "starts": 1,
    "tackles": 3,
    "total_points": 2
+  },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 7,
+   "expected_assists": 0.05,
+   "goals_conceded": 1,
+   "minutes": 86,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1,
+   "yellow_cards": 1
   },
   "2": {
    "bps": 6,
@@ -18611,6 +19691,17 @@
    "starts": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bonus": 1,
+   "bps": 26,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "minutes": 90,
+   "recoveries": 11,
+   "saves": 1,
+   "starts": 1,
+   "total_points": 7
+  },
   "5": {
    "bps": 10,
    "clearances_blocks_interceptions": 2,
@@ -18779,6 +19870,17 @@
    "recoveries": 4,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 20,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 6,
+   "expected_assists": 0.02,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 6
   },
   "2": {
    "bps": -14,
@@ -18971,6 +20073,19 @@
    "tackles": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 17,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 3,
+   "expected_assists": 0.02,
+   "expected_goals": 0.56,
+   "minutes": 86,
+   "recoveries": 6,
+   "starts": 1,
+   "total_points": 5,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 1,
    "clearances_blocks_interceptions": 4,
@@ -19126,6 +20241,13 @@
    "tackles": 1,
    "total_points": 1,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 4,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "minutes": 3,
+   "total_points": 1
   },
   "2": {
    "bps": -13,
@@ -19430,6 +20552,19 @@
    "tackles": 2,
    "total_points": 2
   },
+  "17": {
+   "bps": 13,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 6,
+   "expected_assists": 0.02,
+   "expected_goals": 0.03,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
+  },
   "7": {
    "bps": 4,
    "defensive_contribution": 4,
@@ -19539,6 +20674,17 @@
    "minutes": 28,
    "recoveries": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 22,
+   "clean_sheets": 1,
+   "defensive_contribution": 8,
+   "expected_assists": 0.12,
+   "minutes": 77,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 3
   },
   "3": {
    "bps": 3,
@@ -19707,6 +20853,17 @@
    "recoveries": 2,
    "tackles": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 9,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 5,
+   "expected_goals": 0.18,
+   "minutes": 65,
+   "recoveries": 4,
+   "starts": 1,
+   "total_points": 3
   },
   "2": {
    "assists": 1,
@@ -19997,6 +21154,15 @@
    "tackles": 2,
    "total_points": 1
   },
+  "17": {
+   "bps": 2,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 5,
+   "minutes": 12,
+   "recoveries": 2,
+   "tackles": 1,
+   "total_points": 1
+  },
   "4": {
    "bps": 6,
    "defensive_contribution": 3,
@@ -20119,6 +21285,19 @@
    "tackles": 2,
    "total_points": 6
   },
+  "17": {
+   "bps": 16,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 2,
+   "expected_assists": 0.01,
+   "expected_goals": 0.08,
+   "minutes": 65,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 5,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 8,
    "clearances_blocks_interceptions": 2,
@@ -20230,6 +21409,13 @@
    "goals_conceded": 2,
    "minutes": 27,
    "tackles": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 2,
+   "defensive_contribution": 2,
+   "minutes": 23,
+   "recoveries": 2,
    "total_points": 1
   },
   "2": {
@@ -20440,6 +21626,19 @@
    "starts": 1,
    "total_points": 6
   },
+  "17": {
+   "bps": 23,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 8,
+   "expected_assists": 0.01,
+   "expected_goals": 0.25,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 6
+  },
   "3": {
    "bps": 3,
    "minutes": 1,
@@ -20552,6 +21751,17 @@
    "defensive_contribution": 6,
    "minutes": 12,
    "total_points": 1
+  },
+  "17": {
+   "bps": 26,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 7,
+   "expected_assists": 0.01,
+   "minutes": 90,
+   "recoveries": 7,
+   "starts": 1,
+   "total_points": 6
   },
   "3": {
    "bps": 28,
@@ -20702,6 +21912,19 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 7
+  },
+  "17": {
+   "bps": 14,
+   "clearances_blocks_interceptions": 9,
+   "defensive_contribution": 12,
+   "expected_assists": 0.07,
+   "expected_goals": 0.14,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 3
   },
   "2": {
    "bps": 9,
@@ -21067,6 +22290,18 @@
    "tackles": 2,
    "total_points": 6
   },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 5,
+   "expected_assists": 0.09,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 1
+  },
   "2": {
    "bps": 12,
    "clearances_blocks_interceptions": 6,
@@ -21269,6 +22504,19 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 6
+  },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 6,
+   "expected_assists": 0.01,
+   "expected_goals": 0.02,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 1
   },
   "2": {
    "bps": 17,
@@ -21587,6 +22835,15 @@
    "minutes": 45,
    "starts": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 1,
+   "defensive_contribution": 2,
+   "expected_assists": 0.19,
+   "expected_goals": 0.16,
+   "minutes": 28,
+   "recoveries": 2,
+   "yellow_cards": 1
   },
   "2": {
    "bps": 11,
@@ -22085,6 +23342,18 @@
    "total_points": 2,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 16,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 10,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 2
+  },
   "4": {
    "bps": 4,
    "goals_conceded": 1,
@@ -22274,6 +23543,14 @@
    "tackles": 2,
    "total_points": 1
   },
+  "17": {
+   "bps": 7,
+   "defensive_contribution": 4,
+   "minutes": 3,
+   "recoveries": 3,
+   "tackles": 1,
+   "total_points": 1
+  },
   "5": {
    "bps": 5,
    "defensive_contribution": 1,
@@ -22343,6 +23620,13 @@
    "recoveries": 2,
    "total_points": 11
   },
+  "17": {
+   "bps": 4,
+   "defensive_contribution": 1,
+   "minutes": 28,
+   "recoveries": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 2,
    "defensive_contribution": 2,
@@ -22393,6 +23677,16 @@
    "minutes": 10,
    "tackles": 2,
    "total_points": 1
+  },
+  "17": {
+   "bps": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 4,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 61,
+   "recoveries": 3,
+   "starts": 1
   }
  },
  "345": {
@@ -22484,6 +23778,18 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 3
+  },
+  "17": {
+   "bps": 22,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 11,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 2
   },
   "2": {
    "bps": 6,
@@ -22686,6 +23992,18 @@
    "tackles": 1,
    "total_points": 11
   },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.02,
+   "expected_goals": 0.06,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bonus": 2,
    "bps": 31,
@@ -22832,6 +24150,12 @@
   "16": {
    "bps": 3,
    "minutes": 2,
+   "total_points": 1
+  },
+  "17": {
+   "bps": -1,
+   "expected_goals": 0.22,
+   "minutes": 16,
    "total_points": 1
   },
   "2": {
@@ -22988,6 +24312,16 @@
    "starts": 1,
    "total_points": 3,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 9,
+   "clearances_blocks_interceptions": 1,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 3,
+   "saves": 2,
+   "starts": 1,
+   "total_points": 2
   },
   "2": {
    "bps": -5,
@@ -23299,6 +24633,18 @@
    "recoveries": 2,
    "total_points": 1
   },
+  "17": {
+   "bps": 17,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 6,
+   "expected_assists": 0.12,
+   "goals_conceded": 1,
+   "minutes": 70,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 2
+  },
   "2": {
    "bps": 9,
    "clearances_blocks_interceptions": 4,
@@ -23433,6 +24779,19 @@
    "recoveries": 3,
    "starts": 1,
    "tackles": 1,
+   "total_points": 1,
+   "yellow_cards": 1
+  },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 6,
+   "expected_assists": 0.09,
+   "goals_conceded": 1,
+   "minutes": 82,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 3,
    "total_points": 1,
    "yellow_cards": 1
   },
@@ -23572,6 +24931,19 @@
    "minutes": 2,
    "total_points": 1
   },
+  "17": {
+   "bps": 13,
+   "clearances_blocks_interceptions": 10,
+   "defensive_contribution": 11,
+   "expected_assists": 0.08,
+   "expected_goals": 0.05,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
+  },
   "6": {
    "bps": 3,
    "clearances_blocks_interceptions": 1,
@@ -23689,6 +25061,19 @@
    "starts": 1,
    "tackles": 4,
    "total_points": 8
+  },
+  "17": {
+   "bps": 32,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 5,
+   "expected_assists": 0.05,
+   "expected_goals": 0.14,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 6
   },
   "2": {
    "bps": -5,
@@ -23855,6 +25240,17 @@
    "total_points": 3,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 9,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 7,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 13,
    "clearances_blocks_interceptions": 8,
@@ -23966,6 +25362,12 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 6,
+   "expected_assists": 0.06,
+   "minutes": 7,
+   "total_points": 1
   },
   "2": {
    "bps": 4,
@@ -24111,6 +25513,15 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 6
+  },
+  "17": {
+   "bps": 5,
+   "defensive_contribution": 1,
+   "expected_assists": 0.11,
+   "expected_goals": 0.05,
+   "minutes": 19,
+   "recoveries": 1,
+   "total_points": 1
   },
   "2": {
    "assists": 1,
@@ -24456,6 +25867,21 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "assists": 1,
+   "bonus": 3,
+   "bps": 32,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 12,
+   "expected_assists": 0.55,
+   "expected_goals": 0.36,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 10
+  },
   "2": {
    "bps": 24,
    "clearances_blocks_interceptions": 3,
@@ -24611,6 +26037,17 @@
    "expected_assists": 0.01,
    "minutes": 2,
    "total_points": 1
+  },
+  "17": {
+   "bps": 28,
+   "defensive_contribution": 3,
+   "expected_assists": 0.95,
+   "expected_goals": 0.13,
+   "goals_conceded": 1,
+   "minutes": 81,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 5,
@@ -24813,6 +26250,12 @@
   }
  },
  "370": {
+  "17": {
+   "bps": 6,
+   "expected_assists": 0.03,
+   "minutes": 8,
+   "total_points": 1
+  },
   "6": {
    "bps": 3,
    "minutes": 2,
@@ -24985,6 +26428,20 @@
    "starts": 1,
    "tackles": 3,
    "total_points": 4
+  },
+  "17": {
+   "bonus": 2,
+   "bps": 30,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 9,
+   "expected_assists": 0.06,
+   "expected_goals": 0.57,
+   "goals_conceded": 1,
+   "goals_scored": 1,
+   "minutes": 90,
+   "recoveries": 7,
+   "starts": 1,
+   "total_points": 9
   },
   "2": {
    "bps": 10,
@@ -25170,6 +26627,19 @@
    "tackles": 1,
    "total_points": 4
   },
+  "17": {
+   "bps": 15,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 12,
+   "expected_assists": 0.04,
+   "expected_goals": 0.05,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 8,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
+  },
   "2": {
    "bps": 3,
    "clearances_blocks_interceptions": 1,
@@ -25311,6 +26781,19 @@
    "expected_assists": 0.03,
    "minutes": 13,
    "total_points": 1
+  },
+  "17": {
+   "bps": 10,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 8,
+   "expected_assists": 0.05,
+   "expected_goals": 0.07,
+   "goals_conceded": 1,
+   "minutes": 87,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 24,
@@ -25501,6 +26984,19 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 8,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 7,
+   "expected_assists": 0.14,
+   "expected_goals": 1.63,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
+  },
   "2": {
    "bonus": 2,
    "bps": 30,
@@ -25640,6 +27136,13 @@
    "minutes": 10,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "defensive_contribution": 1,
+   "minutes": 2,
+   "recoveries": 1,
+   "total_points": 1
+  },
   "3": {
    "bps": 3,
    "minutes": 1,
@@ -25764,6 +27267,16 @@
    "minutes": 90,
    "recoveries": 9,
    "saves": 3,
+   "starts": 1,
+   "total_points": 3
+  },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 1,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 6,
+   "saves": 4,
    "starts": 1,
    "total_points": 3
   },
@@ -25924,6 +27437,16 @@
    "starts": 1,
    "total_points": 6
   },
+  "17": {
+   "bps": 13,
+   "clearances_blocks_interceptions": 2,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 7,
+   "saves": 5,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 20,
    "goals_conceded": 1,
@@ -26076,6 +27599,13 @@
    "goals_conceded": 1,
    "minutes": 12,
    "tackles": 1,
+   "total_points": 1
+  },
+  "17": {
+   "expected_assists": 0.07,
+   "expected_goals": 0.76,
+   "minutes": 26,
+   "recoveries": 1,
    "total_points": 1
   },
   "2": {
@@ -26235,6 +27765,18 @@
    "recoveries": 4,
    "starts": 1,
    "tackles": 1,
+   "total_points": 2
+  },
+  "17": {
+   "bps": 11,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 5,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 2,
    "total_points": 2
   },
   "2": {
@@ -26510,6 +28052,17 @@
    "total_points": 5,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 2,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 19,
    "clearances_blocks_interceptions": 5,
@@ -26693,6 +28246,19 @@
    "minutes": 90,
    "recoveries": 3,
    "starts": 1,
+   "total_points": 5
+  },
+  "17": {
+   "assists": 1,
+   "bps": 20,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 5,
+   "expected_assists": 0.24,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
    "total_points": 5
   },
   "2": {
@@ -26879,6 +28445,18 @@
    "tackles": 2,
    "total_points": 2
   },
+  "17": {
+   "bps": 13,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 8,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 2
+  },
   "2": {
    "bps": 17,
    "clearances_blocks_interceptions": 3,
@@ -27024,6 +28602,18 @@
    "goals_conceded": 1,
    "minutes": 12,
    "total_points": 1
+  },
+  "17": {
+   "bps": 8,
+   "defensive_contribution": 3,
+   "expected_assists": 0.02,
+   "expected_goals": 0.28,
+   "goals_conceded": 1,
+   "minutes": 62,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "2": {
    "assists": 1,
@@ -27286,6 +28876,16 @@
    "starts": 1,
    "total_points": 3
   },
+  "17": {
+   "bps": 4,
+   "defensive_contribution": 4,
+   "expected_assists": 0.03,
+   "expected_goals": 0.31,
+   "minutes": 9,
+   "recoveries": 3,
+   "tackles": 1,
+   "yellow_cards": 1
+  },
   "2": {
    "bonus": 3,
    "bps": 60,
@@ -27467,6 +29067,17 @@
    "tackles": 2,
    "total_points": 3,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 8,
+   "defensive_contribution": 8,
+   "expected_assists": 0.02,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 23,
@@ -27676,6 +29287,20 @@
    "tackles": 1,
    "total_points": 2
   },
+  "17": {
+   "assists": 1,
+   "bps": 29,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 8,
+   "expected_assists": 0.2,
+   "expected_goals": 0.06,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 5
+  },
   "2": {
    "assists": 1,
    "bps": 28,
@@ -27873,6 +29498,19 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 3
+  },
+  "17": {
+   "bonus": 1,
+   "bps": 37,
+   "defensive_contribution": 8,
+   "expected_assists": 0.11,
+   "expected_goals": 0.04,
+   "goals_conceded": 1,
+   "goals_scored": 1,
+   "minutes": 80,
+   "recoveries": 8,
+   "starts": 1,
+   "total_points": 8
   },
   "5": {
    "bps": 7,
@@ -28197,6 +29835,18 @@
    "total_points": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 19,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 12,
+   "expected_assists": 0.02,
+   "goals_conceded": 2,
+   "minutes": 72,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 4
+  },
   "2": {
    "bps": 9,
    "clean_sheets": 1,
@@ -28408,6 +30058,18 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 16,
+   "clean_sheets": 1,
+   "defensive_contribution": 2,
+   "expected_assists": 0.36,
+   "expected_goals": 0.03,
+   "minutes": 65,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
+  },
   "2": {
    "bps": 9,
    "defensive_contribution": 5,
@@ -28601,6 +30263,20 @@
    "starts": 1,
    "total_points": 13
   },
+  "17": {
+   "assists": 1,
+   "bonus": 3,
+   "bps": 48,
+   "defensive_contribution": 2,
+   "expected_assists": 0.19,
+   "expected_goals": 0.75,
+   "goals_conceded": 1,
+   "goals_scored": 1,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 12
+  },
   "2": {
    "bonus": 3,
    "bps": 60,
@@ -28781,6 +30457,15 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 26,
+   "clean_sheets": 1,
+   "minutes": 90,
+   "recoveries": 7,
+   "saves": 3,
+   "starts": 1,
+   "total_points": 7
+  },
   "2": {
    "bps": 11,
    "clearances_blocks_interceptions": 1,
@@ -28949,6 +30634,18 @@
    "minutes": 45,
    "tackles": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 24,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 14,
+   "expected_assists": 0.06,
+   "minutes": 68,
+   "recoveries": 7,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 5
   },
   "2": {
    "bps": 4,
@@ -29124,6 +30821,16 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 3
+  },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 3,
+   "expected_assists": 0.02,
+   "expected_goals": 0.05,
+   "minutes": 21,
+   "recoveries": 3,
+   "total_points": 1
   },
   "2": {
    "bps": 12,
@@ -29307,6 +31014,20 @@
    "recoveries": 6,
    "starts": 1,
    "total_points": 4
+  },
+  "17": {
+   "bps": 21,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 7,
+   "expected_assists": 0.02,
+   "expected_goals": 0.11,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 5,
+   "yellow_cards": 1
   },
   "2": {
    "assists": 1,
@@ -29576,6 +31297,11 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "minutes": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 3,
    "clearances_blocks_interceptions": 1,
@@ -29762,6 +31488,14 @@
    "starts": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 4,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 2,
+   "minutes": 12,
+   "recoveries": 2,
+   "total_points": 1
+  },
   "6": {
    "bps": 4,
    "defensive_contribution": 1,
@@ -29842,6 +31576,20 @@
    "starts": 1,
    "tackles": 2,
    "yellow_cards": 1
+  },
+  "17": {
+   "bonus": 2,
+   "bps": 34,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 6,
+   "expected_assists": 0.02,
+   "expected_goals": 0.03,
+   "minutes": 77,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 8
   },
   "2": {
    "bps": -1,
@@ -29936,6 +31684,18 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 24,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 5,
+   "expected_assists": 0.01,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 6
   },
   "2": {
    "bps": 12,
@@ -30099,6 +31859,22 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 15
+  },
+  "17": {
+   "assists": 1,
+   "bonus": 1,
+   "bps": 31,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 10,
+   "expected_assists": 0.27,
+   "expected_goals": 0.17,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 6,
+   "yellow_cards": 1
   },
   "2": {
    "assists": 1,
@@ -30284,6 +32060,17 @@
    "recoveries": 1,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 19,
+   "clean_sheets": 1,
+   "defensive_contribution": 6,
+   "expected_assists": 0.09,
+   "minutes": 78,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
   },
   "2": {
    "assists": 1,
@@ -30601,6 +32388,19 @@
    "total_points": 4,
    "yellow_cards": 1
   },
+  "17": {
+   "bonus": 3,
+   "bps": 36,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "expected_assists": 0.03,
+   "expected_goals": 0.05,
+   "goals_scored": 1,
+   "minutes": 87,
+   "starts": 1,
+   "total_points": 11
+  },
   "2": {
    "bps": 17,
    "defensive_contribution": 6,
@@ -30753,6 +32553,21 @@
    "tackles": 2,
    "total_points": 1
   },
+  "17": {
+   "bonus": 1,
+   "bps": 31,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 4,
+   "expected_assists": 0.03,
+   "expected_goals": 0.07,
+   "goals_scored": 1,
+   "minutes": 87,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 9
+  },
   "2": {
    "bps": 26,
    "clearances_blocks_interceptions": 4,
@@ -30896,6 +32711,19 @@
    "starts": 1,
    "tackles": 2,
    "yellow_cards": 1
+  },
+  "17": {
+   "assists": 1,
+   "bps": 16,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 5,
+   "expected_assists": 0.02,
+   "expected_goals": 0.14,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "total_points": 6
   },
   "5": {
    "bps": 3,
@@ -31122,6 +32950,18 @@
    "tackles": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 22,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 13,
+   "expected_assists": 0.03,
+   "minutes": 90,
+   "recoveries": 7,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 5
+  },
   "2": {
    "bps": 25,
    "clearances_blocks_interceptions": 2,
@@ -31232,6 +33072,14 @@
    "bps": 4,
    "expected_assists": 0.01,
    "minutes": 12,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "defensive_contribution": 1,
+   "expected_assists": 0.02,
+   "minutes": 2,
+   "recoveries": 1,
    "total_points": 1
   },
   "8": {
@@ -31346,6 +33194,11 @@
   "16": {
    "bps": 2,
    "minutes": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "minutes": 2,
    "total_points": 1
   },
   "4": {
@@ -31483,6 +33336,17 @@
    "tackles": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 4,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 71,
+   "recoveries": 5,
+   "starts": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 25,
    "clean_sheets": 1,
@@ -31566,6 +33430,14 @@
    "defensive_contribution": 2,
    "minutes": 5,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "minutes": 18,
+   "recoveries": 3,
+   "total_points": 1
   },
   "5": {
    "bps": 1,
@@ -31802,6 +33674,18 @@
    "tackles": 1,
    "total_points": 3
   },
+  "17": {
+   "bps": 9,
+   "clearances_blocks_interceptions": 11,
+   "defensive_contribution": 12,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
+  },
   "6": {
    "bps": 3,
    "minutes": 1,
@@ -31943,6 +33827,18 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 7
+  },
+  "17": {
+   "bps": 14,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 8,
+   "expected_assists": 0.07,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 6,
+   "total_points": 1
   },
   "2": {
    "bonus": 3,
@@ -32151,6 +34047,19 @@
    "tackles": 2,
    "total_points": 2,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 13,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 5,
+   "expected_assists": 0.07,
+   "expected_goals": 0.17,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
   },
   "2": {
    "bps": 2,
@@ -32589,6 +34498,18 @@
    "tackles": 2,
    "total_points": 18
   },
+  "17": {
+   "bps": 21,
+   "defensive_contribution": 6,
+   "expected_assists": 0.68,
+   "expected_goals": 0.04,
+   "goals_conceded": 2,
+   "minutes": 84,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 9,
    "clean_sheets": 1,
@@ -32771,6 +34692,14 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 4,
+   "defensive_contribution": 1,
+   "expected_assists": 0.01,
+   "minutes": 17,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 32,
    "clean_sheets": 1,
@@ -32894,6 +34823,20 @@
    "recoveries": 3,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 16,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 10,
+   "expected_assists": 0.01,
+   "expected_goals": 0.12,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2,
+   "yellow_cards": 1
   },
   "2": {
    "bps": 16,
@@ -33090,6 +35033,18 @@
    "total_points": 6,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 15,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 6,
+   "expected_assists": 0.03,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 2
+  },
   "2": {
    "bps": 3,
    "defensive_contribution": 1,
@@ -33218,6 +35173,19 @@
    "tackles": 1,
    "total_points": 5
   },
+  "17": {
+   "bonus": 2,
+   "bps": 39,
+   "defensive_contribution": 2,
+   "expected_assists": 0.39,
+   "expected_goals": 0.06,
+   "goals_conceded": 2,
+   "goals_scored": 1,
+   "minutes": 72,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 9
+  },
   "2": {
    "bps": 3,
    "defensive_contribution": 3,
@@ -33328,6 +35296,18 @@
    "tackles": 3,
    "total_points": 5,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 4,
+   "defensive_contribution": 5,
+   "expected_assists": 0.01,
+   "expected_goals": 0.26,
+   "goals_conceded": 2,
+   "minutes": 72,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "6": {
    "bps": -1,
@@ -33480,6 +35460,18 @@
    "tackles": 2,
    "total_points": 4
   },
+  "17": {
+   "bps": 13,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 15,
+   "expected_assists": 0.02,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 8,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
+  },
   "2": {
    "bps": 16,
    "clean_sheets": 1,
@@ -33599,6 +35591,19 @@
    "recoveries": 2,
    "tackles": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 10,
+   "clean_sheets": 1,
+   "defensive_contribution": 6,
+   "expected_assists": 0.06,
+   "expected_goals": 0.03,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2,
+   "yellow_cards": 1
   },
   "2": {
    "bps": 23,
@@ -33758,6 +35763,16 @@
    "expected_goals": 0.2,
    "minutes": 31,
    "recoveries": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 4,
+   "defensive_contribution": 2,
+   "expected_assists": 0.01,
+   "expected_goals": 0.07,
+   "minutes": 17,
+   "recoveries": 1,
+   "tackles": 1,
    "total_points": 1
   },
   "2": {
@@ -34242,6 +36257,13 @@
    "minutes": 14,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "minutes": 5,
+   "total_points": 1
+  },
   "6": {
    "bps": 2,
    "expected_goals": 0.12,
@@ -34362,6 +36384,16 @@
    "saves": 2,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 5,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 5,
+   "saves": 2,
+   "starts": 1,
+   "total_points": 1
   },
   "2": {
    "bps": 6,
@@ -34532,6 +36564,16 @@
    "expected_assists": 0.01,
    "minutes": 6,
    "total_points": 1
+  },
+  "17": {
+   "bps": 2,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.04,
+   "goals_conceded": 2,
+   "minutes": 45,
+   "recoveries": 2,
+   "tackles": 2
   },
   "2": {
    "assists": 1,
@@ -34723,6 +36765,19 @@
    "tackles": 2,
    "total_points": 3
   },
+  "17": {
+   "bps": 14,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 10,
+   "expected_assists": 0.05,
+   "minutes": 90,
+   "recoveries": 7,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 13,
    "clearances_blocks_interceptions": 3,
@@ -34879,6 +36934,14 @@
    "starts": 1,
    "total_points": 5
   },
+  "17": {
+   "bps": 4,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "minutes": 24,
+   "recoveries": 3,
+   "total_points": 1
+  },
   "2": {
    "bps": 3,
    "clearances_blocks_interceptions": 10,
@@ -35015,6 +37078,19 @@
    "starts": 1,
    "tackles": 1,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 7,
+   "expected_assists": 0.02,
+   "expected_goals": 0.03,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 12,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1
   },
   "2": {
    "bps": 2,
@@ -35298,6 +37374,18 @@
    "tackles": 2,
    "total_points": 2
   },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 8,
+   "defensive_contribution": 9,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 65,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 6,
    "clearances_blocks_interceptions": 6,
@@ -35414,6 +37502,19 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 8,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 9,
+   "expected_assists": 0.01,
+   "expected_goals": 0.04,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 1
   },
   "2": {
    "bps": 5,
@@ -35533,6 +37634,19 @@
    "minutes": 90,
    "recoveries": 4,
    "starts": 1,
+   "total_points": 2
+  },
+  "17": {
+   "bps": 12,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 5,
+   "expected_assists": 0.21,
+   "expected_goals": 0.75,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
    "total_points": 2
   },
   "2": {
@@ -35728,6 +37842,18 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 5
+  },
+  "17": {
+   "bps": 20,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 12,
+   "expected_assists": 0.19,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 4
   },
   "2": {
    "bps": 25,
@@ -35962,6 +38088,19 @@
    "starts": 1,
    "total_points": 7
   },
+  "17": {
+   "bps": 17,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 5,
+   "expected_assists": 0.2,
+   "expected_goals": 0.03,
+   "goals_conceded": 2,
+   "minutes": 65,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
+  },
   "2": {
    "bonus": 2,
    "bps": 30,
@@ -36102,6 +38241,15 @@
    "starts": 1,
    "tackles": 6,
    "total_points": 4
+  },
+  "17": {
+   "bps": 7,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 4,
+   "expected_assists": 0.09,
+   "minutes": 24,
+   "recoveries": 3,
+   "total_points": 1
   },
   "2": {
    "bps": 16,
@@ -36300,6 +38448,19 @@
    "starts": 1,
    "tackles": 6,
    "total_points": 9
+  },
+  "17": {
+   "bps": 14,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 11,
+   "expected_assists": 0.02,
+   "expected_goals": 0.04,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 4,
+   "total_points": 2
   },
   "4": {
    "bps": 2,
@@ -36594,6 +38755,11 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 4,
+   "minutes": 25,
+   "total_points": 1
+  },
   "2": {
    "bps": 4,
    "clearances_blocks_interceptions": 3,
@@ -36849,6 +39015,17 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bonus": 3,
+   "bps": 36,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "minutes": 90,
+   "recoveries": 11,
+   "saves": 3,
+   "starts": 1,
+   "total_points": 10
+  },
   "2": {
    "bps": 4,
    "goals_conceded": 2,
@@ -37059,6 +39236,20 @@
    "tackles": 3,
    "total_points": 1
   },
+  "17": {
+   "bps": 28,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 9,
+   "expected_assists": 0.26,
+   "expected_goals": 0.12,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 5,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 1,
    "clearances_blocks_interceptions": 3,
@@ -37183,6 +39374,16 @@
    "minutes": 15,
    "total_points": 1
   },
+  "17": {
+   "bps": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 34,
+   "recoveries": 3,
+   "total_points": 1
+  },
   "4": {
    "bps": 3,
    "clearances_blocks_interceptions": 2,
@@ -37284,6 +39485,17 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 9
+  },
+  "17": {
+   "bps": 28,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 9,
+   "expected_assists": 0.03,
+   "minutes": 90,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 6
   },
   "3": {
    "bps": 9,
@@ -37593,6 +39805,17 @@
    "tackles": 1,
    "total_points": 3
   },
+  "17": {
+   "bps": 23,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 5,
+   "defensive_contribution": 6,
+   "expected_assists": 0.01,
+   "minutes": 90,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 6
+  },
   "2": {
    "bps": 5,
    "clearances_blocks_interceptions": 7,
@@ -37787,6 +40010,19 @@
    "tackles": 3,
    "total_points": 6
   },
+  "17": {
+   "bps": 28,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 13,
+   "defensive_contribution": 14,
+   "expected_assists": 0.01,
+   "expected_goals": 0.1,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 8
+  },
   "2": {
    "bps": -2,
    "clearances_blocks_interceptions": 7,
@@ -37945,6 +40181,18 @@
    "tackles": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 26,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 10,
+   "expected_assists": 0.01,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 6,
+   "total_points": 8
+  },
   "2": {
    "bps": 2,
    "defensive_contribution": 1,
@@ -38026,6 +40274,11 @@
    "goals_conceded": 2,
    "minutes": 19,
    "recoveries": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "minutes": 1,
    "total_points": 1
   },
   "2": {
@@ -38155,6 +40408,18 @@
    "tackles": 1,
    "total_points": 4,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 14,
+   "clean_sheets": 1,
+   "defensive_contribution": 6,
+   "expected_assists": 0.06,
+   "expected_goals": 0.07,
+   "minutes": 80,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 3
   },
   "2": {
    "bps": 4,
@@ -38292,6 +40557,14 @@
    "starts": 1,
    "total_points": 1,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 6,
+   "defensive_contribution": 3,
+   "expected_goals": 0.07,
+   "minutes": 16,
+   "recoveries": 3,
+   "total_points": 1
   },
   "2": {
    "bps": 10,
@@ -38433,6 +40706,21 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 9
+  },
+  "17": {
+   "bonus": 2,
+   "bps": 35,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 7,
+   "expected_assists": 0.03,
+   "expected_goals": 0.7,
+   "goals_scored": 1,
+   "minutes": 73,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 10
   },
   "4": {
    "bps": 3,
@@ -38664,6 +40952,13 @@
    "minutes": 45,
    "recoveries": 2,
    "starts": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 2,
+   "defensive_contribution": 1,
+   "minutes": 1,
    "tackles": 1,
    "total_points": 1
   },
@@ -38943,6 +41238,14 @@
    "recoveries": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 2,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 2,
+   "minutes": 16,
+   "recoveries": 1,
+   "total_points": 1
+  },
   "4": {
    "bps": 8,
    "clearances_blocks_interceptions": 1,
@@ -39017,6 +41320,14 @@
    "bps": 4,
    "expected_assists": 0.03,
    "minutes": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 2,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 2,
+   "minutes": 9,
+   "recoveries": 1,
    "total_points": 1
   },
   "7": {
@@ -39116,6 +41427,11 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 3,
+   "minutes": 1,
+   "total_points": 1
   },
   "2": {
    "bps": 9,
@@ -39294,6 +41610,18 @@
    "total_points": 3,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 18,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 13,
+   "expected_assists": 0.04,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 5
+  },
   "2": {
    "bps": 18,
    "defensive_contribution": 8,
@@ -39454,6 +41782,18 @@
    "recoveries": 2,
    "starts": 1,
    "tackles": 1,
+   "total_points": 2
+  },
+  "17": {
+   "bps": 11,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "expected_assists": 0.07,
+   "expected_goals": 0.23,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
    "total_points": 2
   },
   "2": {
@@ -39640,6 +41980,16 @@
    "starts": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 27,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "minutes": 90,
+   "recoveries": 11,
+   "saves": 2,
+   "starts": 1,
+   "total_points": 6
+  },
   "2": {
    "bps": 22,
    "clean_sheets": 1,
@@ -39817,6 +42167,21 @@
    "tackles": 3,
    "total_points": 11
   },
+  "17": {
+   "assists": 1,
+   "bonus": 2,
+   "bps": 35,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 8,
+   "expected_assists": 0.3,
+   "expected_goals": 0.29,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 8
+  },
   "4": {
    "bps": 3,
    "defensive_contribution": 2,
@@ -39909,6 +42274,11 @@
    "starts": 1,
    "tackles": 2,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 3,
+   "minutes": 8,
+   "total_points": 1
   },
   "2": {
    "bps": 27,
@@ -40051,6 +42421,18 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 7
+  },
+  "17": {
+   "bps": 21,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 8,
+   "defensive_contribution": 8,
+   "expected_assists": 0.01,
+   "expected_goals": 0.24,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "total_points": 6
   },
   "2": {
    "bonus": 1,
@@ -40248,6 +42630,20 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 8
+  },
+  "17": {
+   "bps": 15,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 6,
+   "expected_assists": 0.01,
+   "expected_goals": 0.04,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 5,
+   "yellow_cards": 1
   },
   "2": {
    "bps": 24,
@@ -40463,6 +42859,19 @@
    "tackles": 2,
    "total_points": 1
   },
+  "17": {
+   "bps": 28,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 5,
+   "expected_assists": 0.24,
+   "expected_goals": 0.03,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 6
+  },
   "2": {
    "bps": 26,
    "clean_sheets": 1,
@@ -40643,6 +43052,20 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 1
+  },
+  "17": {
+   "assists": 1,
+   "bonus": 1,
+   "bps": 33,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 7,
+   "expected_assists": 0.03,
+   "expected_goals": 0.02,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 10
   },
   "7": {
    "bps": 7,
@@ -41133,6 +43556,18 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 8,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 7,
+   "expected_assists": 0.01,
+   "minutes": 81,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
+  },
   "2": {
    "assists": 1,
    "bps": 15,
@@ -41356,6 +43791,21 @@
    "expected_goals": 0.05,
    "minutes": 27,
    "total_points": 1
+  },
+  "17": {
+   "bonus": 2,
+   "bps": 36,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 10,
+   "expected_assists": 0.2,
+   "expected_goals": 0.04,
+   "goals_scored": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 10
   },
   "2": {
    "bps": 21,
@@ -41758,6 +44208,22 @@
    "total_points": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bonus": 3,
+   "bps": 37,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 13,
+   "expected_assists": 0.06,
+   "expected_goals": 0.17,
+   "goals_scored": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 12,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 13,
    "clean_sheets": 1,
@@ -42017,6 +44483,11 @@
    "starts": 1,
    "total_points": 6
   },
+  "17": {
+   "bps": 3,
+   "minutes": 19,
+   "total_points": 1
+  },
   "2": {
    "bonus": 3,
    "bps": 29,
@@ -42151,6 +44622,19 @@
    "starts": 1,
    "total_points": 6,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 14,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 7,
+   "expected_assists": 0.05,
+   "expected_goals": 0.06,
+   "minutes": 69,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
   },
   "2": {
    "bps": 1,
@@ -42319,6 +44803,18 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 10
+  },
+  "17": {
+   "bps": 9,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 5,
+   "expected_assists": 0.02,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 11,
@@ -42514,6 +45010,17 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 9,
+   "expected_assists": 0.13,
+   "expected_goals": 0.11,
+   "minutes": 31,
+   "recoveries": 5,
+   "tackles": 2,
+   "total_points": 1
   },
   "2": {
    "bps": 16,
@@ -42782,6 +45289,11 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 2,
+   "minutes": 24,
+   "total_points": 1
+  },
   "2": {
    "bps": 10,
    "clearances_blocks_interceptions": 3,
@@ -43038,6 +45550,16 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 8,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 4,
+   "saves": 3,
+   "starts": 1,
+   "total_points": 2
+  },
   "2": {
    "bps": 32,
    "clean_sheets": 1,
@@ -43212,6 +45734,18 @@
    "tackles": 4,
    "total_points": 4
   },
+  "17": {
+   "bps": 17,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 11,
+   "expected_assists": 0.41,
+   "goals_conceded": 2,
+   "minutes": 65,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 6,
+   "total_points": 2
+  },
   "2": {
    "bps": 15,
    "clearances_blocks_interceptions": 3,
@@ -43339,6 +45873,11 @@
    "recoveries": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 3,
+   "minutes": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 1,
    "clearances_blocks_interceptions": 1,
@@ -43447,6 +45986,13 @@
    "recoveries": 1,
    "tackles": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": -1,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 28,
+   "yellow_cards": 1
   },
   "2": {
    "bps": 2,
@@ -43619,6 +46165,16 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 13,
+   "clearances_blocks_interceptions": 1,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 8,
+   "saves": 3,
+   "starts": 1,
+   "total_points": 3
+  },
   "2": {
    "bps": 20,
    "clearances_blocks_interceptions": 3,
@@ -43759,6 +46315,16 @@
    "recoveries": 2,
    "starts": 1,
    "tackles": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 7,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.18,
+   "goals_conceded": 3,
+   "minutes": 45,
+   "recoveries": 2,
    "total_points": 1
   },
   "2": {
@@ -43902,6 +46468,16 @@
    "saves": 2,
    "starts": 1,
    "yellow_cards": 1
+  },
+  "17": {
+   "bps": 22,
+   "clearances_blocks_interceptions": 2,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 10,
+   "saves": 6,
+   "starts": 1,
+   "total_points": 4
   },
   "2": {
    "bonus": 3,
@@ -44061,6 +46637,17 @@
    "tackles": 1,
    "total_points": 4
   },
+  "17": {
+   "bps": 10,
+   "clean_sheets": 1,
+   "defensive_contribution": 5,
+   "expected_goals": 0.23,
+   "minutes": 66,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
+  },
   "4": {
    "bps": 8,
    "clearances_blocks_interceptions": 1,
@@ -44176,6 +46763,14 @@
    "minutes": 45,
    "recoveries": 1,
    "starts": 1,
+   "tackles": 1,
+   "yellow_cards": 1
+  },
+  "17": {
+   "bps": 2,
+   "defensive_contribution": 2,
+   "minutes": 16,
+   "recoveries": 1,
    "tackles": 1,
    "yellow_cards": 1
   },
@@ -44324,6 +46919,13 @@
    "defensive_contribution": 1,
    "minutes": 12,
    "recoveries": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 1,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 2,
+   "minutes": 18,
    "total_points": 1
   },
   "3": {
@@ -44907,6 +47509,18 @@
    "total_points": 3,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 1,
+   "clearances_blocks_interceptions": 10,
+   "defensive_contribution": 10,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "total_points": 2,
+   "yellow_cards": 1
+  },
   "3": {
    "bps": 3,
    "minutes": 1,
@@ -44994,6 +47608,13 @@
    "goals_scored": 1,
    "minutes": 30,
    "total_points": 5
+  },
+  "17": {
+   "bps": 4,
+   "expected_assists": 0.21,
+   "expected_goals": 0.08,
+   "minutes": 13,
+   "total_points": 1
   },
   "8": {
    "bps": 2,
@@ -45090,6 +47711,18 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 1
+  },
+  "17": {
+   "bps": 14,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 7,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 11,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 1,
@@ -45229,6 +47862,20 @@
    "recoveries": 9,
    "starts": 1,
    "total_points": 7
+  },
+  "17": {
+   "bps": 15,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 13,
+   "expected_assists": 0.25,
+   "expected_goals": 0.01,
+   "goals_conceded": 3,
+   "minutes": 90,
+   "recoveries": 10,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 3,
+   "yellow_cards": 1
   },
   "2": {
    "bps": 2,
@@ -45466,6 +48113,17 @@
    "tackles": 3,
    "total_points": 3
   },
+  "17": {
+   "bps": 2,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 4,
+   "goals_conceded": 1,
+   "minutes": 53,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 9,
    "clearances_blocks_interceptions": 7,
@@ -45597,6 +48255,17 @@
    "goals_conceded": 1,
    "minutes": 10,
    "total_points": 1
+  },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 12,
+   "defensive_contribution": 13,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
   },
   "2": {
    "bps": 9,
@@ -45785,6 +48454,20 @@
    "tackles": 2,
    "total_points": 2
   },
+  "17": {
+   "bps": 16,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 13,
+   "expected_assists": 0.03,
+   "expected_goals": 0.17,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 8,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 3,
+   "yellow_cards": 1
+  },
   "2": {
    "bps": 6,
    "clearances_blocks_interceptions": 1,
@@ -45918,6 +48601,16 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 8,
+   "defensive_contribution": 3,
+   "expected_assists": 0.02,
+   "expected_goals": 0.14,
+   "minutes": 23,
+   "recoveries": 2,
+   "tackles": 1,
+   "total_points": 1
   },
   "2": {
    "assists": 1,
@@ -46114,6 +48807,19 @@
    "starts": 1,
    "tackles": 3
   },
+  "17": {
+   "bonus": 3,
+   "bps": 30,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 9,
+   "defensive_contribution": 14,
+   "expected_assists": 0.02,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 11
+  },
   "2": {
    "bps": -1,
    "goals_conceded": 1,
@@ -46226,6 +48932,14 @@
    "minutes": 8,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 2,
+   "minutes": 3,
+   "recoveries": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 3,
    "defensive_contribution": 1,
@@ -46306,6 +49020,16 @@
    "tackles": 2,
    "total_points": -2
   },
+  "17": {
+   "bps": 7,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.04,
+   "minutes": 17,
+   "recoveries": 2,
+   "tackles": 2,
+   "total_points": 1
+  },
   "2": {
    "assists": 1,
    "bonus": 2,
@@ -46385,6 +49109,11 @@
    "defensive_contribution": 2,
    "minutes": 8,
    "tackles": 2,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "minutes": 1,
    "total_points": 1
   },
   "3": {
@@ -46486,6 +49215,16 @@
    "starts": 1,
    "total_points": 7,
    "yellow_cards": 1
+  },
+  "17": {
+   "bonus": 1,
+   "bps": 33,
+   "clean_sheets": 1,
+   "minutes": 90,
+   "recoveries": 14,
+   "saves": 4,
+   "starts": 1,
+   "total_points": 8
   },
   "2": {
    "bps": 8,
@@ -46615,6 +49354,16 @@
   "16": {
    "bps": 3,
    "minutes": 26,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 2,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 2,
+   "goals_conceded": 2,
+   "minutes": 56,
+   "recoveries": 1,
+   "starts": 1,
    "total_points": 1
   },
   "4": {
@@ -46756,6 +49505,17 @@
    "total_points": 5,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 9,
+   "clearances_blocks_interceptions": 10,
+   "defensive_contribution": 13,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 3
+  },
   "2": {
    "bps": 9,
    "clearances_blocks_interceptions": 5,
@@ -46859,6 +49619,18 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 2
+  },
+  "17": {
+   "bps": 15,
+   "clearances_blocks_interceptions": 9,
+   "defensive_contribution": 10,
+   "expected_assists": 0.01,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
   }
  },
  "60": {
@@ -46961,6 +49733,18 @@
    "recoveries": 3,
    "starts": 1,
    "total_points": 5
+  },
+  "17": {
+   "bps": 15,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 10,
+   "expected_assists": 0.02,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 4
   },
   "2": {
    "bps": 19,
@@ -47178,6 +49962,18 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 7,
+   "clean_sheets": 1,
+   "defensive_contribution": 5,
+   "expected_assists": 0.01,
+   "expected_goals": 0.03,
+   "minutes": 73,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
   },
   "9": {
    "bps": 8,
@@ -47400,6 +50196,19 @@
    "tackles": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 7,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 3,
+   "expected_assists": 0.43,
+   "expected_goals": 0.04,
+   "goals_conceded": 1,
+   "minutes": 80,
+   "recoveries": 5,
+   "starts": 1,
+   "total_points": 1,
+   "yellow_cards": 1
+  },
   "2": {
    "bonus": 2,
    "bps": 27,
@@ -47527,6 +50336,12 @@
    "tackles": 2,
    "total_points": 1
   },
+  "17": {
+   "bps": 1,
+   "minutes": 24,
+   "recoveries": 2,
+   "total_points": 1
+  },
   "2": {
    "bps": 4,
    "defensive_contribution": 2,
@@ -47642,6 +50457,15 @@
    "defensive_contribution": 3,
    "minutes": 9,
    "recoveries": 2,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "minutes": 27,
+   "recoveries": 2,
+   "tackles": 2,
    "total_points": 1
   },
   "6": {
@@ -47760,6 +50584,18 @@
    "total_points": 3,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 11,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 10,
+   "expected_assists": 0.06,
+   "expected_goals": 0.02,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 3
+  },
   "7": {
    "bps": 4,
    "defensive_contribution": 1,
@@ -47838,6 +50674,19 @@
    "recoveries": 3,
    "tackles": 2,
    "total_points": 1
+  },
+  "17": {
+   "bps": 14,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 9,
+   "expected_assists": 0.02,
+   "expected_goals": 0.03,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 2
   },
   "2": {
    "bps": 3,
@@ -48028,6 +50877,13 @@
    "minutes": 16,
    "recoveries": 2,
    "tackles": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "defensive_contribution": 1,
+   "minutes": 18,
+   "recoveries": 1,
    "total_points": 1
   },
   "2": {
@@ -48330,6 +51186,13 @@
    "tackles": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 3,
+   "minutes": 18,
+   "total_points": 1
+  },
   "4": {
    "bps": 4,
    "clearances_blocks_interceptions": 1,
@@ -48422,6 +51285,17 @@
    "goals_conceded": 2,
    "minutes": 8,
    "total_points": 1
+  },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.01,
+   "goals_conceded": 3,
+   "minutes": 61,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 2
   }
  },
  "628": {
@@ -48706,6 +51580,18 @@
    "recoveries": 1,
    "starts": 1,
    "total_points": 6
+  },
+  "17": {
+   "bps": 27,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 4,
+   "expected_goals": 0.09,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 6
   }
  },
  "631": {
@@ -48771,6 +51657,15 @@
    "minutes": 17,
    "recoveries": 2,
    "tackles": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 9,
+   "defensive_contribution": 2,
+   "expected_assists": 0.03,
+   "expected_goals": 0.15,
+   "minutes": 24,
+   "tackles": 2,
    "total_points": 1
   },
   "4": {
@@ -48906,6 +51801,19 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 6
+  },
+  "17": {
+   "bps": 8,
+   "clean_sheets": 1,
+   "defensive_contribution": 5,
+   "expected_assists": 0.03,
+   "expected_goals": 0.3,
+   "minutes": 80,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2,
+   "yellow_cards": 1
   },
   "4": {
    "assists": 1,
@@ -49268,6 +52176,20 @@
    "total_points": 13,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 8,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 8,
+   "expected_assists": 0.27,
+   "expected_goals": 0.05,
+   "goals_conceded": 1,
+   "minutes": 86,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1,
+   "yellow_cards": 1
+  },
   "3": {
    "bps": 2,
    "defensive_contribution": 1,
@@ -49403,6 +52325,16 @@
    "starts": 1,
    "total_points": 6
   },
+  "17": {
+   "bps": 7,
+   "defensive_contribution": 2,
+   "expected_goals": 0.22,
+   "goals_conceded": 1,
+   "minutes": 13,
+   "recoveries": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "3": {
    "bps": 3,
    "defensive_contribution": 1,
@@ -49468,6 +52400,16 @@
    "goals_conceded": 3,
    "minutes": 22,
    "recoveries": 1,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "goals_conceded": 1,
+   "minutes": 45,
+   "recoveries": 2,
+   "starts": 1,
    "total_points": 1
   },
   "6": {
@@ -49574,6 +52516,18 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 6
+  },
+  "17": {
+   "bps": 5,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 4,
+   "expected_goals": 0.22,
+   "goals_conceded": 1,
+   "minutes": 85,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 2
   },
   "2": {
    "bps": 5,
@@ -49748,6 +52702,18 @@
    "starts": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": -3,
+   "clearances_blocks_interceptions": 10,
+   "defensive_contribution": 11,
+   "expected_assists": 0.14,
+   "goals_conceded": 4,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
+  },
   "4": {
    "bps": 23,
    "clean_sheets": 1,
@@ -49857,6 +52823,18 @@
    "minutes": 45,
    "recoveries": 1,
    "total_points": 7
+  },
+  "17": {
+   "bps": 7,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 3,
+   "expected_assists": 0.01,
+   "expected_goals": 0.07,
+   "goals_conceded": 1,
+   "minutes": 71,
+   "recoveries": 1,
+   "starts": 1,
+   "total_points": 2
   }
  },
  "642": {
@@ -49959,6 +52937,20 @@
    "recoveries": 3,
    "starts": 1,
    "tackles": 4,
+   "yellow_cards": 1
+  },
+  "17": {
+   "bps": 11,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 9,
+   "expected_assists": 0.01,
+   "expected_goals": 0.02,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 12,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 1,
    "yellow_cards": 1
   },
   "3": {
@@ -50068,6 +53060,21 @@
    "starts": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "assists": 1,
+   "bonus": 2,
+   "bps": 30,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 10,
+   "expected_assists": 0.28,
+   "expected_goals": 0.03,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 3,
+   "total_points": 7
+  },
   "3": {
    "bps": 5,
    "defensive_contribution": 1,
@@ -50140,6 +53147,13 @@
    "goals_conceded": 2,
    "minutes": 3,
    "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "defensive_contribution": 2,
+   "minutes": 3,
+   "tackles": 2,
+   "total_points": 1
   }
  },
  "646": {
@@ -50205,6 +53219,15 @@
    "expected_assists": 0.01,
    "goals_conceded": 2,
    "minutes": 62,
+   "starts": 1,
+   "total_points": 2
+  },
+  "17": {
+   "bps": 7,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "minutes": 66,
    "starts": 1,
    "total_points": 2
   },
@@ -50314,6 +53337,18 @@
    "recoveries": 3,
    "total_points": 1
   },
+  "17": {
+   "bps": -6,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 3,
+   "expected_assists": 0.01,
+   "goals_conceded": 2,
+   "minutes": 61,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "yellow_cards": 1
+  },
   "4": {
    "bps": 1,
    "clearances_blocks_interceptions": 1,
@@ -50396,6 +53431,18 @@
    "recoveries": 4,
    "starts": 1,
    "total_points": 7
+  },
+  "17": {
+   "bps": 3,
+   "defensive_contribution": 2,
+   "expected_assists": 0.02,
+   "expected_goals": 0.53,
+   "goals_conceded": 2,
+   "minutes": 90,
+   "recoveries": 1,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
   },
   "3": {
    "bps": 4,
@@ -50611,6 +53658,18 @@
    "minutes": 9,
    "total_points": 1
   },
+  "17": {
+   "bps": 14,
+   "defensive_contribution": 5,
+   "expected_assists": 0.26,
+   "expected_goals": 0.13,
+   "goals_conceded": 3,
+   "minutes": 74,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 2
+  },
   "9": {
    "bps": 11,
    "defensive_contribution": 4,
@@ -50711,6 +53770,18 @@
    "tackles": 1,
    "total_points": 4
   },
+  "17": {
+   "bps": -2,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 4,
+   "expected_assists": 0.57,
+   "goals_conceded": 3,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "5": {
    "bps": 27,
    "clean_sheets": 1,
@@ -50755,7 +53826,23 @@
    "total_points": 4
   }
  },
+ "657": {
+  "17": {
+   "bps": 4,
+   "expected_assists": 0.02,
+   "minutes": 1,
+   "total_points": 1
+  }
+ },
  "66": {
+  "17": {
+   "bps": 4,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "expected_assists": 0.12,
+   "minutes": 9,
+   "total_points": 1
+  },
   "6": {
    "bps": 4,
    "defensive_contribution": 1,
@@ -50763,6 +53850,17 @@
    "recoveries": 2,
    "tackles": 1,
    "total_points": 1
+  }
+ },
+ "661": {
+  "17": {
+   "bps": 24,
+   "clean_sheets": 1,
+   "minutes": 90,
+   "recoveries": 9,
+   "saves": 1,
+   "starts": 1,
+   "total_points": 6
   }
  },
  "662": {
@@ -50793,6 +53891,19 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 2
+  },
+  "17": {
+   "assists": 1,
+   "bps": 12,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 9,
+   "expected_assists": 0.01,
+   "expected_goals": 0.49,
+   "minutes": 70,
+   "recoveries": 3,
+   "starts": 1,
+   "total_points": 6
   },
   "7": {
    "bps": 4,
@@ -50907,6 +54018,17 @@
    "goals_conceded": 1,
    "minutes": 25,
    "total_points": 1
+  },
+  "17": {
+   "bps": 6,
+   "defensive_contribution": 2,
+   "expected_assists": 0.02,
+   "expected_goals": 0.2,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 2
   },
   "2": {
    "bps": 4,
@@ -51111,6 +54233,18 @@
    "starts": 1,
    "total_points": 3
   },
+  "17": {
+   "bps": 18,
+   "clearances_blocks_interceptions": 2,
+   "defensive_contribution": 10,
+   "expected_assists": 0.4,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 6,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 2
+  },
   "2": {
    "bps": 20,
    "clearances_blocks_interceptions": 1,
@@ -51300,6 +54434,17 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 1
+  },
+  "17": {
+   "bps": 19,
+   "defensive_contribution": 10,
+   "expected_assists": 0.03,
+   "goals_conceded": 1,
+   "minutes": 80,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 2
   },
   "2": {
    "bonus": 3,
@@ -51554,6 +54699,18 @@
    "recoveries": 3,
    "starts": 1,
    "tackles": 1,
+   "total_points": 2
+  },
+  "17": {
+   "bps": 19,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 4,
+   "expected_assists": 0.19,
+   "expected_goals": 0.06,
+   "goals_conceded": 1,
+   "minutes": 61,
+   "recoveries": 3,
+   "starts": 1,
    "total_points": 2
   },
   "2": {
@@ -51929,6 +55086,18 @@
    "tackles": 2,
    "total_points": 6
   },
+  "17": {
+   "bps": 17,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 14,
+   "expected_assists": 0.18,
+   "goals_conceded": 1,
+   "minutes": 90,
+   "recoveries": 7,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 4
+  },
   "2": {
    "bps": 4,
    "defensive_contribution": 3,
@@ -52181,6 +55350,13 @@
    "recoveries": 1,
    "yellow_cards": 1
   },
+  "17": {
+   "bps": 3,
+   "expected_assists": 0.04,
+   "expected_goals": 0.05,
+   "minutes": 9,
+   "total_points": 1
+  },
   "2": {
    "bps": 5,
    "defensive_contribution": 2,
@@ -52334,6 +55510,17 @@
    "tackles": 2,
    "total_points": 3
   },
+  "17": {
+   "bps": 3,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 3,
+   "expected_assists": 0.02,
+   "expected_goals": 0.05,
+   "minutes": 28,
+   "recoveries": 1,
+   "tackles": 1,
+   "yellow_cards": 1
+  },
   "7": {
    "bps": 2,
    "expected_assists": 0.01,
@@ -52422,6 +55609,18 @@
    "goals_conceded": 1,
    "minutes": 25,
    "total_points": 1
+  },
+  "17": {
+   "bps": 7,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 4,
+   "expected_assists": 0.03,
+   "expected_goals": 0.14,
+   "goals_conceded": 1,
+   "minutes": 62,
+   "recoveries": 1,
+   "starts": 1,
+   "total_points": 2
   },
   "8": {
    "bps": 4,
@@ -52544,6 +55743,15 @@
    "recoveries": 1,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 1,
+   "defensive_contribution": 1,
+   "expected_assists": 0.02,
+   "expected_goals": 0.17,
+   "minutes": 27,
+   "total_points": 1
   },
   "2": {
    "assists": 1,
@@ -52728,6 +55936,16 @@
    "tackles": 1,
    "total_points": 5
   },
+  "17": {
+   "bps": 5,
+   "defensive_contribution": 1,
+   "expected_assists": 0.13,
+   "minutes": 56,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "yellow_cards": 1
+  },
   "2": {
    "assists": 1,
    "bonus": 2,
@@ -52843,6 +56061,12 @@
    "bps": 1,
    "expected_goals": 0.23,
    "minutes": 11,
+   "total_points": 1
+  },
+  "17": {
+   "bps": 3,
+   "expected_goals": 0.03,
+   "minutes": 4,
    "total_points": 1
   },
   "2": {
@@ -53180,6 +56404,18 @@
    "recoveries": 2,
    "starts": 1
   },
+  "17": {
+   "bonus": 2,
+   "bps": 29,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 16,
+   "defensive_contribution": 18,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 10
+  },
   "7": {
    "bps": 1,
    "clearances_blocks_interceptions": 6,
@@ -53321,6 +56557,18 @@
    "starts": 1,
    "tackles": 2,
    "total_points": 2
+  },
+  "17": {
+   "bps": 16,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 4,
+   "defensive_contribution": 9,
+   "expected_assists": 0.2,
+   "minutes": 71,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 3
   },
   "2": {
    "assists": 1,
@@ -53508,6 +56756,19 @@
    "minutes": 90,
    "starts": 1,
    "total_points": 2
+  },
+  "17": {
+   "bonus": 1,
+   "bps": 26,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 6,
+   "defensive_contribution": 6,
+   "expected_assists": 0.03,
+   "expected_goals": 0.02,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "total_points": 7
   },
   "2": {
    "bps": 7,
@@ -53701,6 +56962,18 @@
    "starts": 1,
    "tackles": 2
   },
+  "17": {
+   "bps": 24,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 4,
+   "expected_assists": 0.07,
+   "minutes": 90,
+   "recoveries": 2,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 6
+  },
   "2": {
    "bps": 9,
    "clearances_blocks_interceptions": 3,
@@ -53872,6 +57145,16 @@
    "starts": 1,
    "tackles": 1,
    "total_points": 7
+  },
+  "17": {
+   "bps": 7,
+   "defensive_contribution": 2,
+   "expected_assists": 0.12,
+   "goals_conceded": 1,
+   "minutes": 34,
+   "recoveries": 2,
+   "tackles": 2,
+   "total_points": 1
   },
   "3": {
    "bps": 3,
@@ -54074,6 +57357,17 @@
    "recoveries": 2,
    "starts": 1,
    "total_points": 4
+  },
+  "17": {
+   "clearances_blocks_interceptions": 7,
+   "defensive_contribution": 8,
+   "expected_goals": 0.3,
+   "goals_conceded": 3,
+   "minutes": 90,
+   "recoveries": 5,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1
   },
   "2": {
    "bps": -1,
@@ -54290,6 +57584,14 @@
    "minutes": 27,
    "total_points": 1
   },
+  "17": {
+   "bps": 1,
+   "defensive_contribution": 1,
+   "expected_goals": 0.1,
+   "minutes": 31,
+   "recoveries": 1,
+   "total_points": 1
+  },
   "2": {
    "bonus": 3,
    "bps": 34,
@@ -54495,6 +57797,18 @@
    "tackles": 1,
    "total_points": 7
   },
+  "17": {
+   "bps": 6,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 7,
+   "expected_assists": 0.4,
+   "expected_goals": 0.13,
+   "minutes": 58,
+   "recoveries": 3,
+   "starts": 1,
+   "tackles": 1,
+   "total_points": 1
+  },
   "2": {
    "bps": 16,
    "clearances_blocks_interceptions": 3,
@@ -54662,6 +57976,19 @@
    "tackles": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 19,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 12,
+   "expected_assists": 0.09,
+   "expected_goals": 0.13,
+   "minutes": 71,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 5,
+   "total_points": 5
+  },
   "2": {
    "bps": 20,
    "clean_sheets": 1,
@@ -54813,6 +58140,14 @@
    "tackles": 1,
    "total_points": 1
   },
+  "17": {
+   "bps": 3,
+   "defensive_contribution": 2,
+   "expected_assists": 0.01,
+   "minutes": 18,
+   "recoveries": 2,
+   "total_points": 1
+  },
   "6": {
    "bps": 9,
    "clearances_blocks_interceptions": 1,
@@ -54961,6 +58296,19 @@
    "tackles": 1,
    "total_points": 2
   },
+  "17": {
+   "bps": 15,
+   "clean_sheets": 1,
+   "clearances_blocks_interceptions": 3,
+   "defensive_contribution": 9,
+   "expected_assists": 0.06,
+   "expected_goals": 0.16,
+   "minutes": 90,
+   "recoveries": 4,
+   "starts": 1,
+   "tackles": 2,
+   "total_points": 3
+  },
   "2": {
    "bps": 11,
    "clearances_blocks_interceptions": 5,
@@ -55070,6 +58418,7 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ]
 }

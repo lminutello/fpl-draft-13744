@@ -15,16 +15,17 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
- "last_finished_gw": 16,
+ "last_finished_gw": 17,
  "league_id": 13744,
  "matchday": false,
  "my_entry_id": 174590,
  "my_team": "Mr. Madueke",
- "n_free_agents": 566,
- "next_deadline_utc": "2026-12-26T11:00:00+00:00",
- "next_gw": 17,
- "next_waivers_utc": "2026-12-25T11:00:00+00:00",
- "updated_utc": "2026-12-25T17:16:12Z"
+ "n_free_agents": 571,
+ "next_deadline_utc": "2026-12-29T18:00:00+00:00",
+ "next_gw": 18,
+ "next_waivers_utc": "2026-12-28T18:00:00+00:00",
+ "updated_utc": "2026-12-28T23:56:27Z"
 }

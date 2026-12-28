@@ -1,56 +1,4 @@
 {
- "17": [
-  {
-   "away": "LEE",
-   "home": "AVL",
-   "kickoff": "2026-12-26T12:30:00Z"
-  },
-  {
-   "away": "SUN",
-   "home": "EVE",
-   "kickoff": "2026-12-26T15:00:00Z"
-  },
-  {
-   "away": "BHA",
-   "home": "FUL",
-   "kickoff": "2026-12-26T15:00:00Z"
-  },
-  {
-   "away": "BRE",
-   "home": "IPS",
-   "kickoff": "2026-12-26T15:00:00Z"
-  },
-  {
-   "away": "BOU",
-   "home": "TOT",
-   "kickoff": "2026-12-26T15:00:00Z"
-  },
-  {
-   "away": "LIV",
-   "home": "HUL",
-   "kickoff": "2026-12-26T17:30:00Z"
-  },
-  {
-   "away": "MCI",
-   "home": "NEW",
-   "kickoff": "2026-12-26T20:00:00Z"
-  },
-  {
-   "away": "CHE",
-   "home": "COV",
-   "kickoff": "2026-12-27T14:00:00Z"
-  },
-  {
-   "away": "NFO",
-   "home": "MUN",
-   "kickoff": "2026-12-27T16:30:00Z"
-  },
-  {
-   "away": "ARS",
-   "home": "CRY",
-   "kickoff": "2026-12-27T19:00:00Z"
-  }
- ],
  "18": [
   {
    "away": "LEE",
@@ -153,6 +101,58 @@
    "away": "TOT",
    "home": "MCI",
    "kickoff": "2027-01-03T16:30:00Z"
+  }
+ ],
+ "20": [
+  {
+   "away": "BRE",
+   "home": "ARS",
+   "kickoff": "2027-01-05T19:30:00Z"
+  },
+  {
+   "away": "BOU",
+   "home": "BHA",
+   "kickoff": "2027-01-05T19:30:00Z"
+  },
+  {
+   "away": "AVL",
+   "home": "EVE",
+   "kickoff": "2027-01-05T19:30:00Z"
+  },
+  {
+   "away": "HUL",
+   "home": "NFO",
+   "kickoff": "2027-01-05T19:30:00Z"
+  },
+  {
+   "away": "LIV",
+   "home": "SUN",
+   "kickoff": "2027-01-05T20:15:00Z"
+  },
+  {
+   "away": "CHE",
+   "home": "CRY",
+   "kickoff": "2027-01-06T19:30:00Z"
+  },
+  {
+   "away": "TOT",
+   "home": "FUL",
+   "kickoff": "2027-01-06T19:30:00Z"
+  },
+  {
+   "away": "COV",
+   "home": "IPS",
+   "kickoff": "2027-01-06T19:30:00Z"
+  },
+  {
+   "away": "MCI",
+   "home": "LEE",
+   "kickoff": "2027-01-06T20:15:00Z"
+  },
+  {
+   "away": "NEW",
+   "home": "MUN",
+   "kickoff": "2027-01-07T20:00:00Z"
   }
  ]
 }
